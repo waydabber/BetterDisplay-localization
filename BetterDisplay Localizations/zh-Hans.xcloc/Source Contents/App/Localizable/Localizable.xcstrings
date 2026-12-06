@@ -93,10 +93,10 @@
       "comment" : "54703 - Subtitle of a display favorite in Shortcuts. The placeholders are the display name and saved slot number."
     },
     "%@ (%@)" : {
-      "comment" : "54703 - Name of a display remote in Shortcuts. The placeholders are its display name and its controller name."
+      "comment" : "54807 - Name of a display remote in Shortcuts, with the controller name in parentheses after the display name."
     },
     "%@ (%lld)" : {
-      "comment" : "54703 - Name of a saved capture and its configuration number in the Shortcuts picker."
+      "comment" : "54804 - Name of a saved capture and its configuration number in Shortcuts. Reused on Control Center tiles for the PiP or stream and its selected slot."
     },
     "%@ (LG)" : {
       "comment" : "53477 - Device label with LG manufacturer identifier; preserve the brand name."
@@ -136,6 +136,10 @@
     "%@ Left" : {
       "comment" : "53477 - Name of the left or right physical panel in a Monduo multi-screen setup; %@ is the product name."
     },
+    "%@ Light" : {
+      "comment" : "54804 - Compact Control Center button title for setting display brightness. %@ is the formatted percentage and should come first where natural.",
+      "extractionState" : "manual"
+    },
     "%@ lux." : {
       "comment" : "54703 - Spoken or displayed Shortcuts result with a preformatted ambient illuminance reading in lux."
     },
@@ -167,6 +171,10 @@
     },
     "%@ Tri-Screen" : {
       "comment" : "53477 - Monduo product configuration label; %@ is the product name and Tri-Screen is the retained product setup name, not a generic screen-count label."
+    },
+    "%@ Vol" : {
+      "comment" : "54804 - Compact Control Center button title for setting audio volume. %@ is the formatted percentage and should come first where natural.",
+      "extractionState" : "manual"
     },
     "%@-bit" : {
       "comment" : "53477 - Bit depth value; %@ is the number of bits."
@@ -252,7 +260,7 @@
       "comment" : "53486 - App-menu footer countdown; %lld is the number of trial days remaining. Keep all plural forms compact enough for a 180-point button including its icon and padding."
     },
     "%lld°" : {
-      "comment" : "50000 - Non-translatable integer angle formatter; the degree symbol follows the value.",
+      "comment" : "54804 - Non-translatable integer angle in degrees. Reused in the Control Center rotation picker and on the configured tile.",
       "shouldTranslate" : false
     },
     "%lld³" : {
@@ -783,7 +791,7 @@
       "comment" : "53477 - DDC capabilities report status while retrieving data."
     },
     "Action" : {
-      "comment" : "53477 - Action field or menu label."
+      "comment" : "54803 - Action field or menu label. Reused as the Control Center gallery and editor title for a button that runs a command."
     },
     "Activate" : {
       "comment" : "53477 - Activation action button."
@@ -1446,6 +1454,10 @@
     "Any number of display groups can be created besides the default display group. Display groups are activated/deactivated according to activation and priority settings." : {
       "comment" : "53477 - Display group overview help."
     },
+    "App" : {
+      "comment" : "54803 - Section heading in the Control Center feature picker for commands or switches that affect the whole app. Reuses the Application label where the short and full forms coincide.",
+      "extractionState" : "manual"
+    },
     "App Menu" : {
       "comment" : "53477 - Main application menu label."
     },
@@ -1497,20 +1509,20 @@
       "comment" : "54703 - An option in the “Display Report” picker in Shortcuts."
     },
     "Apple Display Preset" : {
-      "comment" : "53477 - Compact heading for the Apple display preset selector, also used in Settings and Shortcuts; distinct from resolution modes. Keep the label concise enough for the app menu while retaining Apple and the display-configuration meaning."
+      "comment" : "54796 - Compact Apple display preset selector heading reused in Settings, Shortcuts and the Control Center feature picker. Retain the Apple name and distinguish a display configuration preset from a resolution mode."
     },
     "Apple external display" : {
       "comment" : "53477 - Apple external display device category."
     },
     "Apple Logo" : {
-      "comment" : "54192 - Section heading for illumination options for the Apple logo on the outside of a supported MacBook lid.",
+      "comment" : "54796 - Section heading for illumination options for the Apple logo on the outside of a supported MacBook lid. Reused in macOS Control Center (compact tile title).",
       "extractionState" : "manual"
     },
     "Apple Logo Brightness" : {
       "comment" : "54716 - Option in the “Lighting Setting” picker for BetterDisplay actions in Shortcuts and Siri."
     },
     "Apple Logo Control" : {
-      "comment" : "54192 - Enables BetterDisplay brightness overrides for the illuminated Apple logo while the MacBook lid is open. Turning it off restores system brightness behavior.",
+      "comment" : "54796 - Enables brightness overrides for the illuminated Apple logo while the MacBook lid is open, with system behavior restored when switched off. Reused in the Control Center feature picker.",
       "extractionState" : "manual"
     },
     "Apple logo light" : {
@@ -1854,7 +1866,11 @@
       "comment" : "53477 - Authorization status."
     },
     "Auto Brightness" : {
-      "comment" : "53477 - Automatic brightness control label."
+      "comment" : "54796 - Automatic brightness control label. Reused in macOS Control Center (feature picker)."
+    },
+    "Auto Light" : {
+      "comment" : "54809 - Compact Control Center title for Auto Brightness. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
     },
     "Auto-Configuration Done" : {
       "comment" : "53477 - DDC automatic configuration completion status."
@@ -2040,7 +2056,7 @@
       "comment" : "54703 - Shortcuts error when BetterDisplay cannot read the value needed by a get action."
     },
     "BetterDisplay is temporarily unavailable. Try again after the displays are ready." : {
-      "comment" : "54703 - Shortcuts recovery message when BetterDisplay or its displays are not ready to process a request."
+      "comment" : "54796 - Shortcuts recovery message when BetterDisplay or its displays are not ready to process a request. Reused in macOS Control Center (action error)."
     },
     "BetterDisplay leaves the native brightness, volume, and mute keys to macOS." : {
       "comment" : "54619 - Help shown when Disabled is selected for native keyboard control. Native keys are the keyboard’s built-in brightness, volume, and mute keys."
@@ -2123,6 +2139,10 @@
     "Boolean" : {
       "comment" : "54703 - Name of the true-or-false output property on a Shortcuts integration result."
     },
+    "Boost" : {
+      "comment" : "54809 - Compact Control Center title for Brightness Upscaling. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Both turned off by HDR toggle" : {
       "comment" : "53477 - Status for Night Shift and True Tone disabled by the HDR toggle."
     },
@@ -2163,7 +2183,7 @@
       "comment" : "53477 - Action brightening displays."
     },
     "Brightness" : {
-      "comment" : "53477 - Display brightness control."
+      "comment" : "54796 - Display brightness control. Reused in macOS Control Center (compact tile title)."
     },
     "Brightness (Combined, Upscaling)" : {
       "comment" : "53477 - Combined hardware/software brightness including upscaling."
@@ -2205,10 +2225,10 @@
       "comment" : "53477 - Selector determining which displays keyboard brightness/video controls affect."
     },
     "Brightness Upscaling" : {
-      "comment" : "53477 - Brightness upscaling beyond the normal maximum."
+      "comment" : "54796 - Brightness upscaling beyond the normal maximum. Reused in macOS Control Center (feature picker)."
     },
     "Brightness Upscaling (Direct)" : {
-      "comment" : "53477 - Direct native brightness upscaling."
+      "comment" : "54796 - Direct native brightness upscaling. Reused in macOS Control Center (feature picker)."
     },
     "Bring to Screen With Mouse" : {
       "comment" : "53477 - Action moving a window to the display containing the mouse pointer."
@@ -2257,6 +2277,10 @@
     },
     "By specifying which input this Mac uses on the Yamaha device, the app can auto-switch input on wake or volume change and take into account the current input for power control." : {
       "comment" : "53477 - Yamaha input association help for automatic switching and power control."
+    },
+    "Bypass" : {
+      "comment" : "54809 - Compact Control Center title for Suspend Image Adjustments. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
     },
     "Bypass Audio Tuning" : {
       "comment" : "53927 - Shared title for a Device Control menu switch and a Shortcuts audio option; keep it concise. Skip gain, equalization, channel tools and dynamics while retaining software volume and mute.",
@@ -2644,6 +2668,10 @@
     "Choose to connect all available displays or keep only the main display connected." : {
       "comment" : "54716 - Describes the “Connected Screens” parameter for Shortcuts and Siri."
     },
+    "Choose what the app does when you press this button." : {
+      "comment" : "54803 - Description below the Action heading in the Control Center editor. Reused for commands affecting the app or a selected display.",
+      "extractionState" : "manual"
+    },
     "Choose when the live activity expands automatically. The Dynamic Island option applies only when the focused window is on the built-in Dynamic Island display." : {
       "comment" : "54301 - Help below Auto-expand live activity describing when silent expansion may be requested. The Dynamic Island choice checks the focused window’s built-in hardware display, while macOS chooses the activity’s actual placement.",
       "extractionState" : "manual"
@@ -2659,6 +2687,10 @@
     },
     "Choose which display shows Picture in Picture, a Video Filter Window, or a Screen Stream." : {
       "comment" : "54716 - Action-library description for “Choose a Display for a Window or Screen Stream” in Shortcuts and Siri."
+    },
+    "Choose which feature this switch controls." : {
+      "comment" : "54803 - Description below the Toggle heading in the Control Center editor. The switch can control an app or display feature.",
+      "extractionState" : "manual"
     },
     "Chroma Subsampling" : {
       "comment" : "53477 - Chroma subsampling format: reduced chroma resolution relative to luminance."
@@ -2741,7 +2773,7 @@
       "comment" : "53477 - Color Posterize image filter reducing the number of tonal levels."
     },
     "Color Profile" : {
-      "comment" : "53477 - Display color profile label."
+      "comment" : "54796 - Display color profile label. Reused in macOS Control Center (feature picker)."
     },
     "Color profile changed for %@." : {
       "comment" : "53477 - Success notification after changing a display color profile."
@@ -2757,7 +2789,7 @@
       "extractionState" : "manual"
     },
     "Color Profile Favorites" : {
-      "comment" : "53885 - Heading in the custom keyboard shortcuts sheet above five Pro shortcuts that apply the color-profile favorite slot saved for the display under the pointer.",
+      "comment" : "54796 - Heading in the custom keyboard shortcuts sheet above five Pro shortcuts that apply the color-profile favorite slot saved for the display under the pointer. Reused in macOS Control Center (feature picker).",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -3032,6 +3064,10 @@
     "Configuration run ID" : {
       "comment" : "53477 - Diagnostic identifier for a configuration execution."
     },
+    "Configure" : {
+      "comment" : "54809 - Compact Control Center title for Configure Display…. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Configure %@ tri-screen synchronization" : {
       "comment" : "53477 - Monduo tri-screen synchronization setup action; %@ is the product name."
     },
@@ -3079,7 +3115,7 @@
       }
     },
     "Configure Display…" : {
-      "comment" : "53477 - Display configuration action."
+      "comment" : "54796 - Display configuration action. Reused in macOS Control Center (feature picker)."
     },
     "Configure DisplayLink…" : {
       "comment" : "53477 - DisplayLink controller configuration action."
@@ -3161,13 +3197,13 @@
       "comment" : "53477 - Generic title of a temporary, buttonless progress alert while the app changes system configuration, currently used for color-profile removal. System refers to macOS, and the ellipsis indicates an operation in progress."
     },
     "Connect" : {
-      "comment" : "53477 - Display/device connection action."
+      "comment" : "54796 - Display/device connection action. Reused in macOS Control Center (compact tile title)."
     },
     "Connect (Automatic)" : {
       "comment" : "53477 - Automatically managed connection action or status."
     },
     "Connect All" : {
-      "comment" : "53477 - Action connecting all applicable devices."
+      "comment" : "54796 - Action connecting all applicable devices. Reused in macOS Control Center (compact tile title)."
     },
     "Connect all disassociated virtual screens" : {
       "comment" : "53477 - Action connecting virtual screens without display associations."
@@ -3176,13 +3212,13 @@
       "comment" : "53477 - Action connecting all displays."
     },
     "Connect All Displays" : {
-      "comment" : "53477 - Action connecting all displays."
+      "comment" : "54796 - Action connecting all displays. Reused in macOS Control Center (feature picker)."
     },
     "Connect All Virtual Screens" : {
-      "comment" : "53477 - Action connecting every virtual screen."
+      "comment" : "54796 - Action connecting every virtual screen. Reused in macOS Control Center (feature picker)."
     },
     "Connect Display" : {
-      "comment" : "53477 - Display connection action."
+      "comment" : "54796 - Display connection action. Reused in macOS Control Center (feature picker)."
     },
     "Connect Immediately" : {
       "comment" : "54703 - Input label in “Create a Virtual Screen” in the Shortcuts editor."
@@ -3286,6 +3322,10 @@
     "Consider range differences" : {
       "comment" : "53477 - Synchronization option accounting for differing control ranges."
     },
+    "Console" : {
+      "comment" : "54809 - Compact Control Center title for Show Console. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Contacting server…" : {
       "comment" : "53477 - Server communication progress status."
     },
@@ -3345,6 +3385,18 @@
     },
     "Control values (managed by the integration controller or other additional controllers) on startup" : {
       "comment" : "53477 - Startup restoration policy for controls managed by additional controllers."
+    },
+    "ControlCenter.Toggle" : {
+      "comment" : "54803 - Control Center gallery and editor title. Use a noun for a switch that shows and changes an on/off state.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggle"
+          }
+        }
+      }
     },
     "Copy" : {
       "comment" : "53477 - Copy to clipboard action."
@@ -3504,6 +3556,10 @@
     },
     "Current default resolution" : {
       "comment" : "53477 - Current default display resolution information."
+    },
+    "Current Display" : {
+      "comment" : "54796 - Control Center target for a display action. It follows the pointer when the person presses the button.",
+      "extractionState" : "manual"
     },
     "Current Display Mode" : {
       "comment" : "53477 - Current display mode information section."
@@ -3835,7 +3891,7 @@
       "comment" : "53477 - Keyboard shortcut label paired with Increase volume - fine scale in the Audio Control section. Fine scale means a smaller adjustment step."
     },
     "Default" : {
-      "comment" : "53477 - Default setting/value option."
+      "comment" : "54804 - Default setting or value option."
     },
     "Default (slider snap point)" : {
       "comment" : "53477 - Compact resolution slider snap badge for the default resolution; keep it within 8-10 characters using a recognizable abbreviation if needed, separate from the full Default label elsewhere.",
@@ -3859,6 +3915,10 @@
     },
     "Default Group" : {
       "comment" : "53477 - Built-in default display group name."
+    },
+    "Default Res" : {
+      "comment" : "54804 - Compact Control Center action title for setting the default display resolution. Res abbreviates resolution.",
+      "extractionState" : "manual"
     },
     "Default resolution" : {
       "comment" : "53477 - Default display resolution label."
@@ -4081,6 +4141,10 @@
     "Direct I2C communication" : {
       "comment" : "53477 - Direct I2C transport setting."
     },
+    "Direct XDR" : {
+      "comment" : "54809 - Compact Control Center title for Brightness Upscaling (Direct). Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Direct XDR Upscaling" : {
       "comment" : "53477 - Native direct XDR brightness upscaling."
     },
@@ -4153,7 +4217,7 @@
       "comment" : "53496 - Destructive action that permanently removes saved virtual screens or a display group, rather than dismissing a dialog or abandoning unsaved edits."
     },
     "Disconnect" : {
-      "comment" : "53477 - Display/device disconnection action."
+      "comment" : "54796 - Display/device disconnection action. Reused in macOS Control Center (compact tile title)."
     },
     "Disconnect (Automatic)" : {
       "comment" : "53477 - Automatically managed disconnection action or status."
@@ -4162,7 +4226,7 @@
       "comment" : "53477 - Action disconnecting all applicable devices."
     },
     "Disconnect All But Main" : {
-      "comment" : "53484 - Tools command disconnecting every display except the main display; preserve the exception in the compact label."
+      "comment" : "54796 - Tools command disconnecting every display except the main display; preserve the exception in the compact label. Reused in macOS Control Center (feature picker)."
     },
     "Disconnect all disassociated virtual screens" : {
       "comment" : "53477 - Action disconnecting virtual screens without display associations."
@@ -4171,7 +4235,7 @@
       "comment" : "53477 - Action disconnecting every display except the main display."
     },
     "Disconnect All Virtual Screens" : {
-      "comment" : "53484 - Tools command disconnecting all virtual screens; virtuals refers to virtual displays in this compact menu label."
+      "comment" : "54796 - Tools command disconnecting all virtual screens; virtuals refers to virtual displays in this compact menu label. Reused in macOS Control Center (feature picker)."
     },
     "Disconnect and reconnect" : {
       "comment" : "53477 - Display reconnection action."
@@ -4183,7 +4247,7 @@
       "comment" : "53477 - Display disconnection action."
     },
     "Disconnect Display" : {
-      "comment" : "53477 - Display disconnection action."
+      "comment" : "54796 - Display disconnection action. Reused in macOS Control Center (feature picker)."
     },
     "Disconnect reconnected displays upon wake" : {
       "comment" : "53477 - Setting restoring disconnected state after macOS reconnects displays on wake."
@@ -4202,10 +4266,10 @@
       "comment" : "53477 - Advanced virtual-screen toggle that disconnects virtual screens during lock or the screen saver and reconnects them on return to the desktop. Both verbs describe the automatic behavior."
     },
     "disconnected" : {
-      "comment" : "53477 - Disconnected status."
+      "comment" : "54807 - Lowercase status for a display that is currently disconnected."
     },
     "Disconnected" : {
-      "comment" : "53477 - Disconnected status."
+      "comment" : "54807 - Disconnected status. Reused as the Control Center picker heading for remembered displays that are currently offline."
     },
     "Disconnecting a Display" : {
       "comment" : "53477 - Display disconnection operation heading."
@@ -4255,7 +4319,7 @@
       "comment" : "53477 - OSD integration event dispatch setting."
     },
     "Display" : {
-      "comment" : "53477 - Display device label."
+      "comment" : "54803 - Display device label. Reused in Control Center for the display field and the selector section containing features that target one display."
     },
     "Display Adaptations" : {
       "comment" : "53477 - Model-specific display adaptations section."
@@ -4309,7 +4373,7 @@
       "comment" : "53477 - Display framebuffer color processing mode."
     },
     "Display Group" : {
-      "comment" : "54703 - Input label in “Set a Display Group Option” in the Shortcuts editor."
+      "comment" : "54804 - Label for the group in the Shortcuts editor. Reused in Control Center for the group selector and beneath the selected group name on its toggle."
     },
     "Display group is configured to be always active regardless of the presence of group members." : {
       "comment" : "53477 - Always-active display group policy status."
@@ -4402,7 +4466,7 @@
       "comment" : "54703 - An option in the “Display Detail” picker in Shortcuts."
     },
     "Display Notch" : {
-      "comment" : "53477 - Toggle switching between display modes with or without the notch area."
+      "comment" : "54796 - Toggle switching between display modes with or without the notch area. Reused in macOS Control Center (feature picker)."
     },
     "Display Option" : {
       "comment" : "54716 - Parameter label in the Shortcuts editor for “Turn a Display Option On or Off”. The setting to change on a display that supports it."
@@ -4802,10 +4866,10 @@
       "comment" : "53477 - HDMI input selection feature setting."
     },
     "Enable HDR Mode" : {
-      "comment" : "53477 - HDR enablement action."
+      "comment" : "54796 - HDR enablement action. Reused in macOS Control Center (feature picker)."
     },
     "Enable HDR Mode (Forced)" : {
-      "comment" : "53477 - Forced HDR mode enablement action."
+      "comment" : "54796 - Forced HDR mode enablement action. Reused in macOS Control Center (feature picker)."
     },
     "Enable HDR support" : {
       "comment" : "53477 - HDR support enablement setting."
@@ -4911,7 +4975,7 @@
       "comment" : "53477 - Volume control toggle."
     },
     "Enabled" : {
-      "comment" : "53477 - Enabled state label."
+      "comment" : "54796 - Enabled state label. Reused in macOS Control Center (configuration field or choice)."
     },
     "Enabled (Combined)" : {
       "comment" : "53927 - Availability of a control supplied by Combined Audio in Audio Device Configuration, such as volume combining hardware level and software attenuation.",
@@ -5186,7 +5250,7 @@
       "comment" : "54703 - Shortcuts picker for one of five slots that store favorite settings on a display."
     },
     "Feature" : {
-      "comment" : "53477 - Feature label in settings or information."
+      "comment" : "54796 - Feature label in settings or information. Reused in macOS Control Center (configuration field or choice)."
     },
     "Feature Availability" : {
       "comment" : "53477 - Feature availability section heading."
@@ -5315,6 +5379,10 @@
     "Forced" : {
       "comment" : "53477 - Forced mode status label."
     },
+    "Forced HDR" : {
+      "comment" : "54809 - Compact Control Center title for Enable HDR Mode (Forced). Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Forced HDR modes exceed macOS resolution and refresh rate limits. May result in a corrupted image, green screen, or blank screen." : {
       "comment" : "53689 - Warning for forced HDR connection modes exceeding operating system limits."
     },
@@ -5376,7 +5444,7 @@
       "comment" : "54716 - Option in the “Display Option” picker for BetterDisplay actions in Shortcuts and Siri."
     },
     "Full Screen Stream" : {
-      "comment" : "53477 - Full screen display streaming feature."
+      "comment" : "54804 - Full screen display streaming feature. Reused below the Hide toggle to identify the streams it affects."
     },
     "Full screen streaming is unavailable as it requires Screen Recording permissions. You can grant this under System Settings > Privacy & Security > Screen Recording!" : {
       "comment" : "53688 - Full-screen streaming permission warning pointing to macOS Screen Recording settings."
@@ -5542,6 +5610,10 @@
     "Green Gain (Hardware)" : {
       "comment" : "53477 - Hardware green channel gain adjustment."
     },
+    "Group" : {
+      "comment" : "54809 - Compact Control Center title for Display Group. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Group %lld" : {
       "comment" : "53477 - Default numbered display group name."
     },
@@ -5649,6 +5721,10 @@
     "HDMI Port" : {
       "comment" : "54703 - Input label in “Send an HDMI-CEC Command” in the Shortcuts editor."
     },
+    "HDMI Reset" : {
+      "comment" : "54809 - Compact Control Center title for Reset VMM7100 HDMI Adapter. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "HDMI-CEC" : {
       "comment" : "53477 - Standard HDMI consumer electronics control protocol name."
     },
@@ -5662,7 +5738,7 @@
       "comment" : "53477 - Device HDMI-CEC connection status."
     },
     "HDR" : {
-      "comment" : "53477 - High dynamic range standard abbreviation."
+      "comment" : "54796 - High dynamic range standard abbreviation. Reused in macOS Control Center (compact tile title)."
     },
     "HDR Color Mode" : {
       "comment" : "53477 - HDR color mode setting."
@@ -5743,7 +5819,7 @@
       "comment" : "53477 - Hidden item state."
     },
     "Hide" : {
-      "comment" : "54703 - An option in the “Window Action” picker in Shortcuts."
+      "comment" : "54796 - An option in the “Window Action” picker in Shortcuts. Reused in macOS Control Center (compact tile title)."
     },
     "Hide accessibility permission and licensing related warnings in the app menu." : {
       "comment" : "53477 - Menu warning visibility setting help."
@@ -5752,7 +5828,7 @@
       "comment" : "54034 - Default-off Displays Overview setting for hiding display-adjustment overlay layers while the native macOS screenshot tool is active. These compositor or Metal overlays are separate from color-table adjustments."
     },
     "Hide all full screen streams" : {
-      "comment" : "53477 - Action to hide all full screen streams."
+      "comment" : "54796 - Action to hide all full screen streams. Reused in macOS Control Center (feature picker)."
     },
     "Hide Detailed Report…" : {
       "comment" : "53477 - Collapse detailed report action."
@@ -5773,7 +5849,7 @@
       "comment" : "53477 - Button bar warning visibility setting."
     },
     "HiDPI" : {
-      "comment" : "53477 - High pixel density display mode identifier."
+      "comment" : "54796 - High pixel density display mode identifier. Reused in macOS Control Center (compact tile title)."
     },
     "Hierarchical rendering for SF Symbol menu icons" : {
       "comment" : "53849 - Toggle in Menu Bar Icon Options, enabled by default. Hierarchical rendering shades an Apple SF Symbol's layers differently; disabling it uses monochrome rendering for all SF Symbol menu bar icons, including the matched display or virtual-screen icon.",
@@ -5788,7 +5864,7 @@
       }
     },
     "High Resolution (HiDPI)" : {
-      "comment" : "53477 - High pixel density display mode label."
+      "comment" : "54796 - High pixel density display mode label. Reused in macOS Control Center (feature picker)."
     },
     "High-pass Frequency" : {
       "comment" : "53927 - Shared title for a one-line Device Control slider and a Shortcuts audio adjustment; keep it concise. High-pass filter cutoff in hertz; zero is the neutral default and bypasses this filter; no separate enable switch is used.",
@@ -5890,17 +5966,28 @@
     "Icon" : {
       "comment" : "53477 - Icon selection setting."
     },
+    "Identical Displays" : {
+      "comment" : "54800 - Control Center field for choosing the set of identical displays to swap. Each choice represents a matching set of monitors.",
+      "extractionState" : "manual"
+    },
     "Identifier" : {
       "comment" : "53477 - Technical identifier label."
     },
     "Identifiers" : {
       "comment" : "53477 - Technical identifiers section."
     },
+    "Identify" : {
+      "comment" : "54809 - Compact Control Center title for Identify Visually. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Identify Visually" : {
-      "comment" : "53477 - Show a visual identifier on the display."
+      "comment" : "54796 - Show a visual identifier on the display. Reused in macOS Control Center (feature picker)."
     },
     "If a third party app is being used to show the OSD, you might want to disable the built-in OSD under Keyboard/OSD to avoid having duplicated or mixed-style OSDs presented!" : {
       "comment" : "53688 - OSD integration help: disable the built-in on-screen indicator when using a third-party provider."
+    },
+    "If BetterDisplay is closed, it starts with your usual display settings before opening the Sidebar." : {
+      "comment" : "54795 - Settings help for the Open Sidebar action in macOS Control Center. Opening it while BetterDisplay is closed performs a normal app launch, including the user’s configured display changes."
     },
     "If configured, the token is required for custom URLs and HTTP integration." : {
       "comment" : "54673 - Help below the Security token field in Integration Settings. Describes the optional token for the custom URL scheme and general HTTP integration."
@@ -6084,6 +6171,14 @@
     "Initiate Pairing" : {
       "comment" : "53477 - Start device pairing action."
     },
+    "Input" : {
+      "comment" : "54809 - Compact Control Center title for Input Source. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
+    "Input %@" : {
+      "comment" : "54804 - Control Center tile title for a numbered monitor input. %@ is the selected input label, such as 2.",
+      "extractionState" : "manual"
+    },
     "Input Monitoring" : {
       "comment" : "54617 - Native keyboard control method and macOS permission page for monitoring keyboard, mouse, and trackpad input. Use the established macOS permission name from the glossary."
     },
@@ -6092,7 +6187,7 @@
       "extractionState" : "manual"
     },
     "Input Source" : {
-      "comment" : "53477 - Physical video input source control."
+      "comment" : "54796 - Physical video input source control. Reused in macOS Control Center (feature picker)."
     },
     "Input source menu" : {
       "comment" : "53477 - Input source menu setting."
@@ -6148,6 +6243,10 @@
     "Internal Pre-Release" : {
       "comment" : "53477 - Internal pre-release build channel."
     },
+    "Invalid Action" : {
+      "comment" : "54808 - Title of a disabled Control Center action button with an incomplete configuration. Also used when the app has forgotten a previously selected display.",
+      "extractionState" : "manual"
+    },
     "Invalid mode" : {
       "comment" : "53477 - Invalid display mode status."
     },
@@ -6157,14 +6256,22 @@
     "Invalid slider format. The default percentage format is used until this is corrected." : {
       "comment" : "54136 - Control integration settings warning shown for an invalid slider value format. The slider displays its normal percentage until the user corrects the saved format."
     },
+    "Invalid Toggle" : {
+      "comment" : "54808 - Title of a disabled Control Center on/off switch with an incomplete configuration. Also used when the app has forgotten a previously selected display.",
+      "extractionState" : "manual"
+    },
     "Invalid value format. Actions are skipped until this is corrected. Use a floating-point format such as %.0f or %.2f." : {
       "comment" : "54136 - Control integration settings warning shown when the outgoing numeric format is unsafe or unsupported. %.0f and %.2f are literal printf format examples, not substitution placeholders; preserve them exactly."
+    },
+    "Invert" : {
+      "comment" : "54809 - Compact Control Center title for Invert Colors. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
     },
     "Invert colors" : {
       "comment" : "53477 - Color inversion toggle."
     },
     "Invert Colors" : {
-      "comment" : "53477 - Color inversion action."
+      "comment" : "54796 - Color inversion action. Reused in macOS Control Center (feature picker)."
     },
     "Invert DDC value scale" : {
       "comment" : "53477 - Reverse hardware control value direction setting."
@@ -6230,6 +6337,10 @@
     "Keep Above Other Windows" : {
       "comment" : "53484 - Window-level option keeping PIP, video-filter or selected-content streaming windows above other windows."
     },
+    "Keep Awake" : {
+      "comment" : "54809 - Compact Control Center title for Prevent Sleep While Connected or Prevent Sleep. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Keep Sidecar displays in display list after being disconnected" : {
       "comment" : "53477 - Sidecar display retention setting."
     },
@@ -6277,11 +6388,15 @@
     "Last detected" : {
       "comment" : "53477 - Last display detection time label."
     },
+    "Last Mode" : {
+      "comment" : "54809 - Compact Control Center title for Undo/redo last mode change. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Last undetected" : {
       "comment" : "53477 - Most recent time a previously detected display became absent."
     },
     "Layout Protection" : {
-      "comment" : "53477 - Display group arrangement protection feature."
+      "comment" : "54804 - Display group arrangement protection feature. Reused beneath Restore in Control Center to identify the layouts the button restores."
     },
     "Layout protection enforces a configured arrangement for group member displays relative to each other. The feature can be used to make sure the displays are arranged properly after changing display resolutions, connecting new displays that are not part of the display group or dealing with displays that are not properly handled by the built-in display layout management of the operating system." : {
       "comment" : "53477 - Display group layout protection help."
@@ -6400,6 +6515,9 @@
     },
     "Lighting Setting" : {
       "comment" : "54716 - Parameter label in the Shortcuts editor for “Set Night Shift Warmth or Apple Logo Brightness”. Choose Night Shift warmth or Apple logo brightness."
+    },
+    "Limit GPU usage for compositor filter" : {
+      "comment" : "54772 - Per-display toggle under Enable compositor filter layer. GPU usage is reduced by refreshing only regions where macOS detects changes."
     },
     "Limit resolution range" : {
       "comment" : "53477 - Resolution generation range setting."
@@ -6603,6 +6721,10 @@
     "Main Menu" : {
       "comment" : "54703 - An option in the “HDMI-CEC Command” picker in Shortcuts."
     },
+    "Main Only" : {
+      "comment" : "54809 - Compact Control Center title for Disconnect All But Main. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Main Status" : {
       "comment" : "53477 - Whether the display is the main display."
     },
@@ -6617,6 +6739,10 @@
     },
     "Make fine scale default for volume keys" : {
       "comment" : "53477 - Volume keyboard step setting."
+    },
+    "Make Main" : {
+      "comment" : "54809 - Compact Control Center title for Set as Main Display. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
     },
     "Make the display ${displayEntity} the main display for this Mac." : {
       "comment" : "54727 - Shortcuts summary for “Set Screen as Main”. The named screen becomes the Mac’s primary display."
@@ -6682,7 +6808,7 @@
       "comment" : "53477 - Virtual screen association setting."
     },
     "Match Group UI Scales" : {
-      "comment" : "53484 - Display management action matching interface scale across the display group; keep the menu label compact."
+      "comment" : "54796 - Display management action matching interface scale across the display group; keep the menu label compact. Reused in macOS Control Center (feature picker)."
     },
     "Match Logo Brightness to Display" : {
       "comment" : "54716 - Mac appearance option that makes an illuminated Apple logo follow the display’s brightness."
@@ -6695,6 +6821,10 @@
     },
     "Match name only" : {
       "comment" : "53477 - Display identity matching rule."
+    },
+    "Match Scale" : {
+      "comment" : "54804 - Compact Control Center action title for matching UI scale among displays in a group.",
+      "extractionState" : "manual"
     },
     "Match UI scale of all group members" : {
       "comment" : "53477 - Group UI scale matching setting."
@@ -6870,11 +7000,15 @@
     "Minimum width/height value should be lower than the maximum!" : {
       "comment" : "53688 - Validation warning for minimum and maximum display dimensions."
     },
+    "Mirror" : {
+      "comment" : "54809 - Compact Control Center title for Mirror Display. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Mirror configuration changed for %@." : {
       "comment" : "53477 - Display event notification; placeholder is the display name."
     },
     "Mirror Display" : {
-      "comment" : "53477 - Expandable display menu heading for choosing a mirroring destination, also used in menu visibility settings. Keep the label compact for the narrow app menu."
+      "comment" : "54796 - Expandable display menu heading for choosing a mirroring destination, reused in menu visibility settings and the Control Center feature picker. Keep it compact for the narrow app menu."
     },
     "Mirror of %@" : {
       "comment" : "53477 - Mirroring source status; placeholder is a display name."
@@ -6887,6 +7021,10 @@
     },
     "Mirror the contents of this display to:" : {
       "comment" : "53477 - Mirroring target selection prompt."
+    },
+    "Mirror to %@" : {
+      "comment" : "54804 - Control Center action that copies the chosen source screen to the destination display named by %@. The source display appears underneath.",
+      "extractionState" : "manual"
     },
     "Mirror Virtual Screen" : {
       "comment" : "53477 - Expandable mirroring menu heading within a virtual-screen block. The block already identifies the virtual screen, so keep this destination-selection heading compact."
@@ -6919,6 +7057,14 @@
     "mm" : {
       "comment" : "53477 - Millimeter physical dimension unit."
     },
+    "Mode" : {
+      "comment" : "54809 - Compact Control Center title for Resolution Favorites. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
+    "Mode %lld" : {
+      "comment" : "54809 - Compact Control Center tile title for a saved display mode. %lld is its numbered favorite slot.",
+      "extractionState" : "manual"
+    },
     "Mode number" : {
       "comment" : "53477 - Display mode numeric identifier."
     },
@@ -6942,7 +7088,7 @@
       "extractionState" : "manual"
     },
     "Monochrome" : {
-      "comment" : "53477 - Monochrome image filter."
+      "comment" : "54796 - Monochrome image filter. Reused in macOS Control Center (feature picker, compact tile title)."
     },
     "More information on the required permissions…" : {
       "comment" : "54437 - Link label for Apple help about native keyboard permissions; the destination depends on the macOS version."
@@ -7014,7 +7160,7 @@
       "comment" : "53477 - Numeric scaling multiplier setting."
     },
     "Mute" : {
-      "comment" : "53477 - Audio mute control."
+      "comment" : "54796 - Audio mute control. Reused in macOS Control Center (feature picker, compact tile title)."
     },
     "Mute (Hardware)" : {
       "comment" : "53927 - Explicit readable/settable physical mute component, distinct from routed mute and software mute.",
@@ -7051,7 +7197,7 @@
       "comment" : "53477 - Item name field."
     },
     "Native" : {
-      "comment" : "53477 - Native display mode or capability label."
+      "comment" : "54804 - Native display mode or capability label."
     },
     "Native (Apple) Keyboard Control" : {
       "comment" : "53477 - Native Apple media key control heading."
@@ -7107,6 +7253,10 @@
     },
     "Native mode (1:1 mapping)" : {
       "comment" : "53477 - Native pixel mapping mode."
+    },
+    "Native Res" : {
+      "comment" : "54804 - Compact Control Center action title for setting the native display resolution. Res abbreviates resolution.",
+      "extractionState" : "manual"
     },
     "Neutral" : {
       "comment" : "53477 - Slider snap badge for neutral software brightness (no dimming or boost); keep it compact, ideally 8-10 characters, abbreviating naturally if needed."
@@ -7301,7 +7451,7 @@
       "comment" : "53477 - CEC tunnel unavailable status."
     },
     "Notch" : {
-      "comment" : "53477 - Display camera notch label."
+      "comment" : "54796 - Display camera notch label. Reused in macOS Control Center (compact tile title)."
     },
     "Notch Frequency" : {
       "comment" : "53927 - Shared title for a one-line Device Control slider and a Shortcuts audio adjustment; keep it concise. Notch filter center frequency in hertz; zero is the neutral default and bypasses the filter, retaining the separate Q (bandwidth) setting.",
@@ -7381,7 +7531,7 @@
       "comment" : "53477 - Display serial identification fields."
     },
     "Off" : {
-      "comment" : "53477 - Off state option."
+      "comment" : "54796 - Off state option. Reused in macOS Control Center (tile subtitle)."
     },
     "Offset Value" : {
       "comment" : "53477 - Relative control adjustment offset."
@@ -7390,7 +7540,7 @@
       "comment" : "53477 - Dialog confirmation button."
     },
     "On" : {
-      "comment" : "53477 - On state option."
+      "comment" : "54796 - On state option. Reused in macOS Control Center (tile subtitle)."
     },
     "On all screens" : {
       "comment" : "54301 - Live Activity auto-expansion choice: request silent expansion regardless of the screen containing the focused window, including screens without Dynamic Island. It does not place a separate activity on each screen; macOS controls placement.",
@@ -7440,6 +7590,10 @@
     "Opacity" : {
       "comment" : "54703 - Shortcuts slider for a saved capture. Zero is transparent and one is fully opaque."
     },
+    "Open BetterDisplay to configure or refresh this control." : {
+      "comment" : "54809 - Control Center message when the extension cannot retrieve or perform the requested operation.",
+      "extractionState" : "manual"
+    },
     "Open in ColorSync Utility" : {
       "comment" : "53477 - Open profile in the macOS ColorSync Utility action."
     },
@@ -7448,6 +7602,10 @@
     },
     "Open or close the floating remote control window for a display." : {
       "comment" : "54703 - Shortcuts library description for the “Show or Hide a Display Remote” action."
+    },
+    "Open Sidebar" : {
+      "comment" : "54809 - Control Center gallery item that opens the BetterDisplay app menu in Sidebar presentation.",
+      "extractionState" : "manual"
     },
     "Open System Settings" : {
       "comment" : "53477 - Primary button in the privileged background-helper approval alert. It opens macOS System Settings to the Login Items page."
@@ -7463,6 +7621,10 @@
     },
     "Optimize for:" : {
       "comment" : "54123 - Display selector in the LUT color profile sheet. The selected display supplies the default base profile and is the target for Preview and Apply Profile; None creates without a target.",
+      "extractionState" : "manual"
+    },
+    "Option" : {
+      "comment" : "54809 - Control Center configuration field for a feature-specific choice such as a favorite slot or brightness level.",
       "extractionState" : "manual"
     },
     "Option Menu" : {
@@ -7608,7 +7770,7 @@
       "extractionState" : "manual"
     },
     "Pause all streams" : {
-      "comment" : "53477 - Pause all streams action."
+      "comment" : "54804 - Command to pause all active streams. Reused in the Control Center picker and on its configured toggle."
     },
     "Pause Image Adjustments" : {
       "comment" : "54716 - Option in the “Display Option” picker for BetterDisplay actions in Shortcuts and Siri."
@@ -7723,7 +7885,7 @@
       "comment" : "54703 - Input label in “Change a Virtual Screen Association” in the Shortcuts editor."
     },
     "Picture in Picture" : {
-      "comment" : "53477 - PIP feature label."
+      "comment" : "54796 - PIP feature label. Reused in macOS Control Center (feature picker)."
     },
     "Picture in Picture for %@" : {
       "comment" : "54703 - Shortcuts picker title for a saved Picture in Picture capture. The placeholder names its source display."
@@ -7751,6 +7913,10 @@
     },
     "PIN-based pairing adds an extra layer of security. Note that on some models, the PIN prompt may cover the entire screen." : {
       "comment" : "53477 - TV PIN pairing option help."
+    },
+    "PiP" : {
+      "comment" : "54809 - Compact Control Center title for Picture in Picture. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
     },
     "Pixel Aspect Ratio" : {
       "comment" : "53477 - Video pixel aspect ratio adjustment."
@@ -7844,6 +8010,10 @@
     "Power control with matching audio device name only" : {
       "comment" : "53477 - Power control audio device matching condition."
     },
+    "Power Off" : {
+      "comment" : "54809 - Compact Control Center action that powers off the monitor. Keep the title short enough to fit above the display name.",
+      "extractionState" : "manual"
+    },
     "Power On" : {
       "comment" : "54703 - Label on a remote control button in the Shortcuts picker."
     },
@@ -7932,13 +8102,13 @@
       "comment" : "53477 - Overlay capture exclusion setting."
     },
     "Prevent Sleep" : {
-      "comment" : "53861 - Global menu toggle and keyboard OSD title keeping all displays and the Mac awake during user inactivity, independently of per-display connection preferences. The filled cup icon distinguishes this mode from Prevent Sleep While Connected."
+      "comment" : "54796 - Global menu toggle and keyboard OSD title for keeping all displays and the Mac awake during inactivity, reused in the Control Center feature picker. The filled cup icon distinguishes it from the per-display Prevent Sleep While Connected setting."
     },
     "Prevent Sleep is available under the Displays and Virtual Screens menu when hidden." : {
       "comment" : "53861 - Help beneath the Tools Prevent Sleep visibility selector in Customize App Menu Contents. Hidden moves the toggle into Displays And Virtual Screens; the other visibility choices place it directly beneath System Colors."
     },
     "Prevent Sleep While Connected" : {
-      "comment" : "53555 - Compact display-management menu toggle preventing system sleep while this display is connected."
+      "comment" : "54796 - Compact display-management menu toggle preventing system sleep while this display is connected. Reused in macOS Control Center (feature picker)."
     },
     "Prevents the app from adding or removing the DisplayLink controller automatically for this display." : {
       "comment" : "53477 - DisplayLink controller automatic configuration lock help."
@@ -7990,6 +8160,14 @@
     },
     "Product Name" : {
       "comment" : "54703 - An option in the “Display Detail” picker in Shortcuts."
+    },
+    "Profile" : {
+      "comment" : "54809 - Compact Control Center title for Color Profile or Color Profile Favorites. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
+    "Profile %lld" : {
+      "comment" : "54809 - Compact Control Center tile title for a saved color profile. %lld is its numbered favorite slot.",
+      "extractionState" : "manual"
     },
     "Profile name" : {
       "comment" : "54069 - Accessible label and empty placeholder for the inline-editable name in a color profile retouch menu row.",
@@ -8138,7 +8316,7 @@
       "comment" : "53477 - Ranged control kind option."
     },
     "Rate" : {
-      "comment" : "53477 - Numeric field for a custom virtual-screen refresh rate, in Hz."
+      "comment" : "54796 - Numeric field for a custom virtual-screen refresh rate, in Hz. Reused in macOS Control Center (compact tile title)."
     },
     "Raw link bandwidth" : {
       "comment" : "53477 - DisplayPort raw link bandwidth information."
@@ -8261,7 +8439,7 @@
       "comment" : "53477 - Device wake connection check setting."
     },
     "Reconnect" : {
-      "comment" : "53477 - Reconnect display action."
+      "comment" : "54796 - Reconnect display action. Reused in macOS Control Center (compact tile title)."
     },
     "Reconnect All" : {
       "comment" : "53477 - Reconnect all disconnected displays action."
@@ -8294,7 +8472,7 @@
       "comment" : "53477 - Virtual screen reconnect action."
     },
     "Reconnect Virtual Screens" : {
-      "comment" : "53477 - Virtual screen reconnect action."
+      "comment" : "54796 - Virtual screen reconnect action. Reused in macOS Control Center (feature picker)."
     },
     "Reconnect virtual screens after wake" : {
       "comment" : "53477 - Virtual screen wake recovery setting."
@@ -8323,6 +8501,10 @@
     "Redefine 0⁠% software brightness level" : {
       "comment" : "53477 - Software brightness lower bound setting."
     },
+    "Redetect" : {
+      "comment" : "54809 - Compact Control Center title for Redetect Displays. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Redetect DDC Capabilities…" : {
       "comment" : "53477 - DDC capability detection action."
     },
@@ -8330,10 +8512,14 @@
       "comment" : "53477 - Display detection action."
     },
     "Redetect Displays" : {
-      "comment" : "53477 - Display detection action."
+      "comment" : "54796 - Display detection action. Reused in macOS Control Center (feature picker)."
     },
     "Redundancy filter time interval" : {
       "comment" : "53477 - Integration redundancy suppression time interval."
+    },
+    "Reference" : {
+      "comment" : "54809 - Compact Control Center title for choosing an Apple display reference preset. Keep the title short enough to fit above the display name.",
+      "extractionState" : "manual"
     },
     "Reference Display" : {
       "comment" : "54727 - Shortcuts parameter label for the fixed display used to position another one in the extended desktop layout."
@@ -8349,7 +8535,7 @@
       "comment" : "54703 - Name of a BetterDisplay action in the Displays section of the macOS Shortcuts library."
     },
     "Refresh Rate" : {
-      "comment" : "53477 - Display refresh rate setting."
+      "comment" : "54796 - Display refresh rate setting. Reused in macOS Control Center (feature picker)."
     },
     "Refresh rate (unexposed) changed for %@." : {
       "comment" : "53477 - Configuration protection notification for timings absent from standard display modes."
@@ -8366,17 +8552,21 @@
     "Registry location" : {
       "comment" : "53477 - IORegistry location information label."
     },
+    "Reinit" : {
+      "comment" : "54809 - Compact Control Center title for Reinitialize Display. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Reinitialization works on natively connected external displays." : {
       "comment" : "53477 - Display reinitialization availability help."
     },
     "Reinitialize Display" : {
-      "comment" : "53477 - Display connection reinitialization action."
+      "comment" : "54796 - Display connection reinitialization action. Reused in macOS Control Center (feature picker)."
     },
     "Reinitialize external displays" : {
       "comment" : "53477 - External display reinitialization setting."
     },
     "Reinitialize External Displays" : {
-      "comment" : "53477 - External display reinitialization action."
+      "comment" : "54804 - External display reinitialization command. Reused in the Control Center picker and on its configured button."
     },
     "Reinitialize the display ${displayEntity} in BetterDisplay." : {
       "comment" : "54727 - Shortcuts summary for “Reinitialize Display”. Reinitialization refreshes BetterDisplay’s handling of the named display."
@@ -8444,6 +8634,10 @@
     "Remember unknown displays for at least" : {
       "comment" : "53477 - Unknown display retention duration setting."
     },
+    "Remote" : {
+      "comment" : "54809 - Compact Control Center title for showing the on-screen remote for one display. Keep the title short enough to fit above the display name.",
+      "extractionState" : "manual"
+    },
     "Remote Button" : {
       "comment" : "54703 - Input label in “Press a Display Remote Button” in the Shortcuts editor."
     },
@@ -8458,6 +8652,10 @@
     },
     "Remote Visibility" : {
       "comment" : "54703 - Input label in “Show or Hide a Display Remote” in the Shortcuts editor."
+    },
+    "Remotes" : {
+      "comment" : "54809 - Compact Control Center title for showing all on-screen display remotes. Keep this plural label short.",
+      "extractionState" : "manual"
     },
     "Remove" : {
       "comment" : "53477 - Remove selected item action."
@@ -8567,7 +8765,7 @@
       "comment" : "53688 - TV power control prerequisites; retain recognizable device firmware setting names."
     },
     "Reset" : {
-      "comment" : "53477 - Reset action."
+      "comment" : "54804 - Reset action."
     },
     "Reset & Clear NVRAM" : {
       "comment" : "53477 - Destructive action in the Reset System Settings confirmation. It performs the display-system reset, additionally clears NVRAM firmware preferences, and then restarts the Mac."
@@ -8610,8 +8808,12 @@
     "Reset Factory EDID (Unapply)" : {
       "comment" : "53477 - Remove custom EDID override and restore factory data."
     },
+    "Reset Image" : {
+      "comment" : "54804 - Compact Control Center action title for resetting display image adjustments.",
+      "extractionState" : "manual"
+    },
     "Reset Image Adjustments" : {
-      "comment" : "53477 - Reset image adjustments action."
+      "comment" : "54796 - Reset image adjustments action. Reused in macOS Control Center (feature picker)."
     },
     "Reset image adjustments for a display." : {
       "comment" : "53477 - Shortcut action description."
@@ -8653,7 +8855,7 @@
       "comment" : "53477 - Reset video filter adjustments action."
     },
     "Reset VMM7100 HDMI Adapter" : {
-      "comment" : "53477 - HDMI adapter reset action."
+      "comment" : "54796 - HDMI adapter reset action. Reused in macOS Control Center (feature picker)."
     },
     "Reset Warning Dismissals" : {
       "comment" : "53484 - Compact button in advanced app settings that makes previously dismissed warnings eligible to appear again."
@@ -8662,13 +8864,13 @@
       "comment" : "53477 - Reset action requiring confirmation."
     },
     "Resolution" : {
-      "comment" : "53477 - Display resolution setting."
+      "comment" : "54796 - Display resolution setting. Reused in macOS Control Center (feature picker, compact tile title)."
     },
     "Resolution entry accepted" : {
       "comment" : "53477 - Custom resolution validation status."
     },
     "Resolution Favorites" : {
-      "comment" : "53477 - Favorite resolution settings heading."
+      "comment" : "54796 - Favorite resolution settings heading. Reused in macOS Control Center (feature picker)."
     },
     "Resolution Limits" : {
       "comment" : "53477 - Resolution constraint settings heading."
@@ -8710,6 +8912,10 @@
     "Restart the app" : {
       "comment" : "53477 - App restart action."
     },
+    "Restore" : {
+      "comment" : "54809 - Compact Control Center title for Restore Protected Display Layouts. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
+    },
     "Restore combined brightness and software adjustments" : {
       "comment" : "53477 - Restore saved brightness and software control settings."
     },
@@ -8735,7 +8941,7 @@
       "comment" : "53477 - Saved adjustment restore scope option."
     },
     "Restore Protected Display Layouts" : {
-      "comment" : "54703 - Name of a BetterDisplay action in the Display Groups section of the macOS Shortcuts library."
+      "comment" : "54796 - Name of a BetterDisplay action in the Display Groups section of the macOS Shortcuts library. Reused in macOS Control Center (feature picker)."
     },
     "Restore saved combined position" : {
       "comment" : "53927 - Restore a saved combined-slider position using protected hardware/software sequencing at startup or wake.",
@@ -8874,7 +9080,7 @@
       "comment" : "53477 - App running under Rosetta translation status."
     },
     "Rotate" : {
-      "comment" : "53477 - Image rotation action."
+      "comment" : "54796 - Image rotation action. Reused in macOS Control Center (compact tile title)."
     },
     "Rotate a display to landscape or portrait by setting its orientation to 0, 90, 180, or 270 degrees. The display must support rotation." : {
       "comment" : "54727 - Shortcuts description for “Screen Rotation”. The numbers are supported absolute rotation angles in degrees."
@@ -8904,7 +9110,7 @@
       "comment" : "53477 - Toggles swapping the virtual screen's configured width and height. Use the same wording in Settings and the app menu; this is not a description of orientation after a rotation."
     },
     "Rotated Orientation" : {
-      "comment" : "53477 - Toggles swapping the virtual screen's configured width and height. Use the same wording in Settings and the app menu; this is not a description of orientation after a rotation."
+      "comment" : "54796 - Toggle for swapping a virtual screen’s configured width and height, reused in the Control Center feature picker. Use the same wording in Settings and the app menu to describe the setting."
     },
     "Rotated Orientation (Automatic)" : {
       "comment" : "53477 - Switches a virtual screen between horizontal and vertical aspect ratios by swapping its configured width and height. This disabled menu item indicates that orientation follows an associated display automatically."
@@ -8992,11 +9198,19 @@
     "Screen Control" : {
       "comment" : "53477 - Hardware screen on/off control feature."
     },
+    "Screen Off" : {
+      "comment" : "54809 - Compact Control Center action that turns off the display backlight. Keep the title short enough to fit above the display name.",
+      "extractionState" : "manual"
+    },
+    "Screen On" : {
+      "comment" : "54809 - Compact Control Center action that turns on the display backlight. Keep the title short enough to fit above the display name.",
+      "extractionState" : "manual"
+    },
     "Screen Recording Permission" : {
       "comment" : "53477 - macOS screen recording permission heading."
     },
     "Screen Rotation" : {
-      "comment" : "53477 - Display rotation heading."
+      "comment" : "54796 - Display rotation heading. Reused in macOS Control Center (feature picker)."
     },
     "Screen Rotation%@" : {
       "comment" : "53477 - Display rotation heading with a dynamic suffix."
@@ -9005,7 +9219,7 @@
       "comment" : "54703 - Input label in “Create a Virtual Screen” in the Shortcuts editor."
     },
     "Screen Stream" : {
-      "comment" : "54716 - BetterDisplay feature that shows the contents of one display on another."
+      "comment" : "54796 - BetterDisplay feature that shows the contents of one display on another. Reused in macOS Control Center (feature picker)."
     },
     "Screen Stream from %@" : {
       "comment" : "54716 - Shortcuts picker entry for the Screen Stream feature. The placeholder names the source display whose picture is streamed."
@@ -9070,6 +9284,10 @@
     "Select a disconnected display" : {
       "comment" : "53477 - Disconnected display selection prompt."
     },
+    "Select Action" : {
+      "comment" : "54803 - Control Center field for choosing the command a button runs. Both app and display commands appear in this picker.",
+      "extractionState" : "manual"
+    },
     "Select All" : {
       "comment" : "53477 - Select all items action."
     },
@@ -9105,6 +9323,10 @@
     },
     "Select the installed ICC profile by its name in the Mac’s color profile list." : {
       "comment" : "54727 - Shortcuts help for the “Color Profile” parameter in “Color Profile”. ICC is the color profile format and the name identifies an installed profile."
+    },
+    "Select Toggle" : {
+      "comment" : "54803 - Control Center field for choosing which on/off switch to add. The feature can belong to the app or to a display.",
+      "extractionState" : "manual"
     },
     "Select which displays can be sync sources for this configuration!" : {
       "comment" : "53477 - Display group sync source selection help."
@@ -9273,7 +9495,7 @@
       }
     },
     "Set as Main Display" : {
-      "comment" : "53477 - Set primary display action."
+      "comment" : "54796 - Set primary display action. Reused in macOS Control Center (feature picker)."
     },
     "Set as Main protection is turned off for %@." : {
       "comment" : "53477 - Configuration protection notification; placeholder is a display name."
@@ -9296,7 +9518,7 @@
       "comment" : "54703 - Name of a BetterDisplay action in the Display Groups section of the macOS Shortcuts library."
     },
     "Set Brightness" : {
-      "comment" : "53477 - Brightness shortcut action title."
+      "comment" : "54796 - Brightness shortcut action title. Reused in macOS Control Center (feature picker)."
     },
     "Set Brightness for All Displays" : {
       "comment" : "53477 - Global brightness shortcut action title."
@@ -9308,7 +9530,7 @@
       "comment" : "53478 - Button in the brightness upscaling calibration sheet that restores the automatically calculated calibration value and previews it using software brightness. This does not save a hardware control value as its default."
     },
     "Set default resolution" : {
-      "comment" : "53477 - Default resolution action."
+      "comment" : "54796 - Default resolution action. Reused in macOS Control Center (feature picker)."
     },
     "Set display as main screen" : {
       "comment" : "53477 - Primary display action."
@@ -9326,7 +9548,7 @@
       "comment" : "53477 - Native half-resolution HiDPI mode action."
     },
     "Set native resolution" : {
-      "comment" : "53477 - Native resolution action."
+      "comment" : "54796 - Native resolution action. Reused in macOS Control Center (feature picker)."
     },
     "Set Night Shift Warmth or Apple Logo Brightness" : {
       "comment" : "54716 - Shortcuts action title in the Mac Appearance category. Set the warmth of Night Shift or the brightness of an illuminated Apple logo."
@@ -9434,7 +9656,7 @@
       "extractionState" : "manual"
     },
     "Set Volume" : {
-      "comment" : "53927 - Shortcuts action setting a display volume through its configured audio provider.",
+      "comment" : "54796 - Shortcuts action setting a display volume through its configured audio provider. Reused in macOS Control Center (feature picker).",
       "extractionState" : "manual"
     },
     "Set volume level first, then issue unmute command" : {
@@ -9467,7 +9689,7 @@
       "comment" : "54703 - Shortcuts acknowledgment that a setting was saved for future use."
     },
     "Settings" : {
-      "comment" : "54703 - An option in the “BetterDisplay Window” picker in Shortcuts."
+      "comment" : "54796 - An option in the “BetterDisplay Window” picker in Shortcuts. Reused in macOS Control Center (compact tile title)."
     },
     "Settings made with the app are protected." : {
       "comment" : "53477 - Configuration protection status."
@@ -9544,6 +9766,10 @@
     "Show All" : {
       "comment" : "53484 - Compact toggle beside Reset Default in the display-mode submenu. Shows all modes allowed by the surrounding safety limits; it does not select or apply a mode."
     },
+    "Show All Display Remotes" : {
+      "comment" : "54809 - Feature in the Control Center picker that shows or hides all on-screen display remote windows.",
+      "extractionState" : "manual"
+    },
     "Show All Tabs" : {
       "comment" : "53477 - Standard window tab overview action."
     },
@@ -9555,6 +9781,10 @@
     },
     "Show app menu" : {
       "comment" : "53477 - Show app menu action."
+    },
+    "Show App Settings" : {
+      "comment" : "54800 - Command in the Control Center action picker that opens the BetterDisplay Settings window when the configured button is pressed.",
+      "extractionState" : "manual"
     },
     "Show brightness nits" : {
       "comment" : "53477 - Luminance value visibility setting."
@@ -9584,7 +9814,7 @@
       "comment" : "53477 - Show integration console action."
     },
     "Show Console" : {
-      "comment" : "53477 - Show integration console action."
+      "comment" : "54796 - Show integration console action. Reused in macOS Control Center (feature picker)."
     },
     "Show Crop Rectangle Boundary" : {
       "comment" : "53484 - PIP option showing the outline of the configured crop rectangle; keep the toggle label compact."
@@ -9696,7 +9926,7 @@
       "comment" : "53477 - Toggle for showing the Quit command in the button bar. The quoted command must match Quit %@; the placeholder is the app name."
     },
     "Show Remote" : {
-      "comment" : "53968 - Display menu toggle for floating remote-control windows. Shows any missing controller remotes for this display, or hides them all when all are already visible."
+      "comment" : "54796 - Display menu toggle for floating remote-control windows, reused in the Control Center feature picker. It shows any missing remotes for the display or hides them all when all are visible."
     },
     "Show Samsung Remote" : {
       "comment" : "53969 - Controller remote visibility toggle. Shows or hides the remote inline or in a floating window according to the saved Detached Remote setting; the presentation toggle is shown only while this visibility toggle is on."
@@ -10142,8 +10372,12 @@
     "Stop all full screen streams" : {
       "comment" : "53477 - Stop all fullscreen streams action."
     },
+    "Stop All Streams" : {
+      "comment" : "54804 - Command that stops running PiP and screen streams. Reused in the Control Center feature picker and as the configured action title.",
+      "extractionState" : "manual"
+    },
     "Stop Mirroring" : {
-      "comment" : "53477 - Stop display mirroring action."
+      "comment" : "54796 - Stop display mirroring action. Reused in macOS Control Center (feature picker)."
     },
     "Stop Preview" : {
       "comment" : "54123 - Button that restores the display profile selected before the temporary LUT color profile preview.",
@@ -10164,7 +10398,7 @@
       "extractionState" : "manual"
     },
     "Stream" : {
-      "comment" : "53477 - Stream feature label."
+      "comment" : "54796 - Stream feature label. Reused in macOS Control Center (compact tile title)."
     },
     "Stream auto-starts to associated display!" : {
       "comment" : "53689 - Streaming status describing automatic output to the associated display."
@@ -10238,14 +10472,18 @@
       "comment" : "53477 - Suspend image adjustments except brightness option."
     },
     "Suspend Image Adjustments" : {
-      "comment" : "53477 - Image adjustments suspension action."
+      "comment" : "54796 - Image adjustments suspension action. Reused in macOS Control Center (feature picker)."
+    },
+    "Swap" : {
+      "comment" : "54809 - Compact Control Center action that swaps the identities of two identical displays. Use a short action label.",
+      "extractionState" : "manual"
     },
     "Swap Audio Channels" : {
       "comment" : "53927 - Shared title for a Device Control menu switch and a Shortcuts audio option; keep it concise. Exchange the left and right program channels before final physical-channel trims.",
       "extractionState" : "manual"
     },
     "Swap identical displays" : {
-      "comment" : "53477 - Swap identification assignments of identical displays action."
+      "comment" : "54796 - Swap identification assignments of identical displays action. Reused in macOS Control Center (feature picker)."
     },
     "Switch" : {
       "comment" : "54703 - Input label in “Set a Custom Display Switch” in the Shortcuts editor."
@@ -11136,10 +11374,10 @@
       "comment" : "53477 - Non-Apple external display type."
     },
     "This action is unavailable." : {
-      "comment" : "54703 - Prompt or feedback shown by Shortcuts or spoken by Siri when configuring or running a BetterDisplay action."
+      "comment" : "54796 - Prompt or feedback shown by Shortcuts or spoken by Siri when configuring or running a BetterDisplay action. Reused in macOS Control Center (action error)."
     },
     "This action requires BetterDisplay Pro." : {
-      "comment" : "54703 - Shortcuts recovery message when the requested action requires a BetterDisplay Pro license.",
+      "comment" : "54796 - Shortcuts recovery message when the requested action requires a BetterDisplay Pro license. Reused in macOS Control Center (action error).",
       "extractionState" : "manual"
     },
     "This allows additional image adjustment control options when color table adjustments are not enabled or available. Comes with a slight performance penalty. This feature is always active when software brightness upscaling is turned on while color table adjustments are not available." : {
@@ -11487,11 +11725,15 @@
     "Toggle Direct Brightness Upscaling" : {
       "comment" : "53477 - Direct brightness upscaling toggle shortcut."
     },
+    "Toggle HDR" : {
+      "comment" : "54804 - Compact Control Center action title for reversing the current HDR state.",
+      "extractionState" : "manual"
+    },
     "Toggle HDR for display" : {
       "comment" : "53477 - Display HDR toggle action."
     },
     "Toggle HDR Mode" : {
-      "comment" : "53477 - HDR mode toggle shortcut."
+      "comment" : "54796 - HDR mode toggle shortcut. Reused in macOS Control Center (feature picker)."
     },
     "Toggle HiDPI resolution for display" : {
       "comment" : "53477 - Display HiDPI resolution toggle action."
@@ -11720,7 +11962,7 @@
       "comment" : "53477 - Hardware display power-off action."
     },
     "Turn Display Off" : {
-      "comment" : "53477 - Hardware display power-off shortcut title."
+      "comment" : "54796 - Hardware display power-off shortcut title. Reused in macOS Control Center (feature picker)."
     },
     "Turn HDR on or off for a display." : {
       "comment" : "54703 - Shortcuts description for the HDR Mode action. HDR means High Dynamic Range."
@@ -11765,7 +12007,7 @@
       "comment" : "53477 - Keyboard shortcut for the screen/backlight-off control, shown beside the distinct Turn display off hardware power-off shortcut. Distinguish screen illumination from powering off the display."
     },
     "Turn Screen Off" : {
-      "comment" : "53477 - Screen off shortcut title."
+      "comment" : "54796 - Screen off shortcut title. Reused in macOS Control Center (feature picker)."
     },
     "Turn Screen Off?" : {
       "comment" : "53477 - Screen off confirmation title."
@@ -11774,7 +12016,7 @@
       "comment" : "53477 - Keyboard shortcut for restoring screen/backlight illumination, paired with Turn screen off. This uses the screen/backlight controller rather than the separate display power-off command."
     },
     "Turn Screen On" : {
-      "comment" : "53477 - Screen on shortcut title."
+      "comment" : "54796 - Screen on shortcut title. Reused in macOS Control Center (feature picker)."
     },
     "Turn Yamaha AVR On" : {
       "comment" : "54123 - Manual action to power on the configured Yamaha receiver zone, independent of automatic wake preferences.",
@@ -11869,7 +12111,7 @@
       "comment" : "53477 - Button beside Apply that discards all pending system display configuration changes through DisplayOverride.undoAll(); it does not merely dismiss the settings window."
     },
     "Undo/redo last mode change" : {
-      "comment" : "53477 - Display mode change undo/redo shortcut."
+      "comment" : "54796 - Display mode change undo/redo shortcut. Reused in macOS Control Center (feature picker)."
     },
     "Unexposed refresh rate switch for Configuration Protection" : {
       "comment" : "53477 - Configuration Protection fallback refresh rate setting."
@@ -11896,7 +12138,7 @@
       "comment" : "53477 - Unknown capture source application."
     },
     "Unknown Display" : {
-      "comment" : "53477 - Unknown display label."
+      "comment" : "54808 - Label for an unidentified display. Reused in the Control Center editor when a saved display selection refers to a display the app has forgotten."
     },
     "Unknown error" : {
       "comment" : "53477 - Fallback error text in the privileged-operation alert when no specific error message is available."
@@ -11934,6 +12176,10 @@
     },
     "Unlock Service Menu" : {
       "comment" : "53689 - Device remote action to unlock access to the service menu."
+    },
+    "Unmirror" : {
+      "comment" : "54809 - Compact Control Center title for Stop Mirroring. Keep the translation short enough for the first line above the display name.",
+      "extractionState" : "manual"
     },
     "Unmute" : {
       "comment" : "53477 - Audio unmute action."
@@ -12363,7 +12609,7 @@
       "comment" : "53477 - Virtual displays category."
     },
     "Virtual Screens" : {
-      "comment" : "54703 - Category used to group commands in the Shortcuts action library."
+      "comment" : "54796 - Category used to group commands in the Shortcuts action library. Reused in macOS Control Center (tile subtitle)."
     },
     "Virtual screens are not connected automatically, brightness and other adjustments are not restored and reverted to defaults, custom EDIDs are not automatically applied." : {
       "comment" : "53477 - Safe mode disabled features explanation."
@@ -12402,7 +12648,7 @@
       "comment" : "53688 - Layout protection preview warning when the display orientation differs from the configured layout."
     },
     "Volume" : {
-      "comment" : "53477 - Volume control label."
+      "comment" : "54796 - Volume control label. Reused in macOS Control Center (compact tile title)."
     },
     "Volume (Combined)" : {
       "comment" : "53927 - Shared title for a one-line Device Control slider and a Shortcuts audio adjustment; keep it concise. Explicit combined-volume component coordinating hardware and software levels, distinct from routed volume.",
@@ -12534,6 +12780,9 @@
     },
     "When disabled, icons are hidden for command menu items and inactive expandable menu items. Active state icons and slider icons remain visible." : {
       "comment" : "53477 - App menu icon visibility setting help."
+    },
+    "When enabled, macOS refreshes only the areas of the compositor filter where it detects changing content. This can greatly reduce GPU load, but the picture may freeze or glitch in some videos or games on certain systems and macOS versions." : {
+      "comment" : "54772 - Help for the compositor filter GPU usage setting. Freezing or glitching refers to the displayed picture when macOS misses an update in a video or game."
     },
     "When enabled, overlay-based adjustments are hidden from screenshots and screen recordings." : {
       "comment" : "53477 - Hide overlay from screen capture setting help."
