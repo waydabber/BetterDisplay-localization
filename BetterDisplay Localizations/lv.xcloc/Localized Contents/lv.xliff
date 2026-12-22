@@ -1536,6 +1536,16 @@ Pārbaudiet tīkla savienojumu un ugunsmūra iestatījumus.</target>
         <target state="translated">Uznirstošais paziņojums tiks rādīts, kad lietotne konstatēs citu lietotņu iejaukšanos, kas pielāgo krāsu tabulu. Noderīgi problēmu novēršanai.</target>
         <note>53477 - Color-table interference notification setting help.</note>
       </trans-unit>
+      <trans-unit id="A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display." xml:space="preserve">
+        <source>A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display.</source>
+        <target state="translated">Priekšiestatījumā saglabā fona attēlu un pēc izvēles ekrānsaudzētāju vienam vai abiem izskatiem. Izvēlieties to augstāk vai displeja sadaļā “Vispārīgie iestatījumi &gt; Fona attēla konfigurācija”, lai lietotu visās displeja darbvirsmās.</target>
+        <note>55092 - Explains how a named wallpaper preset can cover all macOS Spaces on a display. Appearances are Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="A preset with this name already exists." xml:space="preserve">
+        <source>A preset with this name already exists.</source>
+        <target state="translated">Priekšiestatījums ar šādu nosaukumu jau pastāv.</target>
+        <note>55092 - Validation error in the wallpaper preset name field. Preset names must be unique.</note>
+      </trans-unit>
       <trans-unit id="A signed percentage change. For example, use -10 to decrease the value by ten percentage points." xml:space="preserve">
         <source>A signed percentage change. For example, use -10 to decrease the value by ten percentage points.</source>
         <target state="translated">Procentuālā izmaiņa ar zīmi. Piemēram, izmantojiet -10, lai vērtību samazinātu par desmit procentpunktiem.</target>
@@ -1790,6 +1800,11 @@ Pārbaudiet tīkla savienojumu un ugunsmūra iestatījumus.</target>
         <source>Add Stream Configuration</source>
         <target state="translated">Pievienot straumēšanas konfigurāciju</target>
         <note>53484 - Adds another configuration in the screen streaming menu; keep this action label compact.</note>
+      </trans-unit>
+      <trans-unit id="Add Wallpaper Preset…" xml:space="preserve">
+        <source>Add Wallpaper Preset…</source>
+        <target state="translated">Pievienot fona attēla priekšiestatījumu…</target>
+        <note>55092 - Opens the editor for a new wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Add a Window or Screen Stream Configuration" xml:space="preserve">
         <source>Add a Window or Screen Stream Configuration</source>
@@ -2299,10 +2314,10 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">Krāsu tabulas vadības atļaušana, ja pievienots displejs izmanto pielāgotu krāsu profilu, var izraisīt melnu ekrānu. Izslēdziet šo opciju, lai atspējotu krāsu tabulas regulējumus visiem displejiem ikreiz, kad jebkurš pievienots displejs izmanto lietotāja vai koplietotu pielāgotu krāsu profilu.</target>
         <note>53695 - Help for the global custom-profile compatibility option. Color table control modifies display gamma tables; the restriction affects every display, not just the one using a custom profile.</note>
       </trans-unit>
-      <trans-unit id="Allows AI clients to discover and use BetterDisplay tools at the server URL." xml:space="preserve">
-        <source>Allows AI clients to discover and use BetterDisplay tools at the server URL.</source>
-        <target state="translated">Ļauj mākslīgā intelekta klientiem atrast un lietot BetterDisplay rīkus, izmantojot servera URL.</target>
-        <note>54689 - Help below the experimental MCP HTTP server switch. AI clients use the server URL to discover and invoke BetterDisplay tools.</note>
+      <trans-unit id="Allows AI clients to discover and use the app’s tools at the server URL." xml:space="preserve">
+        <source>Allows AI clients to discover and use the app’s tools at the server URL.</source>
+        <target state="translated">Ļauj mākslīgā intelekta klientiem atrast un lietot lietotnes rīkus, izmantojot servera URL.</target>
+        <note>55104 - Help below the local MCP HTTP server switch in Integration &amp; AI. AI clients use the server URL to discover and call the app’s tools.</note>
       </trans-unit>
       <trans-unit id="Allows access to app functionality via HTTP requests." xml:space="preserve">
         <source>Allows access to app functionality via HTTP requests.</source>
@@ -2389,6 +2404,11 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">Apkārtējā gaisma</target>
         <note>54716 - Option in the “Display Sensor” picker for BetterDisplay actions in Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="Ambient Light Configuration" xml:space="preserve">
+        <source>Ambient Light Configuration</source>
+        <target state="translated">Apkārtējās gaismas konfigurācija</target>
+        <note>55077 - Title of the per-display sheet and button for choosing how ambient light readings are used.</note>
+      </trans-unit>
       <trans-unit id="Ambient Light Sensor" xml:space="preserve">
         <source>Ambient Light Sensor</source>
         <target state="translated">Apkārtējās gaismas sensors</target>
@@ -2399,10 +2419,20 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">Apkārtējās vides režīms</target>
         <note>54703 - Label on a remote control button in the Shortcuts picker.</note>
       </trans-unit>
-      <trans-unit id="Ambient light level: %@ %@" xml:space="preserve">
-        <source>Ambient light level: %1$@ %2$@</source>
-        <target state="translated">Apkārtējās gaismas līmenis: %1$@ %2$@</target>
-        <note>53477 - Ambient light reading; placeholders are the numeric value and unit, kept together.</note>
+      <trans-unit id="Ambient light reading unavailable" xml:space="preserve">
+        <source>Ambient light reading unavailable</source>
+        <target state="translated">Nav apkārtējās gaismas mērījuma</target>
+        <note>55085 - Short warning in System Appearance replacing the lux value when no current ambient light reading is available. The app supplies the warning icon separately.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@" xml:space="preserve">
+        <source>Ambient light: %@ %@</source>
+        <target state="translated">Apkārtējā gaisma: %1$@ %2$@</target>
+        <note>55067 - System Colors or Manage Display shows a reading from one display. The placeholders are the ambient light value and its unit (lux), kept together.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@ (aggregated)" xml:space="preserve">
+        <source>Ambient light: %@ %@ (aggregated)</source>
+        <target state="translated">Apkārtējā gaisma: %1$@ %2$@ (apkopotā vērtība)</target>
+        <note>55077 - System Colors combines readings from multiple displays. The placeholders are the ambient light value and its unit (lux), kept together.</note>
       </trans-unit>
       <trans-unit id="Amount" xml:space="preserve">
         <source>Amount</source>
@@ -2665,6 +2695,21 @@ AliPay ir pieejams Ķīnā.</target>
         <target state="translated">Lietots</target>
         <note>53477 - Status indicating that settings or configuration were applied.</note>
       </trans-unit>
+      <trans-unit id="Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens." xml:space="preserve">
+        <source>Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens.</source>
+        <target state="translated">Attiecas tikai uz pirmo reizi, kad lietotne nosaka ārēju displeju, tostarp AirPlay, DisplayLink un virtuālos ekrānus.</target>
+        <note>55092 - The initial wallpaper setting applies once to each newly detected non-built-in display. Keep the product names AirPlay and DisplayLink unchanged.</note>
+      </trans-unit>
+      <trans-unit id="Applies to all displays while Show on all Spaces is on." xml:space="preserve">
+        <source>Applies to all displays while Show on all Spaces is on.</source>
+        <target state="translated">Attiecas uz visiem displejiem, kamēr ir ieslēgta opcija “Rādīt visās darbvirsmās (Show on all Spaces)”.</target>
+        <note>55092 - Explains the scope of the default wallpaper when macOS shares it across displays.</note>
+      </trans-unit>
+      <trans-unit id="Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration." xml:space="preserve">
+        <source>Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration.</source>
+        <target state="translated">Spēkā, ja displeja sadaļā “Vispārīgie iestatījumi &gt; Fona attēla konfigurācija” nav izvēlēts kas cits.</target>
+        <note>55092 - Points to the per-display override for the default wallpaper configuration. Preserve the settings path.</note>
+      </trans-unit>
       <trans-unit id="Apply" xml:space="preserve">
         <source>Apply</source>
         <target state="translated">Lietot</target>
@@ -2804,6 +2849,11 @@ AliPay ir pieejams Ķīnā.</target>
         <source>Apply the saved display favorite ${favorite} to the display it belongs to.</source>
         <target state="translated">Lietot saglabāto favorītu ${favorite} displejam, kuram tas pieder.</target>
         <note>54727 - Shortcuts summary for “Apply Display Favorite”. A saved favorite belongs to a particular display and is applied to that same display.</note>
+      </trans-unit>
+      <trans-unit id="Apply wallpaper preset?" xml:space="preserve">
+        <source>Apply wallpaper preset?</source>
+        <target state="translated">Lietot fona attēla priekšiestatījumu?</target>
+        <note>55092 - Confirmation title before replacing wallpapers on all Spaces for the affected displays.</note>
       </trans-unit>
       <trans-unit id="Appropriate displays are available for a configured synchronization, UI scale matching or layout protection." xml:space="preserve">
         <source>Appropriate displays are available for a configured synchronization, UI scale matching or layout protection.</source>
@@ -3083,10 +3133,20 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Automātiskais spilgtums</target>
         <note>54796 - Automatic brightness control label. Reused in macOS Control Center (feature picker).</note>
       </trans-unit>
+      <trans-unit id="Auto Dark Mode on Low Light" xml:space="preserve">
+        <source>Auto Dark Mode on Low Light</source>
+        <target state="translated">Tumšais režīms puskrēslā</target>
+        <note>55071 - Single-line System Colors toggle that turns Dark Mode on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
+      </trans-unit>
       <trans-unit id="Auto Light" xml:space="preserve">
         <source>Auto Light</source>
         <target state="translated">Auto spilgtums</target>
         <note>54809 - Compact Control Center title for Auto Brightness. Keep the translation short enough for the first line above the display name.</note>
+      </trans-unit>
+      <trans-unit id="Auto Night Shift on Low Light" xml:space="preserve">
+        <source>Auto Night Shift on Low Light</source>
+        <target state="translated">Night Shift puskrēslā</target>
+        <note>55071 - Single-line System Colors toggle that turns Night Shift on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
       </trans-unit>
       <trans-unit id="Auto-Configuration Done" xml:space="preserve">
         <source>Auto-Configuration Done</source>
@@ -3277,6 +3337,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <source>Back to DDC Controls…</source>
         <target state="translated">Atpakaļ uz DDC vadīklām…</target>
         <note>53477 - Navigation back to DDC controls.</note>
+      </trans-unit>
+      <trans-unit id="Back to Display Settings…" xml:space="preserve">
+        <source>Back to Display Settings…</source>
+        <target state="translated">Atpakaļ uz displeja iestatījumiem…</target>
+        <note>55095 - Button returning from the wallpaper sheet to the settings of the display that opened it.</note>
       </trans-unit>
       <trans-unit id="Backlight" xml:space="preserve">
         <source>Backlight</source>
@@ -3623,6 +3688,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Spilgtuma taustiņi un video regulēšanas īsinājumtaustiņi ietekmē:</target>
         <note>53477 - Selector determining which displays keyboard brightness/video controls affect.</note>
       </trans-unit>
+      <trans-unit id="Brightness Nits Ranges" xml:space="preserve">
+        <source>Brightness Nits Ranges</source>
+        <target state="translated">Spilgtuma diapazoni nitos</target>
+        <note>55077 - Title of the per-display sheet and button for setting brightness ranges in nits, a unit of luminance.</note>
+      </trans-unit>
       <trans-unit id="Brightness Upscaling" xml:space="preserve">
         <source>Brightness Upscaling</source>
         <target state="translated">Spilgtuma augšupmērogošana</target>
@@ -3838,6 +3908,21 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Iespējas</target>
         <note>53477 - Device capability information label.</note>
       </trans-unit>
+      <trans-unit id="Capture" xml:space="preserve">
+        <source>Capture</source>
+        <target state="translated">Iegūt</target>
+        <note>55092 - Saves the current macOS wallpaper selection in a preset. This is not a screenshot action.</note>
+      </trans-unit>
+      <trans-unit id="Capture Dark Mode wallpaper" xml:space="preserve">
+        <source>Capture Dark Mode wallpaper</source>
+        <target state="translated">Iegūt tumšā režīma fona attēlu</target>
+        <note>55092 - VoiceOver label distinguishing the Dark Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
+      <trans-unit id="Capture Light Mode wallpaper" xml:space="preserve">
+        <source>Capture Light Mode wallpaper</source>
+        <target state="translated">Iegūt gaišā režīma fona attēlu</target>
+        <note>55092 - VoiceOver label distinguishing the Light Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
       <trans-unit id="Center" xml:space="preserve">
         <source>Center</source>
         <target state="translated">Centrā</target>
@@ -3932,6 +4017,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <source>Changing this setting does not affect existing known displays. The display identification method can be changed on a per display basis under each display's additional settings.</source>
         <target state="translated">Šī iestatījuma maiņa neietekmē jau zināmos displejus. Displeja identificēšanas metodi var mainīt katram displejam atsevišķi tā papildu iestatījumos.</target>
         <note>53477 - Default display identification method help; existing devices retain their per-display method.</note>
+      </trans-unit>
+      <trans-unit id="Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes." xml:space="preserve">
+        <source>Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes.</source>
+        <target state="translated">Fona attēla maiņa var īslaicīgi atsvaidzināt darbvirsmu. Funkcija izmanto macOS fona attēlu krātuvi, un pēc macOS izmaiņām tai var būt vajadzīgs atjauninājums.</target>
+        <note>55092 - Experimental feature notice about a brief desktop refresh and compatibility with future macOS versions.</note>
       </trans-unit>
       <trans-unit id="Channel Down" xml:space="preserve">
         <source>Channel Down</source>
@@ -4172,6 +4262,21 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <source>Choose a value from 0 to 1.</source>
         <target state="translated">Izvēlieties vērtību no 0 līdz 1.</target>
         <note>54716 - Shortcuts input prompt for a normalized brightness or volume. Zero is the minimum and one is the maximum.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver.</source>
+        <target state="translated">Sistēmas iestatījumos izvēlieties fona attēlu un noklikšķiniet uz “Iegūt”, lai saglabātu kopīgo attēlu un galvenā displeja ekrānsaudzētāju.</target>
+        <note>55092 - Preset capture instructions for a shared wallpaper when the main display’s screen saver is included.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper.</source>
+        <target state="translated">Sistēmas iestatījumos izvēlieties fona attēlu un noklikšķiniet uz “Iegūt”, lai saglabātu kopīgo attēlu.</target>
+        <note>55092 - Preset capture instructions when all displays share one wallpaper and the screen saver is excluded.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space.</source>
+        <target state="translated">Sistēmas iestatījumos izvēlieties fona attēlu un tad ar “Iegūt” izvēlieties displeju. Lietotne saglabā tā aktīvās darbvirsmas iestatījumus.</target>
+        <note>55092 - Explains how to capture the wallpaper from the selected display’s active macOS Space.</note>
       </trans-unit>
       <trans-unit id="Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard." xml:space="preserve">
         <source>Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard.</source>
@@ -4778,11 +4883,6 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Konfigurēt aktivizācijas noteikumus</target>
         <note>53477 - Display group activation rule configuration action.</note>
       </trans-unit>
-      <trans-unit id="Configure Brightness Nits Ranges" xml:space="preserve">
-        <source>Configure Brightness Nits Ranges</source>
-        <target state="translated">Konfigurēt spilgtuma nitu diapazonus</target>
-        <note>53477 - Brightness luminance range calibration action.</note>
-      </trans-unit>
       <trans-unit id="Configure Controls…" xml:space="preserve">
         <source>Configure Controls…</source>
         <target state="translated">Konfigurēt vadīklas…</target>
@@ -4873,6 +4973,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Konfigurēt virtuālo ekrānu…</target>
         <note>53477 - Virtual screen configuration action.</note>
       </trans-unit>
+      <trans-unit id="Configure Wallpapers…" xml:space="preserve">
+        <source>Configure Wallpapers…</source>
+        <target state="translated">Konfigurēt fona attēlus…</target>
+        <note>55092 - Opens the wallpaper and screen saver configuration sheet.</note>
+      </trans-unit>
       <trans-unit id="Configure Yamaha AVR…" xml:space="preserve">
         <source>Configure Yamaha AVR…</source>
         <target state="translated">Konfigurēt Yamaha AVR…</target>
@@ -4947,6 +5052,21 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <source>Configuring System…</source>
         <target state="translated">Notiek sistēmas konfigurēšana…</target>
         <note>53477 - Generic title of a temporary, buttonless progress alert while the app changes system configuration, currently used for color-profile removal. System refers to macOS, and the ellipsis indicates an operation in progress.</note>
+      </trans-unit>
+      <trans-unit id="Confirmation Delay" xml:space="preserve">
+        <source>Confirmation Delay</source>
+        <target state="translated">Apstiprināšanas laiks</target>
+        <note>55066 - System Colors slider for how long ambient light must stay beyond the threshold before Dark Mode or Night Shift switches. Match the wording of the nearby countdown confirming low or bright light.</note>
+      </trans-unit>
+      <trans-unit id="Confirming bright light… %@ left" xml:space="preserve">
+        <source>Confirming bright light… %@ left</source>
+        <target state="translated">Apstiprina spilgtu apgaismojumu… vēl %@</target>
+        <note>55066 - System Colors countdown while ambient light stays above the upper threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
+      </trans-unit>
+      <trans-unit id="Confirming low light… %@ left" xml:space="preserve">
+        <source>Confirming low light… %@ left</source>
+        <target state="translated">Apstiprina vāju apgaismojumu… vēl %@</target>
+        <note>55066 - System Colors countdown while ambient light stays below the lower threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
       </trans-unit>
       <trans-unit id="Connect" xml:space="preserve">
         <source>Connect</source>
@@ -5277,6 +5397,16 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <source>Could not transfer the administrator authorization to the privileged helper.</source>
         <target state="translated">Neizdevās pārsūtīt administratora autorizāciju priviliģētajam palīgam.</target>
         <note>53477 - Error shown when administrator authorization cannot be converted and passed to the privileged helper. ‘Privileged helper’ is the app’s background system service for administrator-level operations.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again." xml:space="preserve">
+        <source>Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again.</source>
+        <target state="translated">Neizdevās lietot fona attēla konfigurāciju. Pārbaudiet “Fona attēls (Wallpaper)” sistēmas iestatījumos un mēģiniet vēlreiz.</target>
+        <note>55092 - Error after the app cannot apply the selected wallpaper settings. Wallpaper is a pane in System Settings.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t capture the current wallpaper." xml:space="preserve">
+        <source>Couldn’t capture the current wallpaper.</source>
+        <target state="translated">Neizdevās iegūt pašreizējo fona attēlu.</target>
+        <note>55092 - Alert title when the app cannot read the wallpaper for a preset.</note>
       </trans-unit>
       <trans-unit id="Crash reporting" xml:space="preserve">
         <source>Crash reporting</source>
@@ -5698,10 +5828,10 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Pielāgojiet lietotnes izvēlnes saturu — norādiet, kuri vienumi ir redzami vienmēr, kuri tikai tad, kad izvēlne ir izvērsta, un kuri ir jāpaslēpj.</target>
         <note>53477 - App menu item visibility customization help.</note>
       </trans-unit>
-      <trans-unit id="Customized actions for display connection events, HDR mode changes and system sleep or wake events." xml:space="preserve">
-        <source>Customized actions for display connection events, HDR mode changes and system sleep or wake events.</source>
-        <target state="translated">Pielāgotas darbības displeja savienojuma notikumiem, HDR režīma maiņai un sistēmas miega vai pamošanās notikumiem.</target>
-        <note>54650 - Introduction in the display’s Event Integration settings. HDR mode changes mean entering or leaving HDR output mode.</note>
+      <trans-unit id="Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events." xml:space="preserve">
+        <source>Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events.</source>
+        <target state="translated">Pielāgotas darbības displeja savienojuma notikumiem, HDR režīma maiņai, sistēmas izskata maiņai un sistēmas miega vai pamošanās notikumiem.</target>
+        <note>55006 - Introduction in the display’s Event Integration settings. System appearance changes mean switching between Dark Mode and Light Mode in macOS.</note>
       </trans-unit>
       <trans-unit id="Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism." xml:space="preserve">
         <source>Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism.</source>
@@ -5918,6 +6048,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Tumšais režīms</target>
         <note>54703 - An option in the “Appearance Setting” picker in Shortcuts.</note>
       </trans-unit>
+      <trans-unit id="Dark Mode enabled" xml:space="preserve">
+        <source>Dark Mode enabled</source>
+        <target state="translated">Tumšais režīms iespējots</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Dark Mode, automatically or manually.</note>
+      </trans-unit>
       <trans-unit id="Data link" xml:space="preserve">
         <source>Data link</source>
         <target state="translated">Datu saite</target>
@@ -6027,6 +6162,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <source>Default and native modes:</source>
         <target state="translated">Noklusējuma un sākotnējie režīmi:</target>
         <note>53477 - Display mode information list for default and native modes.</note>
+      </trans-unit>
+      <trans-unit id="Default configuration" xml:space="preserve">
+        <source>Default configuration</source>
+        <target state="translated">Noklusējuma konfigurācija</target>
+        <note>55092 - Picker for the wallpaper behavior inherited by displays without an override.</note>
       </trans-unit>
       <trans-unit id="Default display identification method" xml:space="preserve">
         <source>Default display identification method</source>
@@ -6138,10 +6278,20 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Dzēst datus</target>
         <note>53477 - Data deletion action.</note>
       </trans-unit>
+      <trans-unit id="Delete Filter…" xml:space="preserve">
+        <source>Delete Filter…</source>
+        <target state="translated">Dzēst filtru…</target>
+        <note>55093 - Opens confirmation to delete a custom LUT filter.</note>
+      </trans-unit>
       <trans-unit id="Delete Pairing Data" xml:space="preserve">
         <source>Delete Pairing Data</source>
         <target state="translated">Dzēst pārī savienošanas datus</target>
         <note>53477 - Device pairing credential/data deletion action.</note>
+      </trans-unit>
+      <trans-unit id="Delete Preset…" xml:space="preserve">
+        <source>Delete Preset…</source>
+        <target state="translated">Dzēst priekšiestatījumu…</target>
+        <note>55092 - Opens a confirmation alert for deleting a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Delete a Virtual Screen" xml:space="preserve">
         <source>Delete a Virtual Screen</source>
@@ -6153,6 +6303,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Dzēst virtuālo ekrānu ${screen}.</target>
         <note>54703 - Editable sentence for “Delete a Virtual Screen” in Shortcuts. Preserve the parameter tokens ${screen} and rearrange them as needed.</note>
       </trans-unit>
+      <trans-unit id="Delete wallpaper preset?" xml:space="preserve">
+        <source>Delete wallpaper preset?</source>
+        <target state="translated">Dzēst fona attēla priekšiestatījumu?</target>
+        <note>55092 - Confirmation title before permanently deleting a wallpaper preset.</note>
+      </trans-unit>
       <trans-unit id="Delete…" xml:space="preserve">
         <source>Delete…</source>
         <target state="translated">Dzēst…</target>
@@ -6162,6 +6317,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <source>Delta syncing</source>
         <target state="translated">Delta sinhronizācija</target>
         <note>53477 - Delta synchronization preserving relative offsets rather than matching absolute values.</note>
+      </trans-unit>
+      <trans-unit id="Deprioritize this display" xml:space="preserve">
+        <source>Deprioritize this display</source>
+        <target state="translated">Pazemināt šī displeja prioritāti</target>
+        <note>55077 - Per-display switch to use this ambient light source as a fallback.</note>
       </trans-unit>
       <trans-unit id="Describe what you want to do or set up." xml:space="preserve">
         <source>Describe what you want to do or set up.</source>
@@ -7008,6 +7168,11 @@ Lasīšanas garuma norādīšana nav obligāta — atstājiet lauku tukšu autom
         <target state="translated">Iepriekš sarakstam pievienotie displeji tiek rādīti arī tad, ja tie netiek noteikti.</target>
         <note>53477 - Previously known display visibility setting help.</note>
       </trans-unit>
+      <trans-unit id="Displays using this preset will follow the default configuration." xml:space="preserve">
+        <source>Displays using this preset will follow the default configuration.</source>
+        <target state="translated">Displeji ar šo priekšiestatījumu sekos noklusējuma konfigurācijai.</target>
+        <note>55092 - Explains the effect of deleting a non-default preset on displays assigned to it.</note>
+      </trans-unit>
       <trans-unit id="Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.&#10;&#10;The process does not work for the built-in display (reboot needed). The operation might cause some Macs to enter sleep mode." xml:space="preserve">
         <source>Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.
 
@@ -7211,6 +7376,21 @@ Process nedarbojas ar iebūvēto displeju (nepieciešama restartēšana). Darbī
         <source>Edit</source>
         <target state="translated">Rediģēt</target>
         <note>53477 - Edit action.</note>
+      </trans-unit>
+      <trans-unit id="Edit Control…" xml:space="preserve">
+        <source>Edit Control…</source>
+        <target state="translated">Rediģēt vadīklu…</target>
+        <note>55093 - Opens the inline editor for an existing custom control.</note>
+      </trans-unit>
+      <trans-unit id="Edit Filter…" xml:space="preserve">
+        <source>Edit Filter…</source>
+        <target state="translated">Rediģēt filtru…</target>
+        <note>55093 - Opens the inline editor for an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Edit Preset…" xml:space="preserve">
+        <source>Edit Preset…</source>
+        <target state="translated">Rediģēt priekšiestatījumu…</target>
+        <note>55092 - Opens the editor for a saved wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Edit Settings…" xml:space="preserve">
         <source>Edit Settings…</source>
@@ -8070,6 +8250,16 @@ To noņemšana ir droša — macOS atkārtoti izveidos nepieciešamos profilus n
         <source>Flip</source>
         <target state="translated">Apgriezt</target>
         <note>53477 - Streaming image horizontal or vertical flip control.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration" xml:space="preserve">
+        <source>Follow Default Configuration</source>
+        <target state="translated">Sekot noklusējuma konfigurācijai</target>
+        <note>55092 - Wallpaper picker option that inherits the current default configuration and future changes.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration keeps the display in sync with the default above." xml:space="preserve">
+        <source>Follow Default Configuration keeps the display in sync with the default above.</source>
+        <target state="translated">“Sekot noklusējuma konfigurācijai” sinhronizē displeju ar augstāk norādīto noklusējumu.</target>
+        <note>55092 - Help for the Follow Default Configuration option for new external displays.</note>
       </trans-unit>
       <trans-unit id="Follow System Appearance" xml:space="preserve">
         <source>Follow System Appearance</source>
@@ -9215,6 +9405,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Ignorēt iebūvētā displeja automātiskajai atvienošanai</target>
         <note>53477 - Exclude this display from the built-in display auto-disconnect condition.</note>
       </trans-unit>
+      <trans-unit id="Ignore this display’s sensor. Without a current external reading, the display reports no value." xml:space="preserve">
+        <source>Ignore this display’s sensor. Without a current external reading, the display reports no value.</source>
+        <target state="translated">Displeja sensors tiek ignorēts. Ja nav aktuāla ārējā rādījuma, displejs nesniedz vērtību.</target>
+        <note>55077 - With the hardware sensor suppressed, the display only reports a value while an external sensor feed is valid.</note>
+      </trans-unit>
       <trans-unit id="Image Adjustment" xml:space="preserve">
         <source>Image Adjustment</source>
         <target state="translated">Attēla regulējums</target>
@@ -9289,6 +9484,16 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>Include brightness above the normal range when mapping the slider from 0 to 1.</source>
         <target state="translated">Iekļaujiet spilgtumu virs parastā diapazona slīdņa skalā no 0 līdz 1.</target>
         <note>54716 - Describes the “Range includes software brightness upscaling” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Include in ambient light aggregation" xml:space="preserve">
+        <source>Include in ambient light aggregation</source>
+        <target state="translated">Iekļaut apkārtējās gaismas rādījumu apkopošanā</target>
+        <note>55077 - Per-display switch for including the current ambient light reading in the app-wide calculation.</note>
+      </trans-unit>
+      <trans-unit id="Include screen saver" xml:space="preserve">
+        <source>Include screen saver</source>
+        <target state="translated">Iekļaut ekrānsaudzētāju</target>
+        <note>55092 - Toggle to save and apply the screen saver along with a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Increase Apple Keyboard brightness" xml:space="preserve">
         <source>Increase Apple Keyboard brightness</source>
@@ -9784,6 +9989,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Ļaujiet macOS apstrādāt sistēmas spilgtuma taustiņus un to modificētājtaustiņus, ja šis ir vienīgais pievienotais displejs vai tastatūras vadība ir vērsta uz ekrānu ar aktīvo logu. Mērķējot ar peles rādītāju, arī rādītājam jābūt tajā pašā ekrānā. Caurlaides laikā BetterDisplay tastatūras modifikatori un spilgtuma OSD netiek lietoti.</target>
         <note>54301 - Explains forwarding original Apple keyboard brightness events, including modifier keys such as Control, Option, Shift and Command, to macOS. It requires one connected display or eligible focused-screen targeting (mouse targeting must agree with focus), and bypasses BetterDisplay’s modifier behavior and brightness OSD (on-screen feedback).</note>
       </trans-unit>
+      <trans-unit id="Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
+        <source>Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
+        <target state="translated">Lai skats būtu pārskatāmāks, macOS rāda OSD līdzās citām aktivitātēm Dynamic Island. Tas pievieno nelielu aizkavi, atspējo regulēšanu ar slīdņiem un citos displejos rāda aktivitātes minimālo skatu. Ja mērķis nav aktīvais displejs (ekrāns ar logu vai darbvirsmu fokusā), tiek izmantots atlasītais OSD stils.</target>
+        <note>55043 - Explains the native Live Activity tradeoffs. Active refers to window or desktop focus, and minimal is the small presentation on other displays.</note>
+      </trans-unit>
       <trans-unit id="Let the app control screen brightness using Apple's display control service." xml:space="preserve">
         <source>Let the app control screen brightness using Apple's display control service.</source>
         <target state="translated">Ļaut lietotnei vadīt ekrāna spilgtumu, izmantojot Apple displeja vadības servisu.</target>
@@ -9848,6 +10058,16 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>Lid Angle</source>
         <target state="translated">Vāka atvēruma leņķis</target>
         <note>54703 - An option in the “MacBook Angle” picker in Shortcuts.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode" xml:space="preserve">
+        <source>Light Mode</source>
+        <target state="translated">Gaišais režīms</target>
+        <note>55092 - Label above the wallpaper used when the system has a light appearance.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode enabled" xml:space="preserve">
+        <source>Light Mode enabled</source>
+        <target state="translated">Gaišais režīms iespējots</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Light Mode, automatically or manually.</note>
       </trans-unit>
       <trans-unit id="Lighting Setting" xml:space="preserve">
         <source>Lighting Setting</source>
@@ -10214,6 +10434,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Pārvaldīt pielāgotās vadīklas</target>
         <note>53477 - Custom control management setting.</note>
       </trans-unit>
+      <trans-unit id="Manage wallpapers and screen savers" xml:space="preserve">
+        <source>Manage wallpapers and screen savers</source>
+        <target state="translated">Pārvaldīt fona attēlus un ekrānsaudzētājus</target>
+        <note>55092 - Main switch and heading for the experimental wallpaper and screen saver feature.</note>
+      </trans-unit>
       <trans-unit id="Manage…" xml:space="preserve">
         <source>Manage…</source>
         <target state="translated">Pārvaldīt…</target>
@@ -10228,6 +10453,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>Manual nits range configuration</source>
         <target state="translated">Manuāla diapazona konfigurācija nitos</target>
         <note>53477 - Manual luminance range setting.</note>
+      </trans-unit>
+      <trans-unit id="Manual or scheduled override." xml:space="preserve">
+        <source>Manual or scheduled override.</source>
+        <target state="translated">Manuāla vai ieplānota pārrakstīšana.</target>
+        <note>55069 - Brief status below a Dark Mode or Night Shift auto-toggle in System Colors. A manual change or a system schedule currently takes precedence over the ambient light setting.</note>
       </trans-unit>
       <trans-unit id="Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable." xml:space="preserve">
         <source>Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable.</source>
@@ -10954,6 +11184,16 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Jauns pielāgots LUT filtrs</target>
         <note>53477 - Create custom lookup table filter action.</note>
       </trans-unit>
+      <trans-unit id="New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">Jauniem displejiem ir kopīgs fona attēls. Atsevišķai konfigurācijai izslēdziet “Rādīt visās darbvirsmās (Show on all Spaces)” sadaļā “Sistēmas iestatījumi &gt; Fona attēls (Wallpaper)”.</target>
+        <note>55092 - Explains why new displays cannot have separate wallpapers while Show on all Spaces is enabled in macOS.</note>
+      </trans-unit>
+      <trans-unit id="New external displays" xml:space="preserve">
+        <source>New external displays</source>
+        <target state="translated">Jauni ārējie displeji</target>
+        <note>55092 - Initial wallpaper configuration for newly detected external displays.</note>
+      </trans-unit>
       <trans-unit id="Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well." xml:space="preserve">
         <source>Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well.</source>
         <target state="translated">Jaunsavienotie displeji parasti tiek uzskatīti tikai par iespējami ietekmētiem displejiem. Kad šī opcija ir iespējota, jaunsavienotie displeji tiks pārbaudīti arī pret novēroto displeju sarakstu.</target>
@@ -11059,6 +11299,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Nav pievienots neviens favorīts.</target>
         <note>53477 - Empty favorite mode list.</note>
       </trans-unit>
+      <trans-unit id="No presets defined" xml:space="preserve">
+        <source>No presets defined</source>
+        <target state="translated">Nav definētu priekšiestatījumu</target>
+        <note>55092 - Disabled item in wallpaper configuration menus when no presets have been saved.</note>
+      </trans-unit>
       <trans-unit id="No retouched color profiles." xml:space="preserve">
         <source>No retouched color profiles.</source>
         <target state="translated">Nav retušētu krāsu profilu.</target>
@@ -11088,6 +11333,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>No token required.</source>
         <target state="translated">Marķieris nav nepieciešams.</target>
         <note>54696 - Authentication instruction when a generated access method can be used without the Security token.</note>
+      </trans-unit>
+      <trans-unit id="No wallpaper captured" xml:space="preserve">
+        <source>No wallpaper captured</source>
+        <target state="translated">Nav iegūts fona attēls</target>
+        <note>55092 - Placeholder for a wallpaper preset slot that has not been captured yet.</note>
       </trans-unit>
       <trans-unit id="Noise Gate" xml:space="preserve">
         <source>Noise Gate</source>
@@ -11334,6 +11584,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Visos ekrānos</target>
         <note>54301 - Live Activity auto-expansion choice: request silent expansion regardless of the screen containing the focused window, including screens without Dynamic Island. It does not place a separate activity on each screen; macOS controls placement.</note>
       </trans-unit>
+      <trans-unit id="On below %@, off above %@." xml:space="preserve">
+        <source>On below %@, off above %@.</source>
+        <target state="translated">Ieslēgt zem %1$@, izslēgt virs %2$@.</target>
+        <note>55066 - Summary of the shared ambient light thresholds for Dark Mode and Night Shift. The first value is the lower threshold and the second is the upper threshold, both including the lux unit.</note>
+      </trans-unit>
       <trans-unit id="On sleep or disconnect" xml:space="preserve">
         <source>On sleep or disconnect</source>
         <target state="translated">Miega vai atvienošanas laikā</target>
@@ -11419,6 +11674,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Lai skatītu palīdzību, atveriet Terminal un palaidiet šo komandu.</target>
         <note>54658 - Closing instruction in the CLI installation success alert. Terminal is the macOS app; the exact command is shown on the next line and displays usage when run without arguments.</note>
       </trans-unit>
+      <trans-unit id="Open Wallpaper Settings…" xml:space="preserve">
+        <source>Open Wallpaper Settings…</source>
+        <target state="translated">Atvērt fona attēla iestatījumus…</target>
+        <note>55092 - Opens the Wallpaper pane of macOS System Settings.</note>
+      </trans-unit>
       <trans-unit id="Open in ColorSync Utility" xml:space="preserve">
         <source>Open in ColorSync Utility</source>
         <target state="translated">Atvērt programmā ColorSync Utility</target>
@@ -11438,6 +11698,16 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>Operation failed: %@</source>
         <target state="translated">Darbība neizdevās: %@</target>
         <note>53477 - Operation error message; placeholder is error detail.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out" xml:space="preserve">
+        <source>Opt Out</source>
+        <target state="translated">Nepārvaldīt</target>
+        <note>55092 - Wallpaper picker choice that leaves wallpaper and screen saver management to macOS.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out leaves the wallpaper and screen saver under macOS control." xml:space="preserve">
+        <source>Opt Out leaves the wallpaper and screen saver under macOS control.</source>
+        <target state="translated">Izvēloties “Nepārvaldīt”, fona attēlu un ekrānsaudzētāju pārvalda macOS.</target>
+        <note>55092 - Help for the Opt Out wallpaper configuration choice.</note>
       </trans-unit>
       <trans-unit id="Opted-out" xml:space="preserve">
         <source>Opted-out</source>
@@ -12024,6 +12294,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Saglabāt programmatiski atvienoto stāvokli palaišanas laikā</target>
         <note>53477 - Preserve software-disconnected displays across app startup.</note>
       </trans-unit>
+      <trans-unit id="Preset" xml:space="preserve">
+        <source>Preset</source>
+        <target state="translated">Priekšiestatījums</target>
+        <note>55092 - Base name for a new wallpaper preset. A number may be appended to avoid duplicates.</note>
+      </trans-unit>
       <trans-unit id="Preset %@" xml:space="preserve">
         <source>Preset %@</source>
         <target state="translated">Priekšiestatījums %@</target>
@@ -12033,6 +12308,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>Preset Index</source>
         <target state="translated">Priekšiestatījuma indekss</target>
         <note>53477 - Display preset index label.</note>
+      </trans-unit>
+      <trans-unit id="Preset name" xml:space="preserve">
+        <source>Preset name</source>
+        <target state="translated">Priekšiestatījuma nosaukums</target>
+        <note>55092 - Editable name of a wallpaper preset. An empty field uses the suggested name.</note>
       </trans-unit>
       <trans-unit id="Press Shortcut" xml:space="preserve">
         <source>Press Shortcut</source>
@@ -12104,6 +12384,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Priekšskatījums</target>
         <note>54123 - Button that temporarily applies a generated LUT color profile to the selected display.</note>
       </trans-unit>
+      <trans-unit id="Preview unavailable" xml:space="preserve">
+        <source>Preview unavailable</source>
+        <target state="translated">Priekšskatījums nav pieejams</target>
+        <note>55092 - Shown when a captured wallpaper has no available name or thumbnail.</note>
+      </trans-unit>
       <trans-unit id="Previous" xml:space="preserve">
         <source>Previous</source>
         <target state="translated">Iepriekšējais</target>
@@ -12154,10 +12439,10 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Turpināt EDID ierakstīšanu</target>
         <note>53477 - Confirm hardware EDID write action.</note>
       </trans-unit>
-      <trans-unit id="Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
-        <source>Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
-        <target state="translated">Apstrādāt saistītu stereo audio izvadi ar programmatūras skaļumu, skaņas izslēgšanu un audio regulēšanu. Nepieciešama atļauja ierakstīt tikai sistēmas audio.</target>
-        <note>53927 - Controller-chooser description of Software Audio and its specific macOS system-audio permission requirement.</note>
+      <trans-unit id="Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
+        <source>Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
+        <target state="translated">Apstrādāt saistītu audio izvadi ar programmatūras skaļumu, skaņas izslēgšanu un audio regulēšanu. Nepieciešama atļauja ierakstīt tikai sistēmas audio.</target>
+        <note>55076 - Software Audio controller description for stereo and multichannel outputs. System Audio Recording Only is the macOS permission name.</note>
       </trans-unit>
       <trans-unit id="Product Name" xml:space="preserve">
         <source>Product Name</source>
@@ -12814,10 +13099,25 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Relatīvais novietojums</target>
         <note>53477 - Display arrangement relative position parameter.</note>
       </trans-unit>
+      <trans-unit id="Remember by Appearance" xml:space="preserve">
+        <source>Remember by Appearance</source>
+        <target state="translated">Atcerēties pēc izskata</target>
+        <note>55092 - Wallpaper option that remembers settings separately for Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return." xml:space="preserve">
+        <source>Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return.</source>
+        <target state="translated">“Atcerēties pēc izskata” saglabā katras darbvirsmas fona attēlu un ekrānsaudzētāju, izejot no gaišā vai tumšā režīma, un atjauno tos, kad atgriežaties.</target>
+        <note>55092 - Explains when the app saves and restores wallpapers for individual macOS Spaces as the system appearance changes.</note>
+      </trans-unit>
       <trans-unit id="Remember displays for at least" xml:space="preserve">
         <source>Remember displays for at least</source>
         <target state="translated">Atcerēties displejus vismaz</target>
         <note>53477 - Remembered display retention duration setting.</note>
+      </trans-unit>
+      <trans-unit id="Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display." xml:space="preserve">
+        <source>Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display.</source>
+        <target state="translated">Atcerēties katras darbvirsmas pēdējo fona attēlu un ekrānsaudzētāju gaišajā un tumšajā režīmā vai piešķirt displejam fona attēla priekšiestatījumu.</target>
+        <note>55092 - Overview of automatic per-Space appearance tracking and fixed per-display wallpaper presets.</note>
       </trans-unit>
       <trans-unit id="Remember unknown displays for at least" xml:space="preserve">
         <source>Remember unknown displays for at least</source>
@@ -13649,10 +13949,25 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Saglabāt kalibrēšanu</target>
         <note>53477 - Save display calibration action.</note>
       </trans-unit>
+      <trans-unit id="Save Control" xml:space="preserve">
+        <source>Save Control</source>
+        <target state="translated">Saglabāt vadīklu</target>
+        <note>55093 - Saves changes to an existing custom control.</note>
+      </trans-unit>
       <trans-unit id="Save Display Favorite" xml:space="preserve">
         <source>Save Display Favorite</source>
         <target state="translated">Saglabāt displeja favorītu</target>
         <note>54703 - Name of a BetterDisplay action in the Displays section of the macOS Shortcuts library.</note>
+      </trans-unit>
+      <trans-unit id="Save Filter" xml:space="preserve">
+        <source>Save Filter</source>
+        <target state="translated">Saglabāt filtru</target>
+        <note>55093 - Saves changes to an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Save Preset" xml:space="preserve">
+        <source>Save Preset</source>
+        <target state="translated">Saglabāt priekšiestatījumu</target>
+        <note>55092 - Saves a new or edited wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Save a server with the same settings and reload the client's tools." xml:space="preserve">
         <source>Save a server with the same settings and reload the client's tools.</source>
@@ -13733,6 +14048,16 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>Screen brightness is changed to a desired level (when originally higher) upon screen saver start or lock.</source>
         <target state="translated">Ekrāna spilgtums tiek mainīts uz vēlamo līmeni (ja sākotnēji tas bija augstāks), kad tiek aktivizēts ekrānsaudzētājs vai bloķēšana.</target>
         <note>53477 - Screen saver and lock dimming help.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: %@" xml:space="preserve">
+        <source>Screen saver: %@</source>
+        <target state="translated">Ekrānsaudzētājs: %@</target>
+        <note>55092 - Wallpaper preview caption. %@ is the name of the separately captured screen saver.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: none" xml:space="preserve">
+        <source>Screen saver: none</source>
+        <target state="translated">Ekrānsaudzētājs: nav</target>
+        <note>55092 - Wallpaper preview caption when no screen saver has been captured.</note>
       </trans-unit>
       <trans-unit id="Screen with the mouse pointer" xml:space="preserve">
         <source>Screen with the mouse pointer</source>
@@ -14844,11 +15169,6 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Parāda neuzkrītošus pelēkus punktus piemērotos atstatumos uz skaitliskajiem slīdņiem. Skala pielāgojas vērtību diapazonam un pieejamajai vietai, izmantojot noklusējuma vai neitrālo vērtību kā atskaites punktu.</target>
         <note>53943 - Help for adaptive slider scales: gray dots subdivide numeric ranges and adapt to track width. Default or neutral is the unadjusted reference value, which need not be the midpoint; the dots do not add snapping.</note>
       </trans-unit>
-      <trans-unit id="Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
-        <source>Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
-        <target state="translated">Rāda OSD kā tiešraides aktivitāti, lai macOS varētu novērst pārklāšanos ar citām aktivitātēm, kas jau ir Dynamic Island. Tas pievieno nelielu aizkavi, atspējo regulēšanu ar slīdņiem un citos displejos rāda aktivitātes minimālo skatu. Ja mērķis nav aktīvais displejs (ekrāns ar logu vai darbvirsmu fokusā), tiek izmantots atlasītais OSD stils.</target>
-        <note>54419 - Help for the system-managed Live Activity option, which lets macOS coordinate space with other activities at the cost of a small delay and loss of slider interaction. Active means window/desktop focus; minimal is the system’s small presentation on other screens, not the Mini bar-length choice.</note>
-      </trans-unit>
       <trans-unit id="Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style." xml:space="preserve">
         <source>Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style.</source>
         <target state="translated">Rāda OSD Dynamic Island apgabalā, ja mērķa displejam ir Dynamic Island un tas izmanto malu attiecību „Pilns”. Pretējā gadījumā tiek izmantots atlasītais OSD stils.</target>
@@ -15549,6 +15869,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Atbalsta mainīgu atsvaidzes intensitāti</target>
         <note>53477 - Display capability field.</note>
       </trans-unit>
+      <trans-unit id="Suppress hardware readings" xml:space="preserve">
+        <source>Suppress hardware readings</source>
+        <target state="translated">Ignorēt aparatūras rādījumus</target>
+        <note>55077 - Per-display switch to ignore the physical ambient light sensor even for individual readings.</note>
+      </trans-unit>
       <trans-unit id="Surround Decoder: %@" xml:space="preserve">
         <source>Surround Decoder: %@</source>
         <target state="translated">Telpiskās skaņas dekodētājs: %@</target>
@@ -15729,6 +16054,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Sinhronizēt vērtību izmaiņas (delta) no avotiem uz mērķiem. Tas palīdz saglabāt sākotnējās vērtību atšķirības starp avotu un mērķi (līdz tiek sasniegts minimums vai maksimums). Kad šī opcija ir atspējota, tiek sinhronizētas absolūtās vērtības.</target>
         <note>53477 - Delta versus absolute synchronization help.</note>
       </trans-unit>
+      <trans-unit id="System Appearance" xml:space="preserve">
+        <source>System Appearance</source>
+        <target state="translated">Sistēmas izskats</target>
+        <note>55084 - Tools submenu and matching Menu Contents and Keyboard Shortcuts headings for macOS appearance controls such as Dark Mode, True Tone and Night Shift.</note>
+      </trans-unit>
       <trans-unit id="System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio…." xml:space="preserve">
         <source>System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio….</source>
         <target state="translated">Nepieciešama atļauja ierakstīt tikai sistēmas audio. Izmantojiet „Iespējot piekļuvi audio” sadaļā „Konfigurēt programmatūras audio…”.</target>
@@ -15739,15 +16069,15 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <target state="translated">Sistēmas krāsu profils</target>
         <note>53477 - System color profile label.</note>
       </trans-unit>
-      <trans-unit id="System Colors" xml:space="preserve">
-        <source>System Colors</source>
-        <target state="translated">Sistēmas krāsas</target>
-        <note>53477 - System colors appearance option.</note>
-      </trans-unit>
       <trans-unit id="System Configuration and Flexible Scaling" xml:space="preserve">
         <source>System Configuration and Flexible Scaling</source>
         <target state="translated">Sistēmas konfigurācija un elastīgā mērogošana</target>
         <note>53477 - Display configuration settings section.</note>
+      </trans-unit>
+      <trans-unit id="System Default" xml:space="preserve">
+        <source>System Default</source>
+        <target state="translated">Sistēmas noklusējums</target>
+        <note>55092 - Wallpaper preview name for the default desktop supplied by the installed version of macOS.</note>
       </trans-unit>
       <trans-unit id="System OSD" xml:space="preserve">
         <source>System OSD</source>
@@ -15828,6 +16158,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>Target FPS</source>
         <target state="translated">Mērķa FPS</target>
         <note>53477 - Target frames per second setting.</note>
+      </trans-unit>
+      <trans-unit id="Target Light Level" xml:space="preserve">
+        <source>Target Light Level</source>
+        <target state="translated">Vēlamais gaismas līmenis</target>
+        <note>55066 - System Colors slider for the ambient light level in lux midway between the on and off thresholds.</note>
       </trans-unit>
       <trans-unit id="Target default resolution" xml:space="preserve">
         <source>Target default resolution</source>
@@ -15988,6 +16323,11 @@ Ne visi displeji atbalsta ekrāna vadības darbības. Šīs darbības dažiem di
         <source>The app automatically attempts to reconnect all displays when no eligible display remains connected. Virtual displays do not count as an eligible additional display, including some virtual external display solutions. This option is inactive while allowing all displays to be disconnected.</source>
         <target state="translated">Lietotne automātiski mēģina atkārtoti savienot visus displejus, ja vairs nav pievienots neviens atbilstošs displejs. Virtuālie displeji netiek uzskatīti par atbilstošu papildu displeju, tostarp daži virtuālo ārējo displeju risinājumi. Šī opcija ir neaktīva, kamēr ir atļauta visu displeju atvienošana.</target>
         <note>53575 - Connection management safety help. Virtual displays, including some virtual external display solutions, do not count as an eligible additional display for either disconnect safety or automatic recovery; keep the wording generic.</note>
+      </trans-unit>
+      <trans-unit id="The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP)." xml:space="preserve">
+        <source>The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP).</source>
+        <target state="translated">Lietotne aprēķina iekļauto displeju pašreizējo apkārtējās gaismas rādījumu vidējo vērtību. Rādījumus var sniegt displeja sensors vai pielāgots sensors, izmantojot integrāciju (CLI, DNC, HTTP vai MCP).</target>
+        <note>55077 - Introduction to per-display ambient light settings. CLI, DNC, HTTP and MCP are integration methods for supplying sensor data.</note>
       </trans-unit>
       <trans-unit id="The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation." xml:space="preserve">
         <source>The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation.</source>
@@ -16202,6 +16542,21 @@ This operation does not reset the display itself.</source>
         <target state="translated">Noklusējuma ievades avotu saraksts atspoguļo biežāk sastopamos piešķīrumus, bet faktiskais saraksts atšķiras atkarībā no displeja ražotāja/modeļa. Ja ievades vadība nedarbojas, dažiem jaunākiem LG displejiem izmēģiniet pārslēgu „LG alt”!</target>
         <note>53484 - Help above the DDC input-source table. Preserve the literal LG alt column label when referring to its toggle for alternative LG input codes.</note>
       </trans-unit>
+      <trans-unit id="The default size comes from an associated display and may change when the virtual screen reconnects." xml:space="preserve">
+        <source>The default size comes from an associated display and may change when the virtual screen reconnects.</source>
+        <target state="translated">Noklusējuma izmēru nosaka pēc saistītā displeja izmēra, un tas var mainīties, atkārtoti pievienojot virtuālo ekrānu.</target>
+        <note>55004 - Info below Reported diagonal size. An associated display supplied the remembered default diagonal, which can change on reconnect.</note>
+      </trans-unit>
+      <trans-unit id="The default size was previously determined from an associated display." xml:space="preserve">
+        <source>The default size was previously determined from an associated display.</source>
+        <target state="translated">Noklusējuma izmērs iepriekš tika noteikts pēc saistītā displeja izmēra.</target>
+        <note>55004 - Info below Reported diagonal size when automatic updates are off. The last diagonal from an associated display is still the default.</note>
+      </trans-unit>
+      <trans-unit id="The default will switch to Remember by Appearance. Displays using this preset will follow that default." xml:space="preserve">
+        <source>The default will switch to Remember by Appearance. Displays using this preset will follow that default.</source>
+        <target state="translated">Noklusējums būs “Atcerēties pēc izskata”. Displeji ar šo priekšiestatījumu sekos jaunajam noklusējumam.</target>
+        <note>55092 - Deletion warning when removing the preset used as the default. Remember by Appearance is the name of the automatic wallpaper option.</note>
+      </trans-unit>
       <trans-unit id="The destination display where the stream should appear." xml:space="preserve">
         <source>The destination display where the stream should appear.</source>
         <target state="translated">Mērķa displejs, kurā jārāda straume.</target>
@@ -16401,6 +16756,11 @@ This operation does not reset the display itself.</source>
         <source>The logical CEC address used for remote, volume and power commands. TV is the usual target.</source>
         <target state="translated">Loģiskā CEC adrese, kas izmantota tālvadības, skaļuma un strāvas komandām. Parasti mērķis ir TV.</target>
         <note>53477 - HDMI-CEC logical address setting help.</note>
+      </trans-unit>
+      <trans-unit id="The macOS wallpaper configuration is unavailable or unsupported." xml:space="preserve">
+        <source>The macOS wallpaper configuration is unavailable or unsupported.</source>
+        <target state="translated">macOS fona attēla konfigurācija nav pieejama vai netiek atbalstīta.</target>
+        <note>55092 - The app cannot read or recognize the macOS wallpaper configuration.</note>
       </trans-unit>
       <trans-unit id="The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu)." xml:space="preserve">
         <source>The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu).</source>
@@ -16606,6 +16966,16 @@ Kļūmes gadījumā fiziski atvienojiet un atkārtoti pievienojiet displeju.</ta
         <target state="translated">Fiziskais displejs, kas jāsasaista ar virtuālo ekrānu vai kuram šī saistība jāatceļ.</target>
         <note>54716 - Describes the “Physical Display” parameter for Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="The preset applies to every Space on the display. Changes in System Settings won’t update the preset." xml:space="preserve">
+        <source>The preset applies to every Space on the display. Changes in System Settings won’t update the preset.</source>
+        <target state="translated">Priekšiestatījums attiecas uz visām displeja darbvirsmām. Izmaiņas sistēmas iestatījumos to neatjaunina.</target>
+        <note>55092 - Describes a fixed wallpaper preset. Later edits in System Settings do not update it.</note>
+      </trans-unit>
+      <trans-unit id="The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces." xml:space="preserve">
+        <source>The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces.</source>
+        <target state="translated">Priekšiestatījums aizstās fona attēlu visās katra skartā displeja darbvirsmās. Lai katrai saglabātu savu fona attēlu, izvēlieties “Atcerēties pēc izskata”.</target>
+        <note>55092 - Confirmation before applying a wallpaper preset to every Space. Remember by Appearance preserves per-Space differences.</note>
+      </trans-unit>
       <trans-unit id="The privileged helper did not reply in time." xml:space="preserve">
         <source>The privileged helper did not reply in time.</source>
         <target state="translated">Priviliģētais palīgprocess laikus neatbildēja.</target>
@@ -16710,6 +17080,11 @@ Kļūmes gadījumā fiziski atvienojiet un atkārtoti pievienojiet displeju.</ta
         <source>The server is stopped. Check the port in %@.</source>
         <target state="translated">Serveris ir apturēts. Pārbaudiet portu sadaļā „%@”.</target>
         <note>54696 - Shown when an enabled HTTP listener is not running. %@ is the localized Integration &amp; Security Settings title.</note>
+      </trans-unit>
+      <trans-unit id="The settings were saved, but WallpaperAgent could not be restarted." xml:space="preserve">
+        <source>The settings were saved, but WallpaperAgent could not be restarted.</source>
+        <target state="translated">Iestatījumi saglabāti, bet neizdevās restartēt WallpaperAgent.</target>
+        <note>55092 - Reports a partial failure after saving wallpaper settings. Keep the macOS process name WallpaperAgent unchanged.</note>
       </trans-unit>
       <trans-unit id="The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically." xml:space="preserve">
         <source>The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically.</source>
@@ -17006,6 +17381,11 @@ Kļūmes gadījumā fiziski atvienojiet un atkārtoti pievienojiet displeju.</ta
         <target state="translated">Šī pielāgotā vadīkla atlasītajam displejam nav pieejama.</target>
         <note>54703 - Prompt or feedback shown by Shortcuts or spoken by Siri when configuring or running a BetterDisplay action.</note>
       </trans-unit>
+      <trans-unit id="This display follows the default in Overview &gt; Wallpaper and Screen Saver." xml:space="preserve">
+        <source>This display follows the default in Overview &gt; Wallpaper and Screen Saver.</source>
+        <target state="translated">Šajā displejā tiek izmantots sadaļas “Pārskats &gt; Fona attēls un ekrānsaudzētājs” noklusējuma iestatījums.</target>
+        <note>55095 - Help for Follow Default Configuration in a display’s settings. The path points to the app’s wallpaper settings in Overview.</note>
+      </trans-unit>
       <trans-unit id="This display group has no member displays." xml:space="preserve">
         <source>This display group has no member displays.</source>
         <target state="translated">Šai displeja grupai nav dalībnieku displeju.</target>
@@ -17171,6 +17551,11 @@ Vai tiešām vēlaties turpināt?</target>
         <target state="translated">Tas nodrošina tīrāku izskatu, kad slīdņi netiek aktīvi izmantoti.</target>
         <note>53477 - Hide inactive slider labels setting help.</note>
       </trans-unit>
+      <trans-unit id="This requires a third-party HDR display. None is currently connected." xml:space="preserve">
+        <source>This requires a third-party HDR display. None is currently connected.</source>
+        <target state="translated">Nepieciešams cita ražotāja HDR displejs. Pašlaik neviens šāds displejs nav pievienots.</target>
+        <note>55066 - Warning below Disable Both in HDR Mode. This setting turns off True Tone and Night Shift when switching an external non-Apple display to HDR.</note>
+      </trans-unit>
       <trans-unit id="This requires enabled Auto Brightness." xml:space="preserve">
         <source>This requires enabled Auto Brightness.</source>
         <target state="translated">Opcijai „Automātiskais spilgtums” jābūt ieslēgtai.</target>
@@ -17299,6 +17684,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <target state="translated">Tas tiks rādīts kā vadīklas nosaukums visā lietotnē. Tam jābūt unikālam, lai izvairītos no neskaidrībām.</target>
         <note>53477 - Custom control name field help.</note>
       </trans-unit>
+      <trans-unit id="Threshold Spread" xml:space="preserve">
+        <source>Threshold Spread</source>
+        <target state="translated">Sliekšņu starpība</target>
+        <note>55066 - System Colors slider for the full difference in lux between the on and off thresholds, centered on the target light level.</note>
+      </trans-unit>
       <trans-unit id="Timeout" xml:space="preserve">
         <source>Timeout</source>
         <target state="translated">Noildze</target>
@@ -17318,6 +17708,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <source>Title Bar &amp; Window Controls</source>
         <target state="translated">Virsraksta josla un loga vadīklas</target>
         <note>53477 - Toggle for showing the title bar and window controls in PIP, selected-content stream, and filter windows. Keep this menu label compact.</note>
+      </trans-unit>
+      <trans-unit id="To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">Lai katram displejam atsevišķi iestatītu fona attēlu, izslēdziet “Rādīt visās darbvirsmās (Show on all Spaces)” sadaļā “Sistēmas iestatījumi &gt; Fona attēls (Wallpaper)”.</target>
+        <note>55095 - Warning below a display’s wallpaper setting while macOS shares the wallpaper. Show on all Spaces is the switch in System Settings &gt; Wallpaper.</note>
       </trans-unit>
       <trans-unit id="To control features that have an on/off state. Can be used for group-level synchronization." xml:space="preserve">
         <source>To control features that have an on/off state. Can be used for group-level synchronization.</source>
@@ -17654,6 +18049,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <target state="translated">True Tone izslēgts ar HDR pārslēgu</target>
         <note>53477 - True Tone disabled notification.</note>
       </trans-unit>
+      <trans-unit id="Try Again" xml:space="preserve">
+        <source>Try Again</source>
+        <target state="translated">Mēģināt vēlreiz</target>
+        <note>55092 - Retries applying the wallpaper configuration after an error.</note>
+      </trans-unit>
       <trans-unit id="Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled." xml:space="preserve">
         <source>Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled.</source>
         <target state="translated">Izmēģiniet jaunākās funkcijas, piesakoties kā pirmsizlaides testētājs. Ja jau izmantojat pirmsizlaides versiju, saņemsiet pirmsizlaides atjauninājumus līdz nākamajam stabilajam laidienam arī tad, ja šī opcija ir atspējota.</target>
@@ -17783,6 +18183,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <source>Turn off screen when combined brightness is set to zero</source>
         <target state="translated">Izslēgt ekrānu, kad kombinētais spilgtums ir iestatīts uz nulli</target>
         <note>53477 - Zero combined brightness screen-off setting.</note>
+      </trans-unit>
+      <trans-unit id="Turn off to exclude this display from the app-wide reading. You can still check its reading separately." xml:space="preserve">
+        <source>Turn off to exclude this display from the app-wide reading. You can still check its reading separately.</source>
+        <target state="translated">Izslēdziet, lai neiekļautu šo displeju lietotnes kopējā rādījumā. Displeja rādījumu joprojām var pārbaudīt atsevišķi.</target>
+        <note>55077 - Disabling participation in ambient light aggregation leaves the individual reading accessible.</note>
       </trans-unit>
       <trans-unit id="Turn screen off" xml:space="preserve">
         <source>Turn screen off</source>
@@ -18204,11 +18609,6 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <target state="translated">Izmantot gaišo izskatu</target>
         <note>53983 - OSD appearance picker option that forces a light OSD independently of the system appearance, when adaptive background is disabled.</note>
       </trans-unit>
-      <trans-unit id="Use Live Activity for Dynamic Island OSD" xml:space="preserve">
-        <source>Use Live Activity for Dynamic Island OSD</source>
-        <target state="translated">Izmantot tiešraides aktivitāti OSD Dynamic Island</target>
-        <note>54419 - Default-off child of Prefer Dynamic Island OSD, selecting a read-only macOS Live Activity instead of the interactive app-drawn capsule. This variant also requires the destination to be the window/desktop focus display.</note>
-      </trans-unit>
       <trans-unit id="Use Metal for image adjustments" xml:space="preserve">
         <source>Use Metal for image adjustments</source>
         <target state="translated">Izmantot Metal attēla regulējumiem</target>
@@ -18238,6 +18638,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <source>Use an alternate icon when the app is configured to prevent display sleep.</source>
         <target state="translated">Izmantot alternatīvu ikonu, kad lietotne ir konfigurēta novērst displeja miegu.</target>
         <note>53477 - Alternate menu icon setting help.</note>
+      </trans-unit>
+      <trans-unit id="Use animated glass OSD backdrop when live activity is present" xml:space="preserve">
+        <source>Use animated glass OSD backdrop when live activity is present</source>
+        <target state="translated">Izmantot animētu stikla fonu OSD, kad redzama tiešraides aktivitāte</target>
+        <note>55044 - Toggle for the optional glass background and glow on the custom on-screen display (OSD) when a native Live Activity is visible.</note>
       </trans-unit>
       <trans-unit id="Use app menu icon above to open/close." xml:space="preserve">
         <source>Use app menu icon above to open/close.</source>
@@ -18274,6 +18679,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <target state="translated">Izmantot skaņas izslēgšanas/ieslēgšanas metodes</target>
         <note>53477 - Device mute command method setting.</note>
       </trans-unit>
+      <trans-unit id="Use native Live Activity for Dynamic Island OSD" xml:space="preserve">
+        <source>Use native Live Activity for Dynamic Island OSD</source>
+        <target state="translated">Izmantot macOS iebūvēto tiešraides aktivitāti OSD rādīšanai Dynamic Island</target>
+        <note>55043 - Optional native macOS Live Activity for the Dynamic Island on-screen display (OSD). This setting selects the system-managed, read-only presentation.</note>
+      </trans-unit>
       <trans-unit id="Use native volume and mute control for the associated audio device" xml:space="preserve">
         <source>Use native volume and mute control for the associated audio device</source>
         <target state="translated">Izmantot sistēmas skaļuma un skaņas izslēgšanas vadību saistītajai audio ierīcei</target>
@@ -18293,6 +18703,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <source>Use segmented OSD value bar</source>
         <target state="translated">Lietot segmentētu OSD vērtības joslu</target>
         <note>54320 - Toggle for segmented value meters in app-drawn OSD styles and Live Activity feedback, including its minimal ring. Mini-length unexpanded Live Activity bars remain continuous; value bar does not imply an interactive slider.</note>
+      </trans-unit>
+      <trans-unit id="Use separate Light and Dark Mode wallpapers" xml:space="preserve">
+        <source>Use separate Light and Dark Mode wallpapers</source>
+        <target state="translated">Lietot atšķirīgus fona attēlus gaišajā un tumšajā režīmā</target>
+        <note>55092 - Toggle to capture a separate wallpaper for each of the two macOS appearances.</note>
       </trans-unit>
       <trans-unit id="Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon." xml:space="preserve">
         <source>Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon.</source>
@@ -18323,6 +18738,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <source>Use the units of the chosen audio control, such as 0 to 1 for volume or decibels for gain.</source>
         <target state="translated">Izmantojiet izvēlētās audio vadīklas mērvienības, piemēram, diapazonu no 0 līdz 1 skaļumam vai decibelus pastiprinājumam.</target>
         <note>54716 - Describes the “Value” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Use this display and other low-priority displays only when no higher-priority reading is available." xml:space="preserve">
+        <source>Use this display and other low-priority displays only when no higher-priority reading is available.</source>
+        <target state="translated">Šo un citus zemas prioritātes displejus izmanto tikai tad, ja nav pieejams neviens augstākas prioritātes rādījums.</target>
+        <note>55077 - All low-priority displays with valid readings contribute together only if normal sources are unavailable.</note>
       </trans-unit>
       <trans-unit id="Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device." xml:space="preserve">
         <source>Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device.</source>
@@ -18599,6 +19019,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <target state="translated">Virtuālais ekrāns seko displeja orientācijai</target>
         <note>53477 - Virtual screen association orientation setting.</note>
       </trans-unit>
+      <trans-unit id="Virtual screen follows display size" xml:space="preserve">
+        <source>Virtual screen follows display size</source>
+        <target state="translated">Virtuālais ekrāns pielāgojas displeja izmēram</target>
+        <note>55004 - Association Settings switch for using an associated display’s physical diagonal as the virtual screen’s default size in inches.</note>
+      </trans-unit>
       <trans-unit id="Virtual screen group members can be sync sources." xml:space="preserve">
         <source>Virtual screen group members can be sync sources.</source>
         <target state="translated">Grupas dalībnieki, kas ir virtuālie ekrāni, var būt sinhronizācijas avoti.</target>
@@ -18774,6 +19199,21 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <target state="translated">Pamodināt pēc noteikšanas</target>
         <note>53477 - Device wake on detection setting.</note>
       </trans-unit>
+      <trans-unit id="Wallpaper Presets" xml:space="preserve">
+        <source>Wallpaper Presets</source>
+        <target state="translated">Fona attēla priekšiestatījumi</target>
+        <note>55092 - Heading for reusable wallpaper and screen saver presets.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper and Screen Saver" xml:space="preserve">
+        <source>Wallpaper and Screen Saver</source>
+        <target state="translated">Fona attēls un ekrānsaudzētājs</target>
+        <note>55092 - Heading and navigation destination for wallpaper and screen saver settings.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper configuration" xml:space="preserve">
+        <source>Wallpaper configuration</source>
+        <target state="translated">Fona attēla konfigurācija</target>
+        <note>55092 - Per-display picker for inheriting, remembering, assigning or opting out of wallpaper settings.</note>
+      </trans-unit>
       <trans-unit id="Warm/Cool Balance" xml:space="preserve">
         <source>Warm/Cool Balance</source>
         <target state="translated">Silto/vēso toņu balanss</target>
@@ -18844,6 +19284,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <target state="translated">Kad skaļums sasniedz 0⁠%…</target>
         <note>53627 - Audio settings section for choosing what happens when the volume reaches zero percent, including whether to use the configured mute and unmute methods.</note>
       </trans-unit>
+      <trans-unit id="When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop." xml:space="preserve">
+        <source>When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop.</source>
+        <target state="translated">Kad Dynamic Island ir redzama tiešraides aktivitāte, pielāgotā OSD fons pakāpeniski iegūst stikla izskatu un ap sistēmas animāciju parādās viegls mirdzums. Ja vēlaties vienkāršāku tumšu fonu, izslēdziet šo opciju.</target>
+        <note>55050 - Animated glass is on by default for the custom Dynamic Island OSD. Turning it off uses a simpler dark backdrop around the native Live Activity.</note>
+      </trans-unit>
       <trans-unit id="When a Window is Open" xml:space="preserve">
         <source>When a Window is Open</source>
         <target state="translated">Kad logs ir atvērts</target>
@@ -18908,6 +19353,11 @@ Varat aizvērt šo paziņojumu — tādā gadījumā izmaiņas tiks lietotas, ka
         <source>When the display is set as main, the lower limit is 30⁠% for combined or software brightness, 10⁠% for Apple hardware brightness, 0⁠% for DDC hardware brightness.</source>
         <target state="translated">Kad displejs ir iestatīts kā galvenais, apakšējā robeža ir 30⁠% kombinētajam vai programmatūras spilgtumam, 10⁠% Apple aparatūras spilgtumam, 0⁠% DDC aparatūras spilgtumam.</target>
         <note>53477 - Main display safe minimum brightness help.</note>
+      </trans-unit>
+      <trans-unit id="When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence." xml:space="preserve">
+        <source>When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence.</source>
+        <target state="translated">Pievienojot virtuālo ekrānu, par tā noklusējuma izmēru tiek izmantots saistītā displeja diagonāles garums. Ja ir pievienoti vairāki saistītie displeji, to izmēriem jāsakrīt. Pēdējais atbilstošais izmērs tiek saglabāts arī tad, ja noņemat saiti vai izslēdzat šo opciju. Manuāli ievadītajam izmēram ir priekšroka.</target>
+        <note>55004 - Help for Virtual screen follows display size. The diagonal is a physical length, and the association is a saved link between a virtual screen and a display.</note>
       </trans-unit>
       <trans-unit id="When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset." xml:space="preserve">
         <source>When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset.</source>

@@ -1506,6 +1506,16 @@ Check your network connection and firewall settings.</source>
         <target state="translated">앱이 색상표를 조정하는 다른 앱의 간섭을 감지하면 팝업 알림이 표시됩니다. 문제 해결에 유용합니다.</target>
         <note>53477 - Color-table interference notification setting help.</note>
       </trans-unit>
+      <trans-unit id="A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display." xml:space="preserve">
+        <source>A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display.</source>
+        <target state="translated">프리셋은 한 모드 또는 두 모드 모두의 배경화면과 선택적으로 화면 보호기를 저장합니다. 위에서 또는 디스플레이의 ‘일반 설정 &gt; 배경화면 구성’에서 선택하면 해당 디스플레이의 모든 Spaces에 적용됩니다.</target>
+        <note>55092 - Explains how a named wallpaper preset can cover all macOS Spaces on a display. Appearances are Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="A preset with this name already exists." xml:space="preserve">
+        <source>A preset with this name already exists.</source>
+        <target state="translated">같은 이름의 프리셋이 이미 있습니다.</target>
+        <note>55092 - Validation error in the wallpaper preset name field. Preset names must be unique.</note>
+      </trans-unit>
       <trans-unit id="A signed percentage change. For example, use -10 to decrease the value by ten percentage points." xml:space="preserve">
         <source>A signed percentage change. For example, use -10 to decrease the value by ten percentage points.</source>
         <target state="translated">부호가 있는 백분율 변화량입니다. 예를 들어 10퍼센트포인트 낮추려면 -10을 사용하십시오.</target>
@@ -1760,6 +1770,11 @@ Check your network connection and firewall settings.</source>
         <source>Add Stream Configuration</source>
         <target state="translated">스트리밍 구성 추가</target>
         <note>53484 - Adds another configuration in the screen streaming menu; keep this action label compact.</note>
+      </trans-unit>
+      <trans-unit id="Add Wallpaper Preset…" xml:space="preserve">
+        <source>Add Wallpaper Preset…</source>
+        <target state="translated">배경화면 프리셋 추가…</target>
+        <note>55092 - Opens the editor for a new wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Add a Window or Screen Stream Configuration" xml:space="preserve">
         <source>Add a Window or Screen Stream Configuration</source>
@@ -2269,10 +2284,10 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">연결된 디스플레이에서 사용자 정의 색상 프로파일을 사용할 때 색상표 조정을 허용하면 화면이 검게 변할 수 있습니다. 이 옵션을 끄면 연결된 디스플레이 중 하나라도 사용자별 또는 공유 사용자 정의 색상 프로파일을 사용할 때 모든 디스플레이의 색상표 조정이 비활성화됩니다.</target>
         <note>53695 - Help for the global custom-profile compatibility option. Color table control modifies display gamma tables; the restriction affects every display, not just the one using a custom profile.</note>
       </trans-unit>
-      <trans-unit id="Allows AI clients to discover and use BetterDisplay tools at the server URL." xml:space="preserve">
-        <source>Allows AI clients to discover and use BetterDisplay tools at the server URL.</source>
-        <target state="translated">AI 클라이언트가 서버 URL을 통해 BetterDisplay 도구를 검색하고 사용할 수 있도록 합니다.</target>
-        <note>54689 - Help below the experimental MCP HTTP server switch. AI clients use the server URL to discover and invoke BetterDisplay tools.</note>
+      <trans-unit id="Allows AI clients to discover and use the app’s tools at the server URL." xml:space="preserve">
+        <source>Allows AI clients to discover and use the app’s tools at the server URL.</source>
+        <target state="translated">AI 클라이언트가 서버 URL을 통해 앱 도구를 검색하고 사용할 수 있도록 합니다.</target>
+        <note>55104 - Help below the local MCP HTTP server switch in Integration &amp; AI. AI clients use the server URL to discover and call the app’s tools.</note>
       </trans-unit>
       <trans-unit id="Allows access to app functionality via HTTP requests." xml:space="preserve">
         <source>Allows access to app functionality via HTTP requests.</source>
@@ -2359,6 +2374,11 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">주변광</target>
         <note>54716 - Option in the “Display Sensor” picker for BetterDisplay actions in Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="Ambient Light Configuration" xml:space="preserve">
+        <source>Ambient Light Configuration</source>
+        <target state="translated">주변광 설정</target>
+        <note>55077 - Title of the per-display sheet and button for choosing how ambient light readings are used.</note>
+      </trans-unit>
       <trans-unit id="Ambient Light Sensor" xml:space="preserve">
         <source>Ambient Light Sensor</source>
         <target state="translated">주변광 센서</target>
@@ -2369,10 +2389,20 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">앰비언트 모드</target>
         <note>54703 - Label on a remote control button in the Shortcuts picker.</note>
       </trans-unit>
-      <trans-unit id="Ambient light level: %@ %@" xml:space="preserve">
-        <source>Ambient light level: %1$@ %2$@</source>
-        <target state="translated">주변 조명 레벨: %1$@ %2$@</target>
-        <note>53477 - Ambient light reading; placeholders are the numeric value and unit, kept together.</note>
+      <trans-unit id="Ambient light reading unavailable" xml:space="preserve">
+        <source>Ambient light reading unavailable</source>
+        <target state="translated">주변광 측정값을 가져올 수 없음</target>
+        <note>55085 - Short warning in System Appearance replacing the lux value when no current ambient light reading is available. The app supplies the warning icon separately.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@" xml:space="preserve">
+        <source>Ambient light: %@ %@</source>
+        <target state="translated">주변광: %1$@ %2$@</target>
+        <note>55067 - System Colors or Manage Display shows a reading from one display. The placeholders are the ambient light value and its unit (lux), kept together.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@ (aggregated)" xml:space="preserve">
+        <source>Ambient light: %@ %@ (aggregated)</source>
+        <target state="translated">주변광: %1$@ %2$@ (집계값)</target>
+        <note>55077 - System Colors combines readings from multiple displays. The placeholders are the ambient light value and its unit (lux), kept together.</note>
       </trans-unit>
       <trans-unit id="Amount" xml:space="preserve">
         <source>Amount</source>
@@ -2635,6 +2665,21 @@ AliPay available in China.</source>
         <target state="translated">적용됨</target>
         <note>53477 - Status indicating that settings or configuration were applied.</note>
       </trans-unit>
+      <trans-unit id="Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens." xml:space="preserve">
+        <source>Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens.</source>
+        <target state="translated">앱이 외장 디스플레이를 처음 감지할 때만 적용됩니다. AirPlay, DisplayLink 및 가상 화면도 포함됩니다.</target>
+        <note>55092 - The initial wallpaper setting applies once to each newly detected non-built-in display. Keep the product names AirPlay and DisplayLink unchanged.</note>
+      </trans-unit>
+      <trans-unit id="Applies to all displays while Show on all Spaces is on." xml:space="preserve">
+        <source>Applies to all displays while Show on all Spaces is on.</source>
+        <target state="translated">‘모든 Spaces에서 보기’가 켜져 있으면 모든 디스플레이에 적용됩니다.</target>
+        <note>55092 - Explains the scope of the default wallpaper when macOS shares it across displays.</note>
+      </trans-unit>
+      <trans-unit id="Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration." xml:space="preserve">
+        <source>Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration.</source>
+        <target state="translated">디스플레이의 ‘일반 설정 &gt; 배경화면 구성’에서 다른 설정을 지정하지 않으면 적용됩니다.</target>
+        <note>55092 - Points to the per-display override for the default wallpaper configuration. Preserve the settings path.</note>
+      </trans-unit>
       <trans-unit id="Apply" xml:space="preserve">
         <source>Apply</source>
         <target state="translated">적용</target>
@@ -2774,6 +2819,11 @@ AliPay available in China.</source>
         <source>Apply the saved display favorite ${favorite} to the display it belongs to.</source>
         <target state="translated">저장된 디스플레이 즐겨찾기 ${favorite}을(를) 해당 즐겨찾기가 속한 디스플레이에 적용합니다.</target>
         <note>54727 - Shortcuts summary for “Apply Display Favorite”. A saved favorite belongs to a particular display and is applied to that same display.</note>
+      </trans-unit>
+      <trans-unit id="Apply wallpaper preset?" xml:space="preserve">
+        <source>Apply wallpaper preset?</source>
+        <target state="translated">배경화면 프리셋을 적용하겠습니까?</target>
+        <note>55092 - Confirmation title before replacing wallpapers on all Spaces for the affected displays.</note>
       </trans-unit>
       <trans-unit id="Appropriate displays are available for a configured synchronization, UI scale matching or layout protection." xml:space="preserve">
         <source>Appropriate displays are available for a configured synchronization, UI scale matching or layout protection.</source>
@@ -3053,10 +3103,20 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">자동 밝기</target>
         <note>54796 - Automatic brightness control label. Reused in macOS Control Center (feature picker).</note>
       </trans-unit>
+      <trans-unit id="Auto Dark Mode on Low Light" xml:space="preserve">
+        <source>Auto Dark Mode on Low Light</source>
+        <target state="translated">어두울 때 다크 모드 자동 전환</target>
+        <note>55071 - Single-line System Colors toggle that turns Dark Mode on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
+      </trans-unit>
       <trans-unit id="Auto Light" xml:space="preserve">
         <source>Auto Light</source>
         <target state="translated">자동 밝기</target>
         <note>54809 - Compact Control Center title for Auto Brightness. Keep the translation short enough for the first line above the display name.</note>
+      </trans-unit>
+      <trans-unit id="Auto Night Shift on Low Light" xml:space="preserve">
+        <source>Auto Night Shift on Low Light</source>
+        <target state="translated">어두울 때 Night Shift 자동 전환</target>
+        <note>55071 - Single-line System Colors toggle that turns Night Shift on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
       </trans-unit>
       <trans-unit id="Auto-Configuration Done" xml:space="preserve">
         <source>Auto-Configuration Done</source>
@@ -3247,6 +3307,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Back to DDC Controls…</source>
         <target state="translated">DDC 기능으로 돌아가기...</target>
         <note>53477 - Navigation back to DDC controls.</note>
+      </trans-unit>
+      <trans-unit id="Back to Display Settings…" xml:space="preserve">
+        <source>Back to Display Settings…</source>
+        <target state="translated">디스플레이 설정으로 돌아가기…</target>
+        <note>55095 - Button returning from the wallpaper sheet to the settings of the display that opened it.</note>
       </trans-unit>
       <trans-unit id="Backlight" xml:space="preserve">
         <source>Backlight</source>
@@ -3593,6 +3658,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">밝기, 비디오 조정 단축키가 제어할 디스플레이:</target>
         <note>53477 - Selector determining which displays keyboard brightness/video controls affect.</note>
       </trans-unit>
+      <trans-unit id="Brightness Nits Ranges" xml:space="preserve">
+        <source>Brightness Nits Ranges</source>
+        <target state="translated">밝기 니트 범위</target>
+        <note>55077 - Title of the per-display sheet and button for setting brightness ranges in nits, a unit of luminance.</note>
+      </trans-unit>
       <trans-unit id="Brightness Upscaling" xml:space="preserve">
         <source>Brightness Upscaling</source>
         <target state="translated">밝기 업스케일링</target>
@@ -3808,6 +3878,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">기능</target>
         <note>53477 - Device capability information label.</note>
       </trans-unit>
+      <trans-unit id="Capture" xml:space="preserve">
+        <source>Capture</source>
+        <target state="translated">가져오기</target>
+        <note>55092 - Saves the current macOS wallpaper selection in a preset. This is not a screenshot action.</note>
+      </trans-unit>
+      <trans-unit id="Capture Dark Mode wallpaper" xml:space="preserve">
+        <source>Capture Dark Mode wallpaper</source>
+        <target state="translated">다크 모드 배경화면 가져오기</target>
+        <note>55092 - VoiceOver label distinguishing the Dark Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
+      <trans-unit id="Capture Light Mode wallpaper" xml:space="preserve">
+        <source>Capture Light Mode wallpaper</source>
+        <target state="translated">라이트 모드 배경화면 가져오기</target>
+        <note>55092 - VoiceOver label distinguishing the Light Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
       <trans-unit id="Center" xml:space="preserve">
         <source>Center</source>
         <target state="translated">중앙</target>
@@ -3902,6 +3987,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Changing this setting does not affect existing known displays. The display identification method can be changed on a per display basis under each display's additional settings.</source>
         <target state="translated">이 설정을 변경해도 기존의 알려진 디스플레이에는 영향을 미치지 않습니다. 디스플레이 식별 방식은 각 디스플레이의 추가 설정에서 디스플레이별로 변경할 수 있습니다.</target>
         <note>53477 - Default display identification method help; existing devices retain their per-display method.</note>
+      </trans-unit>
+      <trans-unit id="Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes." xml:space="preserve">
+        <source>Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes.</source>
+        <target state="translated">배경화면을 변경하면 데스크탑이 잠시 새로 고쳐질 수 있습니다. 이 기능은 macOS 배경화면 저장소를 사용하므로 macOS 변경 시 업데이트가 필요할 수 있습니다.</target>
+        <note>55092 - Experimental feature notice about a brief desktop refresh and compatibility with future macOS versions.</note>
       </trans-unit>
       <trans-unit id="Channel Down" xml:space="preserve">
         <source>Channel Down</source>
@@ -4142,6 +4232,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Choose a value from 0 to 1.</source>
         <target state="translated">0에서 1 사이의 값을 선택하십시오.</target>
         <note>54716 - Shortcuts input prompt for a normalized brightness or volume. Zero is the minimum and one is the maximum.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver.</source>
+        <target state="translated">시스템 설정에서 배경화면을 선택한 다음 ‘가져오기’를 클릭하여 공용 배경화면과 주 디스플레이의 화면 보호기를 저장하십시오.</target>
+        <note>55092 - Preset capture instructions for a shared wallpaper when the main display’s screen saver is included.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper.</source>
+        <target state="translated">시스템 설정에서 배경화면을 선택한 다음 ‘가져오기’를 클릭하여 공용 배경화면을 저장하십시오.</target>
+        <note>55092 - Preset capture instructions when all displays share one wallpaper and the screen saver is excluded.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space.</source>
+        <target state="translated">시스템 설정에서 배경화면을 선택한 다음 ‘가져오기’에서 디스플레이를 선택하십시오. 앱이 해당 디스플레이의 현재 Space 설정을 저장합니다.</target>
+        <note>55092 - Explains how to capture the wallpaper from the selected display’s active macOS Space.</note>
       </trans-unit>
       <trans-unit id="Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard." xml:space="preserve">
         <source>Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard.</source>
@@ -4748,11 +4853,6 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">활성화 규칙 구성</target>
         <note>53477 - Display group activation rule configuration action.</note>
       </trans-unit>
-      <trans-unit id="Configure Brightness Nits Ranges" xml:space="preserve">
-        <source>Configure Brightness Nits Ranges</source>
-        <target state="translated">밝기 니트 범위 구성</target>
-        <note>53477 - Brightness luminance range calibration action.</note>
-      </trans-unit>
       <trans-unit id="Configure Controls…" xml:space="preserve">
         <source>Configure Controls…</source>
         <target state="translated">제어 구성…</target>
@@ -4843,6 +4943,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">가상 화면 구성…</target>
         <note>53477 - Virtual screen configuration action.</note>
       </trans-unit>
+      <trans-unit id="Configure Wallpapers…" xml:space="preserve">
+        <source>Configure Wallpapers…</source>
+        <target state="translated">배경화면 구성…</target>
+        <note>55092 - Opens the wallpaper and screen saver configuration sheet.</note>
+      </trans-unit>
       <trans-unit id="Configure Yamaha AVR…" xml:space="preserve">
         <source>Configure Yamaha AVR…</source>
         <target state="translated">Yamaha AVR 구성…</target>
@@ -4917,6 +5022,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Configuring System…</source>
         <target state="translated">시스템 구성 중…</target>
         <note>53477 - Generic title of a temporary, buttonless progress alert while the app changes system configuration, currently used for color-profile removal. System refers to macOS, and the ellipsis indicates an operation in progress.</note>
+      </trans-unit>
+      <trans-unit id="Confirmation Delay" xml:space="preserve">
+        <source>Confirmation Delay</source>
+        <target state="translated">확인 대기 시간</target>
+        <note>55066 - System Colors slider for how long ambient light must stay beyond the threshold before Dark Mode or Night Shift switches. Match the wording of the nearby countdown confirming low or bright light.</note>
+      </trans-unit>
+      <trans-unit id="Confirming bright light… %@ left" xml:space="preserve">
+        <source>Confirming bright light… %@ left</source>
+        <target state="translated">밝은 환경 확인 중… %@ 남음</target>
+        <note>55066 - System Colors countdown while ambient light stays above the upper threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
+      </trans-unit>
+      <trans-unit id="Confirming low light… %@ left" xml:space="preserve">
+        <source>Confirming low light… %@ left</source>
+        <target state="translated">어두운 환경 확인 중… %@ 남음</target>
+        <note>55066 - System Colors countdown while ambient light stays below the lower threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
       </trans-unit>
       <trans-unit id="Connect" xml:space="preserve">
         <source>Connect</source>
@@ -5247,6 +5367,16 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Could not transfer the administrator authorization to the privileged helper.</source>
         <target state="translated">관리자 인증을 권한 있는 도우미로 전달할 수 없습니다.</target>
         <note>53477 - Error shown when administrator authorization cannot be converted and passed to the privileged helper. ‘Privileged helper’ is the app’s background system service for administrator-level operations.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again." xml:space="preserve">
+        <source>Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again.</source>
+        <target state="translated">배경화면 구성을 적용할 수 없습니다. 시스템 설정에서 ‘배경화면’을 확인하고 다시 시도하십시오.</target>
+        <note>55092 - Error after the app cannot apply the selected wallpaper settings. Wallpaper is a pane in System Settings.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t capture the current wallpaper." xml:space="preserve">
+        <source>Couldn’t capture the current wallpaper.</source>
+        <target state="translated">현재 배경화면을 가져올 수 없습니다.</target>
+        <note>55092 - Alert title when the app cannot read the wallpaper for a preset.</note>
       </trans-unit>
       <trans-unit id="Crash reporting" xml:space="preserve">
         <source>Crash reporting</source>
@@ -5668,10 +5798,10 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">앱 메뉴 아이템 사용자화 - 어떤 항목을 항상 표시할지, 어떤 항목을 메뉴를 확장할 때만 표시할지, 어떤 항목을 숨길지 설정할 수 있습니다.</target>
         <note>53477 - App menu item visibility customization help.</note>
       </trans-unit>
-      <trans-unit id="Customized actions for display connection events, HDR mode changes and system sleep or wake events." xml:space="preserve">
-        <source>Customized actions for display connection events, HDR mode changes and system sleep or wake events.</source>
-        <target state="translated">디스플레이 연결 이벤트, HDR 모드 변경 및 시스템 잠자기 또는 깨우기 이벤트에 대한 사용자 지정 동작입니다.</target>
-        <note>54650 - Introduction in the display’s Event Integration settings. HDR mode changes mean entering or leaving HDR output mode.</note>
+      <trans-unit id="Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events." xml:space="preserve">
+        <source>Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events.</source>
+        <target state="translated">디스플레이 연결 이벤트, HDR 모드 변경, 시스템 화면 모드 변경 및 시스템 잠자기 또는 깨우기 이벤트에 대한 사용자 지정 동작입니다.</target>
+        <note>55006 - Introduction in the display’s Event Integration settings. System appearance changes mean switching between Dark Mode and Light Mode in macOS.</note>
       </trans-unit>
       <trans-unit id="Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism." xml:space="preserve">
         <source>Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism.</source>
@@ -5888,6 +6018,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">다크 모드</target>
         <note>54703 - An option in the “Appearance Setting” picker in Shortcuts.</note>
       </trans-unit>
+      <trans-unit id="Dark Mode enabled" xml:space="preserve">
+        <source>Dark Mode enabled</source>
+        <target state="translated">다크 모드 활성화됨</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Dark Mode, automatically or manually.</note>
+      </trans-unit>
       <trans-unit id="Data link" xml:space="preserve">
         <source>Data link</source>
         <target state="translated">데이터 연결</target>
@@ -5997,6 +6132,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Default and native modes:</source>
         <target state="translated">기본 및 네이티브 모드:</target>
         <note>53477 - Display mode information list for default and native modes.</note>
+      </trans-unit>
+      <trans-unit id="Default configuration" xml:space="preserve">
+        <source>Default configuration</source>
+        <target state="translated">기본 구성</target>
+        <note>55092 - Picker for the wallpaper behavior inherited by displays without an override.</note>
       </trans-unit>
       <trans-unit id="Default display identification method" xml:space="preserve">
         <source>Default display identification method</source>
@@ -6108,10 +6248,20 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">데이터 삭제</target>
         <note>53477 - Data deletion action.</note>
       </trans-unit>
+      <trans-unit id="Delete Filter…" xml:space="preserve">
+        <source>Delete Filter…</source>
+        <target state="translated">필터 삭제…</target>
+        <note>55093 - Opens confirmation to delete a custom LUT filter.</note>
+      </trans-unit>
       <trans-unit id="Delete Pairing Data" xml:space="preserve">
         <source>Delete Pairing Data</source>
         <target state="translated">페어링 데이터 삭제</target>
         <note>53477 - Device pairing credential/data deletion action.</note>
+      </trans-unit>
+      <trans-unit id="Delete Preset…" xml:space="preserve">
+        <source>Delete Preset…</source>
+        <target state="translated">프리셋 삭제…</target>
+        <note>55092 - Opens a confirmation alert for deleting a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Delete a Virtual Screen" xml:space="preserve">
         <source>Delete a Virtual Screen</source>
@@ -6123,6 +6273,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">가상 화면 ${screen} 삭제.</target>
         <note>54703 - Editable sentence for “Delete a Virtual Screen” in Shortcuts. Preserve the parameter tokens ${screen} and rearrange them as needed.</note>
       </trans-unit>
+      <trans-unit id="Delete wallpaper preset?" xml:space="preserve">
+        <source>Delete wallpaper preset?</source>
+        <target state="translated">배경화면 프리셋을 삭제하겠습니까?</target>
+        <note>55092 - Confirmation title before permanently deleting a wallpaper preset.</note>
+      </trans-unit>
       <trans-unit id="Delete…" xml:space="preserve">
         <source>Delete…</source>
         <target state="translated">삭제…</target>
@@ -6132,6 +6287,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Delta syncing</source>
         <target state="translated">변화량 동기화</target>
         <note>53477 - Delta synchronization preserving relative offsets rather than matching absolute values.</note>
+      </trans-unit>
+      <trans-unit id="Deprioritize this display" xml:space="preserve">
+        <source>Deprioritize this display</source>
+        <target state="translated">이 디스플레이의 우선순위 낮추기</target>
+        <note>55077 - Per-display switch to use this ambient light source as a fallback.</note>
       </trans-unit>
       <trans-unit id="Describe what you want to do or set up." xml:space="preserve">
         <source>Describe what you want to do or set up.</source>
@@ -6978,6 +7138,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">이전에 목록에 추가된 디스플레이는 감지되지 않은 경우에도 표시됩니다.</target>
         <note>53477 - Previously known display visibility setting help.</note>
       </trans-unit>
+      <trans-unit id="Displays using this preset will follow the default configuration." xml:space="preserve">
+        <source>Displays using this preset will follow the default configuration.</source>
+        <target state="translated">이 프리셋을 사용하는 디스플레이는 기본 구성을 따릅니다.</target>
+        <note>55092 - Explains the effect of deleting a non-default preset on displays assigned to it.</note>
+      </trans-unit>
       <trans-unit id="Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.&#10;&#10;The process does not work for the built-in display (reboot needed). The operation might cause some Macs to enter sleep mode." xml:space="preserve">
         <source>Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.
 
@@ -7181,6 +7346,21 @@ The process does not work for the built-in display (reboot needed). The operatio
         <source>Edit</source>
         <target state="translated">수정</target>
         <note>53477 - Edit action.</note>
+      </trans-unit>
+      <trans-unit id="Edit Control…" xml:space="preserve">
+        <source>Edit Control…</source>
+        <target state="translated">컨트롤 편집…</target>
+        <note>55093 - Opens the inline editor for an existing custom control.</note>
+      </trans-unit>
+      <trans-unit id="Edit Filter…" xml:space="preserve">
+        <source>Edit Filter…</source>
+        <target state="translated">필터 편집…</target>
+        <note>55093 - Opens the inline editor for an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Edit Preset…" xml:space="preserve">
+        <source>Edit Preset…</source>
+        <target state="translated">프리셋 편집…</target>
+        <note>55092 - Opens the editor for a saved wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Edit Settings…" xml:space="preserve">
         <source>Edit Settings…</source>
@@ -8040,6 +8220,16 @@ Removing them is safe—macOS will recreate any necessary profiles the next time
         <source>Flip</source>
         <target state="translated">뒤집기</target>
         <note>53477 - Streaming image horizontal or vertical flip control.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration" xml:space="preserve">
+        <source>Follow Default Configuration</source>
+        <target state="translated">기본 구성 따르기</target>
+        <note>55092 - Wallpaper picker option that inherits the current default configuration and future changes.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration keeps the display in sync with the default above." xml:space="preserve">
+        <source>Follow Default Configuration keeps the display in sync with the default above.</source>
+        <target state="translated">‘기본 구성 따르기’는 디스플레이를 위의 기본값과 동기화합니다.</target>
+        <note>55092 - Help for the Follow Default Configuration option for new external displays.</note>
       </trans-unit>
       <trans-unit id="Follow System Appearance" xml:space="preserve">
         <source>Follow System Appearance</source>
@@ -9185,6 +9375,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">내장 디스플레이 자동 연결 해제 무시</target>
         <note>53477 - Exclude this display from the built-in display auto-disconnect condition.</note>
       </trans-unit>
+      <trans-unit id="Ignore this display’s sensor. Without a current external reading, the display reports no value." xml:space="preserve">
+        <source>Ignore this display’s sensor. Without a current external reading, the display reports no value.</source>
+        <target state="translated">이 디스플레이의 센서를 무시합니다. 유효한 외부 측정값이 없으면 디스플레이에서 값을 제공하지 않습니다.</target>
+        <note>55077 - With the hardware sensor suppressed, the display only reports a value while an external sensor feed is valid.</note>
+      </trans-unit>
       <trans-unit id="Image Adjustment" xml:space="preserve">
         <source>Image Adjustment</source>
         <target state="translated">이미지 조정</target>
@@ -9259,6 +9454,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Include brightness above the normal range when mapping the slider from 0 to 1.</source>
         <target state="translated">슬라이더를 0에서 1 사이의 값에 대응시킬 때 일반 범위를 초과하는 밝기를 포함합니다.</target>
         <note>54716 - Describes the “Range includes software brightness upscaling” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Include in ambient light aggregation" xml:space="preserve">
+        <source>Include in ambient light aggregation</source>
+        <target state="translated">주변광 집계에 포함</target>
+        <note>55077 - Per-display switch for including the current ambient light reading in the app-wide calculation.</note>
+      </trans-unit>
+      <trans-unit id="Include screen saver" xml:space="preserve">
+        <source>Include screen saver</source>
+        <target state="translated">화면 보호기 포함</target>
+        <note>55092 - Toggle to save and apply the screen saver along with a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Increase Apple Keyboard brightness" xml:space="preserve">
         <source>Increase Apple Keyboard brightness</source>
@@ -9754,6 +9959,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">연결된 디스플레이가 이것 하나뿐이거나 키보드 제어가 활성 윈도우의 화면을 대상으로 할 때 시스템 밝기 키와 보조 키를 macOS가 처리하도록 합니다. 마우스 포인터로 대상을 지정하면 포인터도 해당 화면에 있어야 합니다. 패스스루 중에는 BetterDisplay의 키보드 보조 키 동작과 밝기 OSD가 적용되지 않습니다.</target>
         <note>54301 - Explains forwarding original Apple keyboard brightness events, including modifier keys such as Control, Option, Shift and Command, to macOS. It requires one connected display or eligible focused-screen targeting (mouse targeting must agree with focus), and bypasses BetterDisplay’s modifier behavior and brightness OSD (on-screen feedback).</note>
       </trans-unit>
+      <trans-unit id="Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
+        <source>Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
+        <target state="translated">macOS가 Dynamic Island의 다른 활동과 함께 OSD를 표시하여 화면이 더 깔끔해집니다. 약간의 지연이 생기고 슬라이더 조정이 비활성화되며 다른 디스플레이에도 최소 크기의 실시간 현황이 표시됩니다. 표시 대상이 활성 디스플레이(활성 윈도우 또는 데스크탑이 있는 화면)가 아니면 선택한 OSD 스타일을 사용합니다.</target>
+        <note>55043 - Explains the native Live Activity tradeoffs. Active refers to window or desktop focus, and minimal is the small presentation on other displays.</note>
+      </trans-unit>
       <trans-unit id="Let the app control screen brightness using Apple's display control service." xml:space="preserve">
         <source>Let the app control screen brightness using Apple's display control service.</source>
         <target state="translated">Apple의 디스플레이 제어 서비스를 사용하여 애플리케이션에서 화면 밝기를 제어할 수 있습니다.</target>
@@ -9818,6 +10028,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Lid Angle</source>
         <target state="translated">덮개 열림 각도</target>
         <note>54703 - An option in the “MacBook Angle” picker in Shortcuts.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode" xml:space="preserve">
+        <source>Light Mode</source>
+        <target state="translated">라이트 모드</target>
+        <note>55092 - Label above the wallpaper used when the system has a light appearance.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode enabled" xml:space="preserve">
+        <source>Light Mode enabled</source>
+        <target state="translated">라이트 모드 활성화됨</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Light Mode, automatically or manually.</note>
       </trans-unit>
       <trans-unit id="Lighting Setting" xml:space="preserve">
         <source>Lighting Setting</source>
@@ -10184,6 +10404,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">사용자 정의 컨트롤 관리</target>
         <note>53477 - Custom control management setting.</note>
       </trans-unit>
+      <trans-unit id="Manage wallpapers and screen savers" xml:space="preserve">
+        <source>Manage wallpapers and screen savers</source>
+        <target state="translated">배경화면 및 화면 보호기 관리</target>
+        <note>55092 - Main switch and heading for the experimental wallpaper and screen saver feature.</note>
+      </trans-unit>
       <trans-unit id="Manage…" xml:space="preserve">
         <source>Manage…</source>
         <target state="translated">관리…</target>
@@ -10198,6 +10423,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Manual nits range configuration</source>
         <target state="translated">수동 니트 범위 구성</target>
         <note>53477 - Manual luminance range setting.</note>
+      </trans-unit>
+      <trans-unit id="Manual or scheduled override." xml:space="preserve">
+        <source>Manual or scheduled override.</source>
+        <target state="translated">수동 또는 예약 설정으로 재정의됨.</target>
+        <note>55069 - Brief status below a Dark Mode or Night Shift auto-toggle in System Colors. A manual change or a system schedule currently takes precedence over the ambient light setting.</note>
       </trans-unit>
       <trans-unit id="Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable." xml:space="preserve">
         <source>Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable.</source>
@@ -10924,6 +11154,16 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">새로운 사용자 정의 LUT 필터</target>
         <note>53477 - Create custom lookup table filter action.</note>
       </trans-unit>
+      <trans-unit id="New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">새 디스플레이는 같은 배경화면을 공유합니다. 따로 구성하려면 시스템 설정 &gt; 배경화면에서 ‘모든 Spaces에서 보기’를 끄십시오.</target>
+        <note>55092 - Explains why new displays cannot have separate wallpapers while Show on all Spaces is enabled in macOS.</note>
+      </trans-unit>
+      <trans-unit id="New external displays" xml:space="preserve">
+        <source>New external displays</source>
+        <target state="translated">새 외장 디스플레이</target>
+        <note>55092 - Initial wallpaper configuration for newly detected external displays.</note>
+      </trans-unit>
       <trans-unit id="Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well." xml:space="preserve">
         <source>Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well.</source>
         <target state="translated">새로 연결된 디스플레이는 일반적으로 영향을 받을 수 있는 디스플레이로만 취급됩니다. 이 기능을 활성화하면 새로 연결된 디스플레이도 모니터링되는 디스플레이 목록과 대조하여 확인됩니다.</target>
@@ -11029,6 +11269,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">추가된 즐겨찾기가 없습니다.</target>
         <note>53477 - Empty favorite mode list.</note>
       </trans-unit>
+      <trans-unit id="No presets defined" xml:space="preserve">
+        <source>No presets defined</source>
+        <target state="translated">정의된 프리셋 없음</target>
+        <note>55092 - Disabled item in wallpaper configuration menus when no presets have been saved.</note>
+      </trans-unit>
       <trans-unit id="No retouched color profiles." xml:space="preserve">
         <source>No retouched color profiles.</source>
         <target state="translated">보정된 색상 프로파일이 없습니다.</target>
@@ -11058,6 +11303,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>No token required.</source>
         <target state="translated">토큰이 필요하지 않습니다.</target>
         <note>54696 - Authentication instruction when a generated access method can be used without the Security token.</note>
+      </trans-unit>
+      <trans-unit id="No wallpaper captured" xml:space="preserve">
+        <source>No wallpaper captured</source>
+        <target state="translated">가져온 배경화면 없음</target>
+        <note>55092 - Placeholder for a wallpaper preset slot that has not been captured yet.</note>
       </trans-unit>
       <trans-unit id="Noise Gate" xml:space="preserve">
         <source>Noise Gate</source>
@@ -11304,6 +11554,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">모든 화면에서</target>
         <note>54301 - Live Activity auto-expansion choice: request silent expansion regardless of the screen containing the focused window, including screens without Dynamic Island. It does not place a separate activity on each screen; macOS controls placement.</note>
       </trans-unit>
+      <trans-unit id="On below %@, off above %@." xml:space="preserve">
+        <source>On below %@, off above %@.</source>
+        <target state="translated">%1$@ 미만에서 켜고 %2$@ 초과 시 끕니다.</target>
+        <note>55066 - Summary of the shared ambient light thresholds for Dark Mode and Night Shift. The first value is the lower threshold and the second is the upper threshold, both including the lux unit.</note>
+      </trans-unit>
       <trans-unit id="On sleep or disconnect" xml:space="preserve">
         <source>On sleep or disconnect</source>
         <target state="translated">잠자기 또는 연결 해제될 때</target>
@@ -11389,6 +11644,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">도움말을 보려면 터미널을 열고 다음 명령을 실행하세요.</target>
         <note>54658 - Closing instruction in the CLI installation success alert. Terminal is the macOS app; the exact command is shown on the next line and displays usage when run without arguments.</note>
       </trans-unit>
+      <trans-unit id="Open Wallpaper Settings…" xml:space="preserve">
+        <source>Open Wallpaper Settings…</source>
+        <target state="translated">배경화면 설정 열기…</target>
+        <note>55092 - Opens the Wallpaper pane of macOS System Settings.</note>
+      </trans-unit>
       <trans-unit id="Open in ColorSync Utility" xml:space="preserve">
         <source>Open in ColorSync Utility</source>
         <target state="translated">ColorSync 유틸리티에서 열기</target>
@@ -11408,6 +11668,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Operation failed: %@</source>
         <target state="translated">작업 실패: %@</target>
         <note>53477 - Operation error message; placeholder is error detail.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out" xml:space="preserve">
+        <source>Opt Out</source>
+        <target state="translated">관리 안 함</target>
+        <note>55092 - Wallpaper picker choice that leaves wallpaper and screen saver management to macOS.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out leaves the wallpaper and screen saver under macOS control." xml:space="preserve">
+        <source>Opt Out leaves the wallpaper and screen saver under macOS control.</source>
+        <target state="translated">‘관리 안 함’을 선택하면 macOS가 배경화면과 화면 보호기를 관리합니다.</target>
+        <note>55092 - Help for the Opt Out wallpaper configuration choice.</note>
       </trans-unit>
       <trans-unit id="Opted-out" xml:space="preserve">
         <source>Opted-out</source>
@@ -11995,6 +12265,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">시작 시 소프트 연결 해제 상태 유지</target>
         <note>53477 - Preserve software-disconnected displays across app startup.</note>
       </trans-unit>
+      <trans-unit id="Preset" xml:space="preserve">
+        <source>Preset</source>
+        <target state="translated">프리셋</target>
+        <note>55092 - Base name for a new wallpaper preset. A number may be appended to avoid duplicates.</note>
+      </trans-unit>
       <trans-unit id="Preset %@" xml:space="preserve">
         <source>Preset %@</source>
         <target state="translated">프리셋 %@</target>
@@ -12004,6 +12279,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Preset Index</source>
         <target state="translated">프리셋 색인</target>
         <note>53477 - Display preset index label.</note>
+      </trans-unit>
+      <trans-unit id="Preset name" xml:space="preserve">
+        <source>Preset name</source>
+        <target state="translated">프리셋 이름</target>
+        <note>55092 - Editable name of a wallpaper preset. An empty field uses the suggested name.</note>
       </trans-unit>
       <trans-unit id="Press Shortcut" xml:space="preserve">
         <source>Press Shortcut</source>
@@ -12075,6 +12355,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">미리보기</target>
         <note>54123 - Button that temporarily applies a generated LUT color profile to the selected display.</note>
       </trans-unit>
+      <trans-unit id="Preview unavailable" xml:space="preserve">
+        <source>Preview unavailable</source>
+        <target state="translated">미리보기 사용 불가</target>
+        <note>55092 - Shown when a captured wallpaper has no available name or thumbnail.</note>
+      </trans-unit>
       <trans-unit id="Previous" xml:space="preserve">
         <source>Previous</source>
         <target state="translated">이전</target>
@@ -12125,10 +12410,10 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">EDID 쓰기 진행</target>
         <note>53477 - Confirm hardware EDID write action.</note>
       </trans-unit>
-      <trans-unit id="Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
-        <source>Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
-        <target state="translated">연관된 스테레오 오디오 출력에 소프트웨어 볼륨, 음소거 및 오디오 튜닝을 적용합니다. ‘시스템 오디오 녹음만’ 권한이 필요합니다.</target>
-        <note>53927 - Controller-chooser description of Software Audio and its specific macOS system-audio permission requirement.</note>
+      <trans-unit id="Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
+        <source>Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
+        <target state="translated">연관된 오디오 출력에 소프트웨어 볼륨, 음소거 및 오디오 튜닝을 적용합니다. ‘시스템 오디오 녹음만’ 권한이 필요합니다.</target>
+        <note>55076 - Software Audio controller description for stereo and multichannel outputs. System Audio Recording Only is the macOS permission name.</note>
       </trans-unit>
       <trans-unit id="Product Name" xml:space="preserve">
         <source>Product Name</source>
@@ -12785,10 +13070,25 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">상대적 위치</target>
         <note>53477 - Display arrangement relative position parameter.</note>
       </trans-unit>
+      <trans-unit id="Remember by Appearance" xml:space="preserve">
+        <source>Remember by Appearance</source>
+        <target state="translated">화면 모드별로 기억</target>
+        <note>55092 - Wallpaper option that remembers settings separately for Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return." xml:space="preserve">
+        <source>Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return.</source>
+        <target state="translated">‘화면 모드별로 기억’은 라이트 모드나 다크 모드를 종료할 때 각 Space의 배경화면과 화면 보호기를 저장하고 해당 모드로 돌아오면 복원합니다.</target>
+        <note>55092 - Explains when the app saves and restores wallpapers for individual macOS Spaces as the system appearance changes.</note>
+      </trans-unit>
       <trans-unit id="Remember displays for at least" xml:space="preserve">
         <source>Remember displays for at least</source>
         <target state="translated">최소한 다음 기간 동안 디스플레이 정보 유지:</target>
         <note>53477 - Remembered display retention duration setting.</note>
+      </trans-unit>
+      <trans-unit id="Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display." xml:space="preserve">
+        <source>Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display.</source>
+        <target state="translated">각 Space에서 라이트 모드와 다크 모드별로 마지막으로 사용한 배경화면과 화면 보호기를 기억하거나 디스플레이에 배경화면 프리셋을 지정합니다.</target>
+        <note>55092 - Overview of automatic per-Space appearance tracking and fixed per-display wallpaper presets.</note>
       </trans-unit>
       <trans-unit id="Remember unknown displays for at least" xml:space="preserve">
         <source>Remember unknown displays for at least</source>
@@ -13620,10 +13920,25 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">보정 저장</target>
         <note>53477 - Save display calibration action.</note>
       </trans-unit>
+      <trans-unit id="Save Control" xml:space="preserve">
+        <source>Save Control</source>
+        <target state="translated">컨트롤 저장</target>
+        <note>55093 - Saves changes to an existing custom control.</note>
+      </trans-unit>
       <trans-unit id="Save Display Favorite" xml:space="preserve">
         <source>Save Display Favorite</source>
         <target state="translated">디스플레이 즐겨찾기 저장</target>
         <note>54703 - Name of a BetterDisplay action in the Displays section of the macOS Shortcuts library.</note>
+      </trans-unit>
+      <trans-unit id="Save Filter" xml:space="preserve">
+        <source>Save Filter</source>
+        <target state="translated">필터 저장</target>
+        <note>55093 - Saves changes to an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Save Preset" xml:space="preserve">
+        <source>Save Preset</source>
+        <target state="translated">프리셋 저장</target>
+        <note>55092 - Saves a new or edited wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Save a server with the same settings and reload the client's tools." xml:space="preserve">
         <source>Save a server with the same settings and reload the client's tools.</source>
@@ -13704,6 +14019,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Screen brightness is changed to a desired level (when originally higher) upon screen saver start or lock.</source>
         <target state="translated">화면 보호기 시작 또는 잠금 시 화면 밝기가 원하는 수준(원래 더 높은 경우)으로 변경됩니다.</target>
         <note>53477 - Screen saver and lock dimming help.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: %@" xml:space="preserve">
+        <source>Screen saver: %@</source>
+        <target state="translated">화면 보호기: %@</target>
+        <note>55092 - Wallpaper preview caption. %@ is the name of the separately captured screen saver.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: none" xml:space="preserve">
+        <source>Screen saver: none</source>
+        <target state="translated">화면 보호기: 없음</target>
+        <note>55092 - Wallpaper preview caption when no screen saver has been captured.</note>
       </trans-unit>
       <trans-unit id="Screen with the mouse pointer" xml:space="preserve">
         <source>Screen with the mouse pointer</source>
@@ -14815,11 +15140,6 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">숫자 슬라이더에 적절한 간격으로 은은한 회색 점을 표시합니다. 눈금은 값 범위와 사용 가능한 공간에 맞춰 조정되며, 기본값이나 중립값을 기준점으로 사용합니다.</target>
         <note>53943 - Help for adaptive slider scales: gray dots subdivide numeric ranges and adapt to track width. Default or neutral is the unadjusted reference value, which need not be the midpoint; the dots do not add snapping.</note>
       </trans-unit>
-      <trans-unit id="Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
-        <source>Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
-        <target state="translated">OSD를 실시간 현황으로 표시하여 macOS가 Dynamic Island에 이미 있는 다른 실시간 현황과 겹치지 않도록 조정할 수 있게 합니다. 약간의 지연이 생기고 슬라이더 조정이 비활성화되며 다른 디스플레이에도 최소 크기의 실시간 현황이 표시됩니다. 표시 대상이 활성 디스플레이(활성 윈도우 또는 데스크탑이 있는 화면)가 아니면 선택한 OSD 스타일을 사용합니다.</target>
-        <note>54419 - Help for the system-managed Live Activity option, which lets macOS coordinate space with other activities at the cost of a small delay and loss of slider interaction. Active means window/desktop focus; minimal is the system’s small presentation on other screens, not the Mini bar-length choice.</note>
-      </trans-unit>
       <trans-unit id="Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style." xml:space="preserve">
         <source>Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style.</source>
         <target state="translated">표시 대상 디스플레이에 Dynamic Island가 있고 화면비가 ‘전체’이면 Dynamic Island 영역에 OSD를 표시합니다. 그렇지 않으면 선택한 OSD 스타일을 사용합니다.</target>
@@ -15520,6 +15840,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">가변 주사율 지원</target>
         <note>53477 - Display capability field.</note>
       </trans-unit>
+      <trans-unit id="Suppress hardware readings" xml:space="preserve">
+        <source>Suppress hardware readings</source>
+        <target state="translated">하드웨어 측정값 무시</target>
+        <note>55077 - Per-display switch to ignore the physical ambient light sensor even for individual readings.</note>
+      </trans-unit>
       <trans-unit id="Surround Decoder: %@" xml:space="preserve">
         <source>Surround Decoder: %@</source>
         <target state="translated">서라운드 디코더: %@</target>
@@ -15700,6 +16025,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">소스에서 대상으로의 값 변화(델타)를 동기화합니다. 이는 소스와 대상 사이의 초기 값 차이를 유지하는 데 도움이 됩니다(최소 또는 최대에 도달할 때까지). 이 옵션이 비활성화되면 절대값이 동기화됩니다.</target>
         <note>53477 - Delta versus absolute synchronization help.</note>
       </trans-unit>
+      <trans-unit id="System Appearance" xml:space="preserve">
+        <source>System Appearance</source>
+        <target state="translated">시스템 화면 모드</target>
+        <note>55084 - Tools submenu and matching Menu Contents and Keyboard Shortcuts headings for macOS appearance controls such as Dark Mode, True Tone and Night Shift.</note>
+      </trans-unit>
       <trans-unit id="System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio…." xml:space="preserve">
         <source>System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio….</source>
         <target state="translated">‘시스템 오디오 녹음만’ 권한이 필요합니다. 소프트웨어 오디오 설정…에서 오디오 접근 활성화를 사용하세요.</target>
@@ -15710,15 +16040,15 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">시스템 색상 프로파일</target>
         <note>53477 - System color profile label.</note>
       </trans-unit>
-      <trans-unit id="System Colors" xml:space="preserve">
-        <source>System Colors</source>
-        <target state="translated">시스템 색상</target>
-        <note>53477 - System colors appearance option.</note>
-      </trans-unit>
       <trans-unit id="System Configuration and Flexible Scaling" xml:space="preserve">
         <source>System Configuration and Flexible Scaling</source>
         <target state="translated">시스템 구성 및 유연한 스케일링</target>
         <note>53477 - Display configuration settings section.</note>
+      </trans-unit>
+      <trans-unit id="System Default" xml:space="preserve">
+        <source>System Default</source>
+        <target state="translated">시스템 기본값</target>
+        <note>55092 - Wallpaper preview name for the default desktop supplied by the installed version of macOS.</note>
       </trans-unit>
       <trans-unit id="System OSD" xml:space="preserve">
         <source>System OSD</source>
@@ -15799,6 +16129,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Target FPS</source>
         <target state="translated">목표 프레임 레이트</target>
         <note>53477 - Target frames per second setting.</note>
+      </trans-unit>
+      <trans-unit id="Target Light Level" xml:space="preserve">
+        <source>Target Light Level</source>
+        <target state="translated">목표 조명 레벨</target>
+        <note>55066 - System Colors slider for the ambient light level in lux midway between the on and off thresholds.</note>
       </trans-unit>
       <trans-unit id="Target default resolution" xml:space="preserve">
         <source>Target default resolution</source>
@@ -15959,6 +16294,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>The app automatically attempts to reconnect all displays when no eligible display remains connected. Virtual displays do not count as an eligible additional display, including some virtual external display solutions. This option is inactive while allowing all displays to be disconnected.</source>
         <target state="translated">연결된 적격 디스플레이가 남아 있지 않은 경우 앱이 자동으로 모든 디스플레이를 다시 연결하려고 시도합니다. 일부 가상 외부 디스플레이 솔루션을 포함한 가상 디스플레이는 조건에 맞는 추가 디스플레이로 간주되지 않습니다. 모든 디스플레이의 연결 해제를 허용하는 동안에는 이 옵션이 비활성화됩니다.</target>
         <note>53575 - Connection management safety help. Virtual displays, including some virtual external display solutions, do not count as an eligible additional display for either disconnect safety or automatic recovery; keep the wording generic.</note>
+      </trans-unit>
+      <trans-unit id="The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP)." xml:space="preserve">
+        <source>The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP).</source>
+        <target state="translated">앱은 집계에 포함된 디스플레이의 현재 주변광 측정값을 평균합니다. 각 측정값은 디스플레이 센서 또는 통합 기능(CLI, DNC, HTTP, MCP)을 통해 연결된 사용자 설정 센서에서 가져올 수 있습니다.</target>
+        <note>55077 - Introduction to per-display ambient light settings. CLI, DNC, HTTP and MCP are integration methods for supplying sensor data.</note>
       </trans-unit>
       <trans-unit id="The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation." xml:space="preserve">
         <source>The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation.</source>
@@ -16173,6 +16513,21 @@ This operation does not reset the display itself.</source>
         <target state="translated">기본 입력 소스 목록은 일반적으로 발생하는 할당을 반영하지만, 실제 목록은 디스플레이 공급업체/모델에 따라 다릅니다. 일부 최신 LG 디스플레이에서 입력 컨트롤이 작동하지 않는다면 'LG alt' 토글을 사용해 보세요!</target>
         <note>53484 - Help above the DDC input-source table. Preserve the literal LG alt column label when referring to its toggle for alternative LG input codes.</note>
       </trans-unit>
+      <trans-unit id="The default size comes from an associated display and may change when the virtual screen reconnects." xml:space="preserve">
+        <source>The default size comes from an associated display and may change when the virtual screen reconnects.</source>
+        <target state="translated">기본 크기는 연관된 디스플레이에서 가져오며 가상 화면을 다시 연결하면 변경될 수 있습니다.</target>
+        <note>55004 - Info below Reported diagonal size. An associated display supplied the remembered default diagonal, which can change on reconnect.</note>
+      </trans-unit>
+      <trans-unit id="The default size was previously determined from an associated display." xml:space="preserve">
+        <source>The default size was previously determined from an associated display.</source>
+        <target state="translated">기본 크기는 이전에 연관된 디스플레이의 크기를 기준으로 정해졌습니다.</target>
+        <note>55004 - Info below Reported diagonal size when automatic updates are off. The last diagonal from an associated display is still the default.</note>
+      </trans-unit>
+      <trans-unit id="The default will switch to Remember by Appearance. Displays using this preset will follow that default." xml:space="preserve">
+        <source>The default will switch to Remember by Appearance. Displays using this preset will follow that default.</source>
+        <target state="translated">기본값이 ‘화면 모드별로 기억’으로 변경됩니다. 이 프리셋을 사용하는 디스플레이는 새 기본값을 따릅니다.</target>
+        <note>55092 - Deletion warning when removing the preset used as the default. Remember by Appearance is the name of the automatic wallpaper option.</note>
+      </trans-unit>
       <trans-unit id="The destination display where the stream should appear." xml:space="preserve">
         <source>The destination display where the stream should appear.</source>
         <target state="translated">스트림을 표시할 대상 디스플레이입니다.</target>
@@ -16372,6 +16727,11 @@ This operation does not reset the display itself.</source>
         <source>The logical CEC address used for remote, volume and power commands. TV is the usual target.</source>
         <target state="translated">리모컨, 볼륨 및 전원 명령에 사용되는 논리 CEC 주소입니다. 일반적인 대상 장치는 TV입니다.</target>
         <note>53477 - HDMI-CEC logical address setting help.</note>
+      </trans-unit>
+      <trans-unit id="The macOS wallpaper configuration is unavailable or unsupported." xml:space="preserve">
+        <source>The macOS wallpaper configuration is unavailable or unsupported.</source>
+        <target state="translated">macOS 배경화면 구성을 사용할 수 없거나 지원하지 않습니다.</target>
+        <note>55092 - The app cannot read or recognize the macOS wallpaper configuration.</note>
       </trans-unit>
       <trans-unit id="The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu)." xml:space="preserve">
         <source>The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu).</source>
@@ -16578,6 +16938,16 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <target state="translated">가상 화면과 연계하거나 연계를 해제할 물리 디스플레이입니다.</target>
         <note>54716 - Describes the “Physical Display” parameter for Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="The preset applies to every Space on the display. Changes in System Settings won’t update the preset." xml:space="preserve">
+        <source>The preset applies to every Space on the display. Changes in System Settings won’t update the preset.</source>
+        <target state="translated">프리셋은 디스플레이의 모든 Spaces에 적용됩니다. 시스템 설정에서 변경해도 프리셋은 업데이트되지 않습니다.</target>
+        <note>55092 - Describes a fixed wallpaper preset. Later edits in System Settings do not update it.</note>
+      </trans-unit>
+      <trans-unit id="The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces." xml:space="preserve">
+        <source>The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces.</source>
+        <target state="translated">프리셋이 대상 디스플레이의 모든 Spaces에서 배경화면을 대체합니다. Space별로 다른 배경화면을 유지하려면 ‘화면 모드별로 기억’을 선택하십시오.</target>
+        <note>55092 - Confirmation before applying a wallpaper preset to every Space. Remember by Appearance preserves per-Space differences.</note>
+      </trans-unit>
       <trans-unit id="The privileged helper did not reply in time." xml:space="preserve">
         <source>The privileged helper did not reply in time.</source>
         <target state="translated">권한 있는 도우미가 제시간에 응답하지 않았습니다.</target>
@@ -16682,6 +17052,11 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <source>The server is stopped. Check the port in %@.</source>
         <target state="translated">서버가 중지되었습니다. ‘%@’에서 포트를 확인하세요.</target>
         <note>54696 - Shown when an enabled HTTP listener is not running. %@ is the localized Integration &amp; Security Settings title.</note>
+      </trans-unit>
+      <trans-unit id="The settings were saved, but WallpaperAgent could not be restarted." xml:space="preserve">
+        <source>The settings were saved, but WallpaperAgent could not be restarted.</source>
+        <target state="translated">설정이 저장되었지만 WallpaperAgent를 재시동할 수 없습니다.</target>
+        <note>55092 - Reports a partial failure after saving wallpaper settings. Keep the macOS process name WallpaperAgent unchanged.</note>
       </trans-unit>
       <trans-unit id="The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically." xml:space="preserve">
         <source>The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically.</source>
@@ -16968,6 +17343,11 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <target state="translated">선택한 디스플레이에서는 이 사용자 정의 컨트롤을 사용할 수 없습니다.</target>
         <note>54703 - Prompt or feedback shown by Shortcuts or spoken by Siri when configuring or running a BetterDisplay action.</note>
       </trans-unit>
+      <trans-unit id="This display follows the default in Overview &gt; Wallpaper and Screen Saver." xml:space="preserve">
+        <source>This display follows the default in Overview &gt; Wallpaper and Screen Saver.</source>
+        <target state="translated">이 디스플레이는 개요 &gt; 배경화면 및 화면 보호기의 기본 설정을 따릅니다.</target>
+        <note>55095 - Help for Follow Default Configuration in a display’s settings. The path points to the app’s wallpaper settings in Overview.</note>
+      </trans-unit>
       <trans-unit id="This display group has no member displays." xml:space="preserve">
         <source>This display group has no member displays.</source>
         <target state="translated">이 디스플레이 그룹에는 구성원 디스플레이가 없습니다.</target>
@@ -17123,6 +17503,11 @@ Are you sure you want to continue?</source>
         <target state="translated">슬라이더를 사용하지 않을 때 더 깔끔하게 보이게 됩니다.</target>
         <note>53477 - Hide inactive slider labels setting help.</note>
       </trans-unit>
+      <trans-unit id="This requires a third-party HDR display. None is currently connected." xml:space="preserve">
+        <source>This requires a third-party HDR display. None is currently connected.</source>
+        <target state="translated">타사 HDR 디스플레이가 필요합니다. 현재 연결된 해당 디스플레이가 없습니다.</target>
+        <note>55066 - Warning below Disable Both in HDR Mode. This setting turns off True Tone and Night Shift when switching an external non-Apple display to HDR.</note>
+      </trans-unit>
       <trans-unit id="This requires enabled Auto Brightness." xml:space="preserve">
         <source>This requires enabled Auto Brightness.</source>
         <target state="translated">‘자동 밝기’가 켜져 있어야 합니다.</target>
@@ -17251,6 +17636,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">이것은 앱 전체에서 컨트롤의 이름으로 표시됩니다. 혼동을 피하기 위해 고유해야 합니다.</target>
         <note>53477 - Custom control name field help.</note>
       </trans-unit>
+      <trans-unit id="Threshold Spread" xml:space="preserve">
+        <source>Threshold Spread</source>
+        <target state="translated">임계값 간격</target>
+        <note>55066 - System Colors slider for the full difference in lux between the on and off thresholds, centered on the target light level.</note>
+      </trans-unit>
       <trans-unit id="Timeout" xml:space="preserve">
         <source>Timeout</source>
         <target state="translated">타임아웃</target>
@@ -17270,6 +17660,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Title Bar &amp; Window Controls</source>
         <target state="translated">제목 막대 및 윈도우 제어</target>
         <note>53477 - Toggle for showing the title bar and window controls in PIP, selected-content stream, and filter windows. Keep this menu label compact.</note>
+      </trans-unit>
+      <trans-unit id="To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">디스플레이마다 배경화면을 따로 설정하려면 시스템 설정 &gt; 배경화면에서 ‘모든 Spaces에서 보기’를 끄십시오.</target>
+        <note>55095 - Warning below a display’s wallpaper setting while macOS shares the wallpaper. Show on all Spaces is the switch in System Settings &gt; Wallpaper.</note>
       </trans-unit>
       <trans-unit id="To control features that have an on/off state. Can be used for group-level synchronization." xml:space="preserve">
         <source>To control features that have an on/off state. Can be used for group-level synchronization.</source>
@@ -17606,6 +18001,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">HDR 토글로 True Tone 꺼짐</target>
         <note>53477 - True Tone disabled notification.</note>
       </trans-unit>
+      <trans-unit id="Try Again" xml:space="preserve">
+        <source>Try Again</source>
+        <target state="translated">다시 시도</target>
+        <note>55092 - Retries applying the wallpaper configuration after an error.</note>
+      </trans-unit>
       <trans-unit id="Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled." xml:space="preserve">
         <source>Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled.</source>
         <target state="translated">시험판 테스터로 등록하여 최신 기능을 사용해 보세요. 이미 시험판 버전을 실행 중인 경우 이 옵션을 비활성화하더라도 다음 안정 버전이 출시될 때까지 시험판 업데이트를 받을 수 있습니다.</target>
@@ -17735,6 +18135,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Turn off screen when combined brightness is set to zero</source>
         <target state="translated">통합 밝기가 0일 때 화면 끄기</target>
         <note>53477 - Zero combined brightness screen-off setting.</note>
+      </trans-unit>
+      <trans-unit id="Turn off to exclude this display from the app-wide reading. You can still check its reading separately." xml:space="preserve">
+        <source>Turn off to exclude this display from the app-wide reading. You can still check its reading separately.</source>
+        <target state="translated">끄면 앱 전체의 측정값에서 이 디스플레이가 제외됩니다. 개별 측정값은 계속 확인할 수 있습니다.</target>
+        <note>55077 - Disabling participation in ambient light aggregation leaves the individual reading accessible.</note>
       </trans-unit>
       <trans-unit id="Turn screen off" xml:space="preserve">
         <source>Turn screen off</source>
@@ -18156,11 +18561,6 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">라이트 모드 사용</target>
         <note>53983 - OSD appearance picker option that forces a light OSD independently of the system appearance, when adaptive background is disabled.</note>
       </trans-unit>
-      <trans-unit id="Use Live Activity for Dynamic Island OSD" xml:space="preserve">
-        <source>Use Live Activity for Dynamic Island OSD</source>
-        <target state="translated">Dynamic Island OSD에 실시간 현황 사용</target>
-        <note>54419 - Default-off child of Prefer Dynamic Island OSD, selecting a read-only macOS Live Activity instead of the interactive app-drawn capsule. This variant also requires the destination to be the window/desktop focus display.</note>
-      </trans-unit>
       <trans-unit id="Use Metal for image adjustments" xml:space="preserve">
         <source>Use Metal for image adjustments</source>
         <target state="translated">이미지 조정에 Metal 사용</target>
@@ -18190,6 +18590,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use an alternate icon when the app is configured to prevent display sleep.</source>
         <target state="translated">앱이 디스플레이 절전을 방지하도록 설정된 경우 대체 아이콘을 사용합니다.</target>
         <note>53477 - Alternate menu icon setting help.</note>
+      </trans-unit>
+      <trans-unit id="Use animated glass OSD backdrop when live activity is present" xml:space="preserve">
+        <source>Use animated glass OSD backdrop when live activity is present</source>
+        <target state="translated">실시간 현황이 표시될 때 OSD에 애니메이션 유리 배경 사용</target>
+        <note>55044 - Toggle for the optional glass background and glow on the custom on-screen display (OSD) when a native Live Activity is visible.</note>
       </trans-unit>
       <trans-unit id="Use app menu icon above to open/close." xml:space="preserve">
         <source>Use app menu icon above to open/close.</source>
@@ -18226,6 +18631,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">음소거/음소거 해제 방식 사용</target>
         <note>53477 - Device mute command method setting.</note>
       </trans-unit>
+      <trans-unit id="Use native Live Activity for Dynamic Island OSD" xml:space="preserve">
+        <source>Use native Live Activity for Dynamic Island OSD</source>
+        <target state="translated">Dynamic Island OSD에 macOS 기본 실시간 현황 사용</target>
+        <note>55043 - Optional native macOS Live Activity for the Dynamic Island on-screen display (OSD). This setting selects the system-managed, read-only presentation.</note>
+      </trans-unit>
       <trans-unit id="Use native volume and mute control for the associated audio device" xml:space="preserve">
         <source>Use native volume and mute control for the associated audio device</source>
         <target state="translated">연관된 오디오 장치에 기본 볼륨 및 음소거 제어 사용</target>
@@ -18245,6 +18655,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use segmented OSD value bar</source>
         <target state="translated">구간으로 나눈 OSD 값 막대 사용</target>
         <note>54320 - Toggle for segmented value meters in app-drawn OSD styles and Live Activity feedback, including its minimal ring. Mini-length unexpanded Live Activity bars remain continuous; value bar does not imply an interactive slider.</note>
+      </trans-unit>
+      <trans-unit id="Use separate Light and Dark Mode wallpapers" xml:space="preserve">
+        <source>Use separate Light and Dark Mode wallpapers</source>
+        <target state="translated">라이트 모드와 다크 모드에서 서로 다른 배경화면 사용</target>
+        <note>55092 - Toggle to capture a separate wallpaper for each of the two macOS appearances.</note>
       </trans-unit>
       <trans-unit id="Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon." xml:space="preserve">
         <source>Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon.</source>
@@ -18275,6 +18690,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use the units of the chosen audio control, such as 0 to 1 for volume or decibels for gain.</source>
         <target state="translated">음량은 0에서 1 사이, 게인은 데시벨 등 선택한 오디오 컨트롤의 단위를 사용합니다.</target>
         <note>54716 - Describes the “Value” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Use this display and other low-priority displays only when no higher-priority reading is available." xml:space="preserve">
+        <source>Use this display and other low-priority displays only when no higher-priority reading is available.</source>
+        <target state="translated">우선순위가 더 높은 측정값이 없을 때만 이 디스플레이와 우선순위가 낮은 다른 디스플레이를 사용합니다.</target>
+        <note>55077 - All low-priority displays with valid readings contribute together only if normal sources are unavailable.</note>
       </trans-unit>
       <trans-unit id="Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device." xml:space="preserve">
         <source>Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device.</source>
@@ -18551,6 +18971,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">가상 화면이 디스플레이 방향을 따르게 하기</target>
         <note>53477 - Virtual screen association orientation setting.</note>
       </trans-unit>
+      <trans-unit id="Virtual screen follows display size" xml:space="preserve">
+        <source>Virtual screen follows display size</source>
+        <target state="translated">가상 화면이 디스플레이 크기를 따르게 하기</target>
+        <note>55004 - Association Settings switch for using an associated display’s physical diagonal as the virtual screen’s default size in inches.</note>
+      </trans-unit>
       <trans-unit id="Virtual screen group members can be sync sources." xml:space="preserve">
         <source>Virtual screen group members can be sync sources.</source>
         <target state="translated">가상 화면 그룹 구성원은 동기화 소스가 될 수 있습니다.</target>
@@ -18726,6 +19151,21 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">감지 시 깨우기</target>
         <note>53477 - Device wake on detection setting.</note>
       </trans-unit>
+      <trans-unit id="Wallpaper Presets" xml:space="preserve">
+        <source>Wallpaper Presets</source>
+        <target state="translated">배경화면 프리셋</target>
+        <note>55092 - Heading for reusable wallpaper and screen saver presets.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper and Screen Saver" xml:space="preserve">
+        <source>Wallpaper and Screen Saver</source>
+        <target state="translated">배경화면 및 화면 보호기</target>
+        <note>55092 - Heading and navigation destination for wallpaper and screen saver settings.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper configuration" xml:space="preserve">
+        <source>Wallpaper configuration</source>
+        <target state="translated">배경화면 구성</target>
+        <note>55092 - Per-display picker for inheriting, remembering, assigning or opting out of wallpaper settings.</note>
+      </trans-unit>
       <trans-unit id="Warm/Cool Balance" xml:space="preserve">
         <source>Warm/Cool Balance</source>
         <target state="translated">따뜻함/차가움 균형</target>
@@ -18796,6 +19236,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">볼륨이 0%에 도달하면…</target>
         <note>53627 - Audio settings section for choosing what happens when the volume reaches zero percent, including whether to use the configured mute and unmute methods.</note>
       </trans-unit>
+      <trans-unit id="When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop." xml:space="preserve">
+        <source>When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop.</source>
+        <target state="translated">Dynamic Island에 실시간 현황이 표시되면 사용자 설정 OSD의 배경이 서서히 유리처럼 변하고 시스템 애니메이션 주변에 은은한 빛이 나타납니다. 더 단순한 어두운 배경을 사용하려면 이 옵션을 끄세요.</target>
+        <note>55050 - Animated glass is on by default for the custom Dynamic Island OSD. Turning it off uses a simpler dark backdrop around the native Live Activity.</note>
+      </trans-unit>
       <trans-unit id="When a Window is Open" xml:space="preserve">
         <source>When a Window is Open</source>
         <target state="translated">윈도우가 열려 있을 때</target>
@@ -18862,6 +19307,11 @@ You can dismiss this notification - in this case the changes will be applied whe
 통합 또는 소프트웨어 밝기의 경우 30%,
 Apple 하드웨어 밝기의 경우 10%, DDC 하드웨어 밝기의 경우 0% 입니다.</target>
         <note>53477 - Main display safe minimum brightness help.</note>
+      </trans-unit>
+      <trans-unit id="When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence." xml:space="preserve">
+        <source>When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence.</source>
+        <target state="translated">가상 화면을 연결할 때 연관된 디스플레이의 대각선 크기를 가상 화면의 기본 크기로 사용합니다. 연관된 디스플레이가 여러 대 연결되어 있으면 모두 크기가 같아야 합니다. 연관을 해제하거나 이 옵션을 꺼도 마지막으로 일치한 크기는 유지됩니다. 수동으로 입력한 크기가 우선합니다.</target>
+        <note>55004 - Help for Virtual screen follows display size. The diagonal is a physical length, and the association is a saved link between a virtual screen and a display.</note>
       </trans-unit>
       <trans-unit id="When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset." xml:space="preserve">
         <source>When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset.</source>
