@@ -1506,6 +1506,16 @@ Check your network connection and firewall settings.</source>
         <target state="translated">रंग तालिका समायोजित करने वाले अन्य ऐप का हस्तक्षेप मिलने पर एक पॉप-अप सूचना दिखाई देगी। समस्याओं का पता लगाने में उपयोगी।</target>
         <note>53477 - Color-table interference notification setting help.</note>
       </trans-unit>
+      <trans-unit id="A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display." xml:space="preserve">
+        <source>A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display.</source>
+        <target state="translated">प्रीसेट एक या दोनों प्रकटन के लिए वॉलपेपर और चाहें तो स्क्रीन सेवर भी सहेजता है। इसे ऊपर या डिस्प्ले के “सामान्य सेटिंग्ज़ &gt; वॉलपेपर कॉन्फ़िगरेशन” में चुनें ताकि यह उस डिस्प्ले के सभी Spaces पर लागू हो।</target>
+        <note>55092 - Explains how a named wallpaper preset can cover all macOS Spaces on a display. Appearances are Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="A preset with this name already exists." xml:space="preserve">
+        <source>A preset with this name already exists.</source>
+        <target state="translated">इस नाम का प्रीसेट पहले से मौजूद है।</target>
+        <note>55092 - Validation error in the wallpaper preset name field. Preset names must be unique.</note>
+      </trans-unit>
       <trans-unit id="A signed percentage change. For example, use -10 to decrease the value by ten percentage points." xml:space="preserve">
         <source>A signed percentage change. For example, use -10 to decrease the value by ten percentage points.</source>
         <target state="translated">चिह्न सहित प्रतिशत बदलाव। जैसे, मान दस प्रतिशत अंक घटाने के लिए -10 इस्तेमाल करें।</target>
@@ -1760,6 +1770,11 @@ Check your network connection and firewall settings.</source>
         <source>Add Stream Configuration</source>
         <target state="translated">स्ट्रीम कॉन्फ़िगरेशन जोड़ें</target>
         <note>53484 - Adds another configuration in the screen streaming menu; keep this action label compact.</note>
+      </trans-unit>
+      <trans-unit id="Add Wallpaper Preset…" xml:space="preserve">
+        <source>Add Wallpaper Preset…</source>
+        <target state="translated">वॉलपेपर प्रीसेट जोड़ें…</target>
+        <note>55092 - Opens the editor for a new wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Add a Window or Screen Stream Configuration" xml:space="preserve">
         <source>Add a Window or Screen Stream Configuration</source>
@@ -2269,10 +2284,10 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">कनेक्टेड डिस्प्ले के कस्टम रंग प्रोफ़ाइल का उपयोग करने पर रंग तालिका नियंत्रण की अनुमति देने से स्क्रीन काली हो सकती है। इसे बंद करें ताकि जब भी कोई कनेक्टेड डिस्प्ले यूज़र या साझा कस्टम रंग प्रोफ़ाइल का उपयोग करे, सभी डिस्प्ले के लिए रंग तालिका समायोजन बंद हो जाएँ।</target>
         <note>53695 - Help for the global custom-profile compatibility option. Color table control modifies display gamma tables; the restriction affects every display, not just the one using a custom profile.</note>
       </trans-unit>
-      <trans-unit id="Allows AI clients to discover and use BetterDisplay tools at the server URL." xml:space="preserve">
-        <source>Allows AI clients to discover and use BetterDisplay tools at the server URL.</source>
-        <target state="translated">AI क्लाइंट को सर्वर के URL से BetterDisplay के टूल खोजने और इस्तेमाल करने देता है।</target>
-        <note>54689 - Help below the experimental MCP HTTP server switch. AI clients use the server URL to discover and invoke BetterDisplay tools.</note>
+      <trans-unit id="Allows AI clients to discover and use the app’s tools at the server URL." xml:space="preserve">
+        <source>Allows AI clients to discover and use the app’s tools at the server URL.</source>
+        <target state="translated">AI क्लाइंट को सर्वर के URL से ऐप के टूल खोजने और इस्तेमाल करने देता है।</target>
+        <note>55104 - Help below the local MCP HTTP server switch in Integration &amp; AI. AI clients use the server URL to discover and call the app’s tools.</note>
       </trans-unit>
       <trans-unit id="Allows access to app functionality via HTTP requests." xml:space="preserve">
         <source>Allows access to app functionality via HTTP requests.</source>
@@ -2359,6 +2374,11 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">परिवेशी रोशनी</target>
         <note>54716 - Option in the “Display Sensor” picker for BetterDisplay actions in Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="Ambient Light Configuration" xml:space="preserve">
+        <source>Ambient Light Configuration</source>
+        <target state="translated">परिवेशी रोशनी का कॉन्फ़िगरेशन</target>
+        <note>55077 - Title of the per-display sheet and button for choosing how ambient light readings are used.</note>
+      </trans-unit>
       <trans-unit id="Ambient Light Sensor" xml:space="preserve">
         <source>Ambient Light Sensor</source>
         <target state="translated">परिवेशी प्रकाश सेंसर</target>
@@ -2369,10 +2389,20 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">परिवेश मोड</target>
         <note>54703 - Label on a remote control button in the Shortcuts picker.</note>
       </trans-unit>
-      <trans-unit id="Ambient light level: %@ %@" xml:space="preserve">
-        <source>Ambient light level: %1$@ %2$@</source>
-        <target state="translated">परिवेशी प्रकाश का स्तर: %1$@ %2$@</target>
-        <note>53477 - Ambient light reading; placeholders are the numeric value and unit, kept together.</note>
+      <trans-unit id="Ambient light reading unavailable" xml:space="preserve">
+        <source>Ambient light reading unavailable</source>
+        <target state="translated">परिवेशी रोशनी की रीडिंग उपलब्ध नहीं है</target>
+        <note>55085 - Short warning in System Appearance replacing the lux value when no current ambient light reading is available. The app supplies the warning icon separately.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@" xml:space="preserve">
+        <source>Ambient light: %@ %@</source>
+        <target state="translated">परिवेशी रोशनी: %1$@ %2$@</target>
+        <note>55067 - System Colors or Manage Display shows a reading from one display. The placeholders are the ambient light value and its unit (lux), kept together.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@ (aggregated)" xml:space="preserve">
+        <source>Ambient light: %@ %@ (aggregated)</source>
+        <target state="translated">परिवेशी रोशनी: %1$@ %2$@ (संयुक्त रीडिंग)</target>
+        <note>55077 - System Colors combines readings from multiple displays. The placeholders are the ambient light value and its unit (lux), kept together.</note>
       </trans-unit>
       <trans-unit id="Amount" xml:space="preserve">
         <source>Amount</source>
@@ -2635,6 +2665,21 @@ AliPay चीन में उपलब्ध है।</target>
         <target state="translated">लागू हो गया</target>
         <note>53477 - Status indicating that settings or configuration were applied.</note>
       </trans-unit>
+      <trans-unit id="Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens." xml:space="preserve">
+        <source>Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens.</source>
+        <target state="translated">यह तभी लागू होता है जब ऐप पहली बार किसी बाहरी डिस्प्ले का पता लगाता है। इसमें AirPlay, DisplayLink और वर्चुअल स्क्रीन शामिल हैं।</target>
+        <note>55092 - The initial wallpaper setting applies once to each newly detected non-built-in display. Keep the product names AirPlay and DisplayLink unchanged.</note>
+      </trans-unit>
+      <trans-unit id="Applies to all displays while Show on all Spaces is on." xml:space="preserve">
+        <source>Applies to all displays while Show on all Spaces is on.</source>
+        <target state="translated">“सभी Spaces पर दिखाएँ” चालू होने पर सभी डिस्प्ले पर लागू होता है।</target>
+        <note>55092 - Explains the scope of the default wallpaper when macOS shares it across displays.</note>
+      </trans-unit>
+      <trans-unit id="Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration." xml:space="preserve">
+        <source>Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration.</source>
+        <target state="translated">यह तब तक लागू होता है जब तक डिस्प्ले के “सामान्य सेटिंग्ज़ &gt; वॉलपेपर कॉन्फ़िगरेशन” में कुछ और नहीं चुना जाता।</target>
+        <note>55092 - Points to the per-display override for the default wallpaper configuration. Preserve the settings path.</note>
+      </trans-unit>
       <trans-unit id="Apply" xml:space="preserve">
         <source>Apply</source>
         <target state="translated">लागू करें</target>
@@ -2774,6 +2819,11 @@ AliPay चीन में उपलब्ध है।</target>
         <source>Apply the saved display favorite ${favorite} to the display it belongs to.</source>
         <target state="translated">सहेजा गया डिस्प्ले पसंदीदा ${favorite} उसी डिस्प्ले पर लागू करें जिसके लिए उसे सहेजा गया है।</target>
         <note>54727 - Shortcuts summary for “Apply Display Favorite”. A saved favorite belongs to a particular display and is applied to that same display.</note>
+      </trans-unit>
+      <trans-unit id="Apply wallpaper preset?" xml:space="preserve">
+        <source>Apply wallpaper preset?</source>
+        <target state="translated">वॉलपेपर प्रीसेट लागू करें?</target>
+        <note>55092 - Confirmation title before replacing wallpapers on all Spaces for the affected displays.</note>
       </trans-unit>
       <trans-unit id="Appropriate displays are available for a configured synchronization, UI scale matching or layout protection." xml:space="preserve">
         <source>Appropriate displays are available for a configured synchronization, UI scale matching or layout protection.</source>
@@ -3053,10 +3103,20 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">ऑटो ब्राइटनेस</target>
         <note>54796 - Automatic brightness control label. Reused in macOS Control Center (feature picker).</note>
       </trans-unit>
+      <trans-unit id="Auto Dark Mode on Low Light" xml:space="preserve">
+        <source>Auto Dark Mode on Low Light</source>
+        <target state="translated">कम रोशनी में स्वतः डार्क मोड</target>
+        <note>55071 - Single-line System Colors toggle that turns Dark Mode on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
+      </trans-unit>
       <trans-unit id="Auto Light" xml:space="preserve">
         <source>Auto Light</source>
         <target state="translated">ऑटो ब्राइटनेस</target>
         <note>54809 - Compact Control Center title for Auto Brightness. Keep the translation short enough for the first line above the display name.</note>
+      </trans-unit>
+      <trans-unit id="Auto Night Shift on Low Light" xml:space="preserve">
+        <source>Auto Night Shift on Low Light</source>
+        <target state="translated">कम रोशनी में स्वतः Night Shift</target>
+        <note>55071 - Single-line System Colors toggle that turns Night Shift on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
       </trans-unit>
       <trans-unit id="Auto-Configuration Done" xml:space="preserve">
         <source>Auto-Configuration Done</source>
@@ -3247,6 +3307,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Back to DDC Controls…</source>
         <target state="translated">DDC नियंत्रणों पर वापस जाएँ…</target>
         <note>53477 - Navigation back to DDC controls.</note>
+      </trans-unit>
+      <trans-unit id="Back to Display Settings…" xml:space="preserve">
+        <source>Back to Display Settings…</source>
+        <target state="translated">डिस्प्ले सेटिंग्ज़ पर वापस जाएँ…</target>
+        <note>55095 - Button returning from the wallpaper sheet to the settings of the display that opened it.</note>
       </trans-unit>
       <trans-unit id="Backlight" xml:space="preserve">
         <source>Backlight</source>
@@ -3593,6 +3658,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">ब्राइटनेस कुंजियाँ और वीडियो समायोजन शॉर्टकट इन पर असर डालते हैं:</target>
         <note>53477 - Selector determining which displays keyboard brightness/video controls affect.</note>
       </trans-unit>
+      <trans-unit id="Brightness Nits Ranges" xml:space="preserve">
+        <source>Brightness Nits Ranges</source>
+        <target state="translated">ब्राइटनेस की nits रेंज</target>
+        <note>55077 - Title of the per-display sheet and button for setting brightness ranges in nits, a unit of luminance.</note>
+      </trans-unit>
       <trans-unit id="Brightness Upscaling" xml:space="preserve">
         <source>Brightness Upscaling</source>
         <target state="translated">ब्राइटनेस अपस्केलिंग</target>
@@ -3808,6 +3878,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">क्षमताएँ</target>
         <note>53477 - Device capability information label.</note>
       </trans-unit>
+      <trans-unit id="Capture" xml:space="preserve">
+        <source>Capture</source>
+        <target state="translated">प्राप्त करें</target>
+        <note>55092 - Saves the current macOS wallpaper selection in a preset. This is not a screenshot action.</note>
+      </trans-unit>
+      <trans-unit id="Capture Dark Mode wallpaper" xml:space="preserve">
+        <source>Capture Dark Mode wallpaper</source>
+        <target state="translated">डार्क मोड का वॉलपेपर प्राप्त करें</target>
+        <note>55092 - VoiceOver label distinguishing the Dark Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
+      <trans-unit id="Capture Light Mode wallpaper" xml:space="preserve">
+        <source>Capture Light Mode wallpaper</source>
+        <target state="translated">लाइट मोड का वॉलपेपर प्राप्त करें</target>
+        <note>55092 - VoiceOver label distinguishing the Light Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
       <trans-unit id="Center" xml:space="preserve">
         <source>Center</source>
         <target state="translated">केंद्र</target>
@@ -3902,6 +3987,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Changing this setting does not affect existing known displays. The display identification method can be changed on a per display basis under each display's additional settings.</source>
         <target state="translated">यह सेटिंग बदलने से पहले से ज्ञात डिस्प्ले प्रभावित नहीं होते हैं। हर डिस्प्ले की अतिरिक्त सेटिंग्ज़ में उसकी पहचान का तरीका अलग से बदला जा सकता है।</target>
         <note>53477 - Default display identification method help; existing devices retain their per-display method.</note>
+      </trans-unit>
+      <trans-unit id="Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes." xml:space="preserve">
+        <source>Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes.</source>
+        <target state="translated">वॉलपेपर बदलने पर डेस्कटॉप कुछ पल के लिए रीफ़्रेश हो सकता है। यह फ़ीचर macOS का वॉलपेपर स्टोर इस्तेमाल करता है और macOS में बदलाव होने पर इसे अपडेट करना पड़ सकता है।</target>
+        <note>55092 - Experimental feature notice about a brief desktop refresh and compatibility with future macOS versions.</note>
       </trans-unit>
       <trans-unit id="Channel Down" xml:space="preserve">
         <source>Channel Down</source>
@@ -4142,6 +4232,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Choose a value from 0 to 1.</source>
         <target state="translated">0 से 1 तक कोई मान चुनें।</target>
         <note>54716 - Shortcuts input prompt for a normalized brightness or volume. Zero is the minimum and one is the maximum.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver.</source>
+        <target state="translated">सिस्टम सेटिंग्ज़ में वॉलपेपर चुनें, फिर साझा वॉलपेपर और मुख्य डिस्प्ले का स्क्रीन सेवर सहेजने के लिए “प्राप्त करें” पर क्लिक करें।</target>
+        <note>55092 - Preset capture instructions for a shared wallpaper when the main display’s screen saver is included.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper.</source>
+        <target state="translated">सिस्टम सेटिंग्ज़ में वॉलपेपर चुनें, फिर साझा वॉलपेपर सहेजने के लिए “प्राप्त करें” पर क्लिक करें।</target>
+        <note>55092 - Preset capture instructions when all displays share one wallpaper and the screen saver is excluded.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space.</source>
+        <target state="translated">सिस्टम सेटिंग्ज़ में वॉलपेपर चुनें, फिर “प्राप्त करें” से डिस्प्ले चुनें। ऐप उस डिस्प्ले के मौजूदा Space की सेटिंग्ज़ सहेजता है।</target>
+        <note>55092 - Explains how to capture the wallpaper from the selected display’s active macOS Space.</note>
       </trans-unit>
       <trans-unit id="Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard." xml:space="preserve">
         <source>Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard.</source>
@@ -4748,11 +4853,6 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">सक्रियण के नियम कॉन्फ़िगर करें</target>
         <note>53477 - Display group activation rule configuration action.</note>
       </trans-unit>
-      <trans-unit id="Configure Brightness Nits Ranges" xml:space="preserve">
-        <source>Configure Brightness Nits Ranges</source>
-        <target state="translated">ब्राइटनेस की nits रेंज कॉन्फ़िगर करें</target>
-        <note>53477 - Brightness luminance range calibration action.</note>
-      </trans-unit>
       <trans-unit id="Configure Controls…" xml:space="preserve">
         <source>Configure Controls…</source>
         <target state="translated">नियंत्रण कॉन्फ़िगर करें…</target>
@@ -4843,6 +4943,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">वर्चुअल स्क्रीन कॉन्फ़िगर करें…</target>
         <note>53477 - Virtual screen configuration action.</note>
       </trans-unit>
+      <trans-unit id="Configure Wallpapers…" xml:space="preserve">
+        <source>Configure Wallpapers…</source>
+        <target state="translated">वॉलपेपर कॉन्फ़िगर करें…</target>
+        <note>55092 - Opens the wallpaper and screen saver configuration sheet.</note>
+      </trans-unit>
       <trans-unit id="Configure Yamaha AVR…" xml:space="preserve">
         <source>Configure Yamaha AVR…</source>
         <target state="translated">Yamaha AVR कॉन्फ़िगर करें…</target>
@@ -4917,6 +5022,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Configuring System…</source>
         <target state="translated">सिस्टम कॉन्फ़िगर कर रहे हैं…</target>
         <note>53477 - Generic title of a temporary, buttonless progress alert while the app changes system configuration, currently used for color-profile removal. System refers to macOS, and the ellipsis indicates an operation in progress.</note>
+      </trans-unit>
+      <trans-unit id="Confirmation Delay" xml:space="preserve">
+        <source>Confirmation Delay</source>
+        <target state="translated">पुष्टि का समय</target>
+        <note>55066 - System Colors slider for how long ambient light must stay beyond the threshold before Dark Mode or Night Shift switches. Match the wording of the nearby countdown confirming low or bright light.</note>
+      </trans-unit>
+      <trans-unit id="Confirming bright light… %@ left" xml:space="preserve">
+        <source>Confirming bright light… %@ left</source>
+        <target state="translated">तेज़ रोशनी की पुष्टि हो रही है… %@ शेष</target>
+        <note>55066 - System Colors countdown while ambient light stays above the upper threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
+      </trans-unit>
+      <trans-unit id="Confirming low light… %@ left" xml:space="preserve">
+        <source>Confirming low light… %@ left</source>
+        <target state="translated">कम रोशनी की पुष्टि हो रही है… %@ शेष</target>
+        <note>55066 - System Colors countdown while ambient light stays below the lower threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
       </trans-unit>
       <trans-unit id="Connect" xml:space="preserve">
         <source>Connect</source>
@@ -5247,6 +5367,16 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Could not transfer the administrator authorization to the privileged helper.</source>
         <target state="translated">ऐडमिनिस्ट्रेटर प्राधिकरण विशेषाधिकार प्राप्त सहायक सेवा को नहीं सौंपा जा सका।</target>
         <note>53477 - Error shown when administrator authorization cannot be converted and passed to the privileged helper. ‘Privileged helper’ is the app’s background system service for administrator-level operations.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again." xml:space="preserve">
+        <source>Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again.</source>
+        <target state="translated">वॉलपेपर कॉन्फ़िगरेशन लागू नहीं हो सका। सिस्टम सेटिंग्ज़ में “वॉलपेपर” जाँचें और फिर कोशिश करें।</target>
+        <note>55092 - Error after the app cannot apply the selected wallpaper settings. Wallpaper is a pane in System Settings.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t capture the current wallpaper." xml:space="preserve">
+        <source>Couldn’t capture the current wallpaper.</source>
+        <target state="translated">मौजूदा वॉलपेपर प्राप्त नहीं हो सका।</target>
+        <note>55092 - Alert title when the app cannot read the wallpaper for a preset.</note>
       </trans-unit>
       <trans-unit id="Crash reporting" xml:space="preserve">
         <source>Crash reporting</source>
@@ -5668,10 +5798,10 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">ऐप मेनू की सामग्री अनुकूलित करें — तय करें कि कौन-से आइटम हमेशा दिखें, कौन-से केवल मेनू विस्तृत होने पर दिखें और कौन-से छिपे रहें।</target>
         <note>53477 - App menu item visibility customization help.</note>
       </trans-unit>
-      <trans-unit id="Customized actions for display connection events, HDR mode changes and system sleep or wake events." xml:space="preserve">
-        <source>Customized actions for display connection events, HDR mode changes and system sleep or wake events.</source>
-        <target state="translated">डिस्प्ले कनेक्शन, HDR मोड में बदलाव और सिस्टम के स्लीप या जागने के इवेंट के लिए कस्टम कार्रवाइयाँ।</target>
-        <note>54650 - Introduction in the display’s Event Integration settings. HDR mode changes mean entering or leaving HDR output mode.</note>
+      <trans-unit id="Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events." xml:space="preserve">
+        <source>Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events.</source>
+        <target state="translated">डिस्प्ले कनेक्शन, HDR मोड में बदलाव, सिस्टम के स्वरूप में बदलाव और सिस्टम के स्लीप या जागने के इवेंट के लिए कस्टम कार्रवाइयाँ।</target>
+        <note>55006 - Introduction in the display’s Event Integration settings. System appearance changes mean switching between Dark Mode and Light Mode in macOS.</note>
       </trans-unit>
       <trans-unit id="Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism." xml:space="preserve">
         <source>Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism.</source>
@@ -5888,6 +6018,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">डार्क मोड</target>
         <note>54703 - An option in the “Appearance Setting” picker in Shortcuts.</note>
       </trans-unit>
+      <trans-unit id="Dark Mode enabled" xml:space="preserve">
+        <source>Dark Mode enabled</source>
+        <target state="translated">डार्क मोड चालू है</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Dark Mode, automatically or manually.</note>
+      </trans-unit>
       <trans-unit id="Data link" xml:space="preserve">
         <source>Data link</source>
         <target state="translated">डेटा लिंक</target>
@@ -5997,6 +6132,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Default and native modes:</source>
         <target state="translated">डिफ़ॉल्ट और नेटिव मोड:</target>
         <note>53477 - Display mode information list for default and native modes.</note>
+      </trans-unit>
+      <trans-unit id="Default configuration" xml:space="preserve">
+        <source>Default configuration</source>
+        <target state="translated">डिफ़ॉल्ट कॉन्फ़िगरेशन</target>
+        <note>55092 - Picker for the wallpaper behavior inherited by displays without an override.</note>
       </trans-unit>
       <trans-unit id="Default display identification method" xml:space="preserve">
         <source>Default display identification method</source>
@@ -6108,10 +6248,20 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">डेटा डिलीट करें</target>
         <note>53477 - Data deletion action.</note>
       </trans-unit>
+      <trans-unit id="Delete Filter…" xml:space="preserve">
+        <source>Delete Filter…</source>
+        <target state="translated">फ़िल्टर डिलीट करें…</target>
+        <note>55093 - Opens confirmation to delete a custom LUT filter.</note>
+      </trans-unit>
       <trans-unit id="Delete Pairing Data" xml:space="preserve">
         <source>Delete Pairing Data</source>
         <target state="translated">पेयरिंग डेटा डिलीट करें</target>
         <note>53477 - Device pairing credential/data deletion action.</note>
+      </trans-unit>
+      <trans-unit id="Delete Preset…" xml:space="preserve">
+        <source>Delete Preset…</source>
+        <target state="translated">प्रीसेट डिलीट करें…</target>
+        <note>55092 - Opens a confirmation alert for deleting a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Delete a Virtual Screen" xml:space="preserve">
         <source>Delete a Virtual Screen</source>
@@ -6123,6 +6273,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">वर्चुअल स्क्रीन ${screen} डिलीट करें।</target>
         <note>54703 - Editable sentence for “Delete a Virtual Screen” in Shortcuts. Preserve the parameter tokens ${screen} and rearrange them as needed.</note>
       </trans-unit>
+      <trans-unit id="Delete wallpaper preset?" xml:space="preserve">
+        <source>Delete wallpaper preset?</source>
+        <target state="translated">वॉलपेपर प्रीसेट डिलीट करें?</target>
+        <note>55092 - Confirmation title before permanently deleting a wallpaper preset.</note>
+      </trans-unit>
       <trans-unit id="Delete…" xml:space="preserve">
         <source>Delete…</source>
         <target state="translated">डिलीट करें…</target>
@@ -6132,6 +6287,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Delta syncing</source>
         <target state="translated">डेल्टा सिंक्रनाइज़ेशन</target>
         <note>53477 - Delta synchronization preserving relative offsets rather than matching absolute values.</note>
+      </trans-unit>
+      <trans-unit id="Deprioritize this display" xml:space="preserve">
+        <source>Deprioritize this display</source>
+        <target state="translated">इस डिस्प्ले की प्राथमिकता घटाएँ</target>
+        <note>55077 - Per-display switch to use this ambient light source as a fallback.</note>
       </trans-unit>
       <trans-unit id="Describe what you want to do or set up." xml:space="preserve">
         <source>Describe what you want to do or set up.</source>
@@ -6978,6 +7138,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">सूची में पहले जोड़े गए डिस्प्ले उनका पता न चलने पर भी दिखते हैं।</target>
         <note>53477 - Previously known display visibility setting help.</note>
       </trans-unit>
+      <trans-unit id="Displays using this preset will follow the default configuration." xml:space="preserve">
+        <source>Displays using this preset will follow the default configuration.</source>
+        <target state="translated">इस प्रीसेट का इस्तेमाल करने वाले डिस्प्ले डिफ़ॉल्ट कॉन्फ़िगरेशन अपनाएँगे।</target>
+        <note>55092 - Explains the effect of deleting a non-default preset on displays assigned to it.</note>
+      </trans-unit>
       <trans-unit id="Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.&#10;&#10;The process does not work for the built-in display (reboot needed). The operation might cause some Macs to enter sleep mode." xml:space="preserve">
         <source>Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.
 
@@ -7181,6 +7346,21 @@ The process does not work for the built-in display (reboot needed). The operatio
         <source>Edit</source>
         <target state="translated">संपादित करें</target>
         <note>53477 - Edit action.</note>
+      </trans-unit>
+      <trans-unit id="Edit Control…" xml:space="preserve">
+        <source>Edit Control…</source>
+        <target state="translated">नियंत्रण संपादित करें…</target>
+        <note>55093 - Opens the inline editor for an existing custom control.</note>
+      </trans-unit>
+      <trans-unit id="Edit Filter…" xml:space="preserve">
+        <source>Edit Filter…</source>
+        <target state="translated">फ़िल्टर संपादित करें…</target>
+        <note>55093 - Opens the inline editor for an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Edit Preset…" xml:space="preserve">
+        <source>Edit Preset…</source>
+        <target state="translated">प्रीसेट संपादित करें…</target>
+        <note>55092 - Opens the editor for a saved wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Edit Settings…" xml:space="preserve">
         <source>Edit Settings…</source>
@@ -8040,6 +8220,16 @@ Removing them is safe—macOS will recreate any necessary profiles the next time
         <source>Flip</source>
         <target state="translated">पलटें</target>
         <note>53477 - Streaming image horizontal or vertical flip control.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration" xml:space="preserve">
+        <source>Follow Default Configuration</source>
+        <target state="translated">डिफ़ॉल्ट कॉन्फ़िगरेशन अपनाएँ</target>
+        <note>55092 - Wallpaper picker option that inherits the current default configuration and future changes.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration keeps the display in sync with the default above." xml:space="preserve">
+        <source>Follow Default Configuration keeps the display in sync with the default above.</source>
+        <target state="translated">“डिफ़ॉल्ट कॉन्फ़िगरेशन अपनाएँ” डिस्प्ले को ऊपर दिए गए डिफ़ॉल्ट के साथ सिंक रखता है।</target>
+        <note>55092 - Help for the Follow Default Configuration option for new external displays.</note>
       </trans-unit>
       <trans-unit id="Follow System Appearance" xml:space="preserve">
         <source>Follow System Appearance</source>
@@ -9185,6 +9375,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">बिल्ट-इन डिस्प्ले के ऑटो-डिस्कनेक्ट के लिए अनदेखा करें</target>
         <note>53477 - Exclude this display from the built-in display auto-disconnect condition.</note>
       </trans-unit>
+      <trans-unit id="Ignore this display’s sensor. Without a current external reading, the display reports no value." xml:space="preserve">
+        <source>Ignore this display’s sensor. Without a current external reading, the display reports no value.</source>
+        <target state="translated">डिस्प्ले के सेंसर को अनदेखा करें। मौजूदा बाहरी रीडिंग के बिना डिस्प्ले कोई मान नहीं बताएगा।</target>
+        <note>55077 - With the hardware sensor suppressed, the display only reports a value while an external sensor feed is valid.</note>
+      </trans-unit>
       <trans-unit id="Image Adjustment" xml:space="preserve">
         <source>Image Adjustment</source>
         <target state="translated">तस्वीर समायोजन</target>
@@ -9259,6 +9454,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Include brightness above the normal range when mapping the slider from 0 to 1.</source>
         <target state="translated">स्लाइडर को 0 से 1 के पैमाने पर मैप करते समय सामान्य सीमा से अधिक ब्राइटनेस शामिल करें।</target>
         <note>54716 - Describes the “Range includes software brightness upscaling” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Include in ambient light aggregation" xml:space="preserve">
+        <source>Include in ambient light aggregation</source>
+        <target state="translated">परिवेशी रोशनी की संयुक्त रीडिंग में शामिल करें</target>
+        <note>55077 - Per-display switch for including the current ambient light reading in the app-wide calculation.</note>
+      </trans-unit>
+      <trans-unit id="Include screen saver" xml:space="preserve">
+        <source>Include screen saver</source>
+        <target state="translated">स्क्रीन सेवर शामिल करें</target>
+        <note>55092 - Toggle to save and apply the screen saver along with a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Increase Apple Keyboard brightness" xml:space="preserve">
         <source>Increase Apple Keyboard brightness</source>
@@ -9754,6 +9959,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">जब यह एकमात्र कनेक्टेड डिस्प्ले हो या कीबोर्ड नियंत्रण फ़ोकस वाली स्क्रीन को लक्षित करता हो, तो macOS को सिस्टम की ब्राइटनेस कुंजियाँ और उनके मॉडिफ़ायर सँभालने दें। माउस पॉइंटर से लक्ष्य चुनते समय पॉइंटर भी उसी स्क्रीन पर होना चाहिए। पास-थ्रू के दौरान BetterDisplay के कीबोर्ड मॉडिफ़ायर और ब्राइटनेस OSD लागू नहीं होते।</target>
         <note>54301 - Explains forwarding original Apple keyboard brightness events, including modifier keys such as Control, Option, Shift and Command, to macOS. It requires one connected display or eligible focused-screen targeting (mouse targeting must agree with focus), and bypasses BetterDisplay’s modifier behavior and brightness OSD (on-screen feedback).</note>
       </trans-unit>
+      <trans-unit id="Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
+        <source>Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
+        <target state="translated">ज़्यादा सादगी भरे रूप के लिए macOS को Dynamic Island में दूसरी ऐक्टिविटी के साथ OSD दिखाने दें। इससे थोड़ा विलंब होता है, स्लाइडर से समायोजन बंद हो जाता है और दूसरे डिस्प्ले पर ऐक्टिविटी का छोटा रूप दिखता है। यदि लक्ष्य सक्रिय डिस्प्ले (फ़ोकस वाली विंडो या डेस्कटॉप की स्क्रीन) नहीं है, तो चुनी गई OSD शैली का उपयोग किया जाता है।</target>
+        <note>55043 - Explains the native Live Activity tradeoffs. Active refers to window or desktop focus, and minimal is the small presentation on other displays.</note>
+      </trans-unit>
       <trans-unit id="Let the app control screen brightness using Apple's display control service." xml:space="preserve">
         <source>Let the app control screen brightness using Apple's display control service.</source>
         <target state="translated">ऐप को Apple की डिस्प्ले नियंत्रण सेवा से स्क्रीन की ब्राइटनेस नियंत्रित करने दें।</target>
@@ -9818,6 +10028,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Lid Angle</source>
         <target state="translated">ढक्कन खुलने का कोण</target>
         <note>54703 - An option in the “MacBook Angle” picker in Shortcuts.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode" xml:space="preserve">
+        <source>Light Mode</source>
+        <target state="translated">लाइट मोड</target>
+        <note>55092 - Label above the wallpaper used when the system has a light appearance.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode enabled" xml:space="preserve">
+        <source>Light Mode enabled</source>
+        <target state="translated">लाइट मोड चालू है</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Light Mode, automatically or manually.</note>
       </trans-unit>
       <trans-unit id="Lighting Setting" xml:space="preserve">
         <source>Lighting Setting</source>
@@ -10184,6 +10404,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">कस्टम नियंत्रण प्रबंधित करें</target>
         <note>53477 - Custom control management setting.</note>
       </trans-unit>
+      <trans-unit id="Manage wallpapers and screen savers" xml:space="preserve">
+        <source>Manage wallpapers and screen savers</source>
+        <target state="translated">वॉलपेपर और स्क्रीन सेवर प्रबंधित करें</target>
+        <note>55092 - Main switch and heading for the experimental wallpaper and screen saver feature.</note>
+      </trans-unit>
       <trans-unit id="Manage…" xml:space="preserve">
         <source>Manage…</source>
         <target state="translated">प्रबंधित करें…</target>
@@ -10198,6 +10423,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Manual nits range configuration</source>
         <target state="translated">मैनुअल nits रेंज कॉन्फ़िगरेशन</target>
         <note>53477 - Manual luminance range setting.</note>
+      </trans-unit>
+      <trans-unit id="Manual or scheduled override." xml:space="preserve">
+        <source>Manual or scheduled override.</source>
+        <target state="translated">मैनुअल या शेड्यूल किया गया ओवरराइड।</target>
+        <note>55069 - Brief status below a Dark Mode or Night Shift auto-toggle in System Colors. A manual change or a system schedule currently takes precedence over the ambient light setting.</note>
       </trans-unit>
       <trans-unit id="Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable." xml:space="preserve">
         <source>Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable.</source>
@@ -10924,6 +11154,16 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">नया कस्टम LUT फ़िल्टर</target>
         <note>53477 - Create custom lookup table filter action.</note>
       </trans-unit>
+      <trans-unit id="New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">नए डिस्प्ले एक ही वॉलपेपर साझा करते हैं। अलग कॉन्फ़िगरेशन के लिए सिस्टम सेटिंग्ज़ &gt; वॉलपेपर में “सभी Spaces पर दिखाएँ” बंद करें।</target>
+        <note>55092 - Explains why new displays cannot have separate wallpapers while Show on all Spaces is enabled in macOS.</note>
+      </trans-unit>
+      <trans-unit id="New external displays" xml:space="preserve">
+        <source>New external displays</source>
+        <target state="translated">नए बाहरी डिस्प्ले</target>
+        <note>55092 - Initial wallpaper configuration for newly detected external displays.</note>
+      </trans-unit>
       <trans-unit id="Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well." xml:space="preserve">
         <source>Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well.</source>
         <target state="translated">नए कनेक्ट किए गए डिस्प्ले सामान्यतः केवल संभावित प्रभावित डिस्प्ले माने जाते हैं। इसे चालू करने पर नए कनेक्ट किए गए डिस्प्ले का निगरानी सूची से भी मिलान होगा।</target>
@@ -11029,6 +11269,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">कोई पसंदीदा नहीं जोड़ा गया है।</target>
         <note>53477 - Empty favorite mode list.</note>
       </trans-unit>
+      <trans-unit id="No presets defined" xml:space="preserve">
+        <source>No presets defined</source>
+        <target state="translated">कोई प्रीसेट निर्धारित नहीं है</target>
+        <note>55092 - Disabled item in wallpaper configuration menus when no presets have been saved.</note>
+      </trans-unit>
       <trans-unit id="No retouched color profiles." xml:space="preserve">
         <source>No retouched color profiles.</source>
         <target state="translated">कोई रीटच की गई रंग प्रोफ़ाइल नहीं है।</target>
@@ -11058,6 +11303,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>No token required.</source>
         <target state="translated">टोकन की ज़रूरत नहीं है।</target>
         <note>54696 - Authentication instruction when a generated access method can be used without the Security token.</note>
+      </trans-unit>
+      <trans-unit id="No wallpaper captured" xml:space="preserve">
+        <source>No wallpaper captured</source>
+        <target state="translated">कोई वॉलपेपर प्राप्त नहीं हुआ</target>
+        <note>55092 - Placeholder for a wallpaper preset slot that has not been captured yet.</note>
       </trans-unit>
       <trans-unit id="Noise Gate" xml:space="preserve">
         <source>Noise Gate</source>
@@ -11304,6 +11554,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">सभी स्क्रीन पर</target>
         <note>54301 - Live Activity auto-expansion choice: request silent expansion regardless of the screen containing the focused window, including screens without Dynamic Island. It does not place a separate activity on each screen; macOS controls placement.</note>
       </trans-unit>
+      <trans-unit id="On below %@, off above %@." xml:space="preserve">
+        <source>On below %@, off above %@.</source>
+        <target state="translated">%1$@ से कम पर चालू और %2$@ से ज़्यादा पर बंद।</target>
+        <note>55066 - Summary of the shared ambient light thresholds for Dark Mode and Night Shift. The first value is the lower threshold and the second is the upper threshold, both including the lux unit.</note>
+      </trans-unit>
       <trans-unit id="On sleep or disconnect" xml:space="preserve">
         <source>On sleep or disconnect</source>
         <target state="translated">स्लीप या डिस्कनेक्ट होने पर</target>
@@ -11389,6 +11644,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">सहायता देखने के लिए टर्मिनल खोलें और यह कमांड चलाएँ।</target>
         <note>54658 - Closing instruction in the CLI installation success alert. Terminal is the macOS app; the exact command is shown on the next line and displays usage when run without arguments.</note>
       </trans-unit>
+      <trans-unit id="Open Wallpaper Settings…" xml:space="preserve">
+        <source>Open Wallpaper Settings…</source>
+        <target state="translated">वॉलपेपर सेटिंग्ज़ खोलें…</target>
+        <note>55092 - Opens the Wallpaper pane of macOS System Settings.</note>
+      </trans-unit>
       <trans-unit id="Open in ColorSync Utility" xml:space="preserve">
         <source>Open in ColorSync Utility</source>
         <target state="translated">ColorSync यूटिलिटी में खोलें</target>
@@ -11408,6 +11668,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Operation failed: %@</source>
         <target state="translated">कार्रवाई विफल रही: %@</target>
         <note>53477 - Operation error message; placeholder is error detail.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out" xml:space="preserve">
+        <source>Opt Out</source>
+        <target state="translated">प्रबंधित न करें</target>
+        <note>55092 - Wallpaper picker choice that leaves wallpaper and screen saver management to macOS.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out leaves the wallpaper and screen saver under macOS control." xml:space="preserve">
+        <source>Opt Out leaves the wallpaper and screen saver under macOS control.</source>
+        <target state="translated">“प्रबंधित न करें” चुनने पर वॉलपेपर और स्क्रीन सेवर का नियंत्रण macOS के पास रहता है।</target>
+        <note>55092 - Help for the Opt Out wallpaper configuration choice.</note>
       </trans-unit>
       <trans-unit id="Opted-out" xml:space="preserve">
         <source>Opted-out</source>
@@ -11994,6 +12264,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">स्टार्टअप पर सॉफ़्टवेयर से डिस्कनेक्ट की गई स्थिति बनाए रखें</target>
         <note>53477 - Preserve software-disconnected displays across app startup.</note>
       </trans-unit>
+      <trans-unit id="Preset" xml:space="preserve">
+        <source>Preset</source>
+        <target state="translated">प्रीसेट</target>
+        <note>55092 - Base name for a new wallpaper preset. A number may be appended to avoid duplicates.</note>
+      </trans-unit>
       <trans-unit id="Preset %@" xml:space="preserve">
         <source>Preset %@</source>
         <target state="translated">प्रीसेट %@</target>
@@ -12003,6 +12278,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Preset Index</source>
         <target state="translated">प्रीसेट इंडेक्स</target>
         <note>53477 - Display preset index label.</note>
+      </trans-unit>
+      <trans-unit id="Preset name" xml:space="preserve">
+        <source>Preset name</source>
+        <target state="translated">प्रीसेट का नाम</target>
+        <note>55092 - Editable name of a wallpaper preset. An empty field uses the suggested name.</note>
       </trans-unit>
       <trans-unit id="Press Shortcut" xml:space="preserve">
         <source>Press Shortcut</source>
@@ -12074,6 +12354,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">पूर्वावलोकन</target>
         <note>54123 - Button that temporarily applies a generated LUT color profile to the selected display.</note>
       </trans-unit>
+      <trans-unit id="Preview unavailable" xml:space="preserve">
+        <source>Preview unavailable</source>
+        <target state="translated">प्रीव्यू उपलब्ध नहीं है</target>
+        <note>55092 - Shown when a captured wallpaper has no available name or thumbnail.</note>
+      </trans-unit>
       <trans-unit id="Previous" xml:space="preserve">
         <source>Previous</source>
         <target state="translated">पिछला</target>
@@ -12124,10 +12409,10 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">EDID लिखने के लिए आगे बढ़ें</target>
         <note>53477 - Confirm hardware EDID write action.</note>
       </trans-unit>
-      <trans-unit id="Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
-        <source>Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
-        <target state="translated">संबद्ध स्टीरियो ऑडियो आउटपुट को सॉफ़्टवेयर वॉल्यूम, म्यूट और ऑडियो ट्यूनिंग से प्रोसेस करें। केवल सिस्टम ऑडियो रिकॉर्डिंग की अनुमति चाहिए।</target>
-        <note>53927 - Controller-chooser description of Software Audio and its specific macOS system-audio permission requirement.</note>
+      <trans-unit id="Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
+        <source>Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
+        <target state="translated">संबद्ध ऑडियो आउटपुट को सॉफ़्टवेयर वॉल्यूम, म्यूट और ऑडियो ट्यूनिंग से प्रोसेस करें। केवल सिस्टम ऑडियो रिकॉर्डिंग की अनुमति चाहिए।</target>
+        <note>55076 - Software Audio controller description for stereo and multichannel outputs. System Audio Recording Only is the macOS permission name.</note>
       </trans-unit>
       <trans-unit id="Product Name" xml:space="preserve">
         <source>Product Name</source>
@@ -12784,10 +13069,25 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">सापेक्ष स्थिति</target>
         <note>53477 - Display arrangement relative position parameter.</note>
       </trans-unit>
+      <trans-unit id="Remember by Appearance" xml:space="preserve">
+        <source>Remember by Appearance</source>
+        <target state="translated">प्रकटन के अनुसार याद रखें</target>
+        <note>55092 - Wallpaper option that remembers settings separately for Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return." xml:space="preserve">
+        <source>Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return.</source>
+        <target state="translated">“प्रकटन के अनुसार याद रखें” लाइट या डार्क मोड छोड़ते समय हर Space का वॉलपेपर और स्क्रीन सेवर सहेजता है और वापस आने पर उन्हें बहाल करता है।</target>
+        <note>55092 - Explains when the app saves and restores wallpapers for individual macOS Spaces as the system appearance changes.</note>
+      </trans-unit>
       <trans-unit id="Remember displays for at least" xml:space="preserve">
         <source>Remember displays for at least</source>
         <target state="translated">डिस्प्ले को कम से कम इतनी अवधि तक याद रखें</target>
         <note>53477 - Remembered display retention duration setting.</note>
+      </trans-unit>
+      <trans-unit id="Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display." xml:space="preserve">
+        <source>Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display.</source>
+        <target state="translated">हर Space के लिए लाइट और डार्क मोड में आख़िरी बार इस्तेमाल किया गया वॉलपेपर और स्क्रीन सेवर याद रखें या डिस्प्ले को वॉलपेपर प्रीसेट असाइन करें।</target>
+        <note>55092 - Overview of automatic per-Space appearance tracking and fixed per-display wallpaper presets.</note>
       </trans-unit>
       <trans-unit id="Remember unknown displays for at least" xml:space="preserve">
         <source>Remember unknown displays for at least</source>
@@ -13619,10 +13919,25 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">कैलिब्रेशन सहेजें</target>
         <note>53477 - Save display calibration action.</note>
       </trans-unit>
+      <trans-unit id="Save Control" xml:space="preserve">
+        <source>Save Control</source>
+        <target state="translated">नियंत्रण सहेजें</target>
+        <note>55093 - Saves changes to an existing custom control.</note>
+      </trans-unit>
       <trans-unit id="Save Display Favorite" xml:space="preserve">
         <source>Save Display Favorite</source>
         <target state="translated">डिस्प्ले का पसंदीदा सहेजें</target>
         <note>54703 - Name of a BetterDisplay action in the Displays section of the macOS Shortcuts library.</note>
+      </trans-unit>
+      <trans-unit id="Save Filter" xml:space="preserve">
+        <source>Save Filter</source>
+        <target state="translated">फ़िल्टर सहेजें</target>
+        <note>55093 - Saves changes to an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Save Preset" xml:space="preserve">
+        <source>Save Preset</source>
+        <target state="translated">प्रीसेट सहेजें</target>
+        <note>55092 - Saves a new or edited wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Save a server with the same settings and reload the client's tools." xml:space="preserve">
         <source>Save a server with the same settings and reload the client's tools.</source>
@@ -13703,6 +14018,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Screen brightness is changed to a desired level (when originally higher) upon screen saver start or lock.</source>
         <target state="translated">स्क्रीन सेवर शुरू होने या लॉक होने पर स्क्रीन की ब्राइटनेस इच्छित स्तर तक घटाई जाती है (यदि पहले उससे अधिक हो)।</target>
         <note>53477 - Screen saver and lock dimming help.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: %@" xml:space="preserve">
+        <source>Screen saver: %@</source>
+        <target state="translated">स्क्रीन सेवर: %@</target>
+        <note>55092 - Wallpaper preview caption. %@ is the name of the separately captured screen saver.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: none" xml:space="preserve">
+        <source>Screen saver: none</source>
+        <target state="translated">स्क्रीन सेवर: कोई नहीं</target>
+        <note>55092 - Wallpaper preview caption when no screen saver has been captured.</note>
       </trans-unit>
       <trans-unit id="Screen with the mouse pointer" xml:space="preserve">
         <source>Screen with the mouse pointer</source>
@@ -14814,11 +15139,6 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">संख्यात्मक स्लाइडर पर उपयोगी अंतरालों पर हल्के धूसर बिंदु दिखाता है। पैमाना उपलब्ध स्थान और मानों की सीमा के अनुसार ढलता है और डिफ़ॉल्ट या तटस्थ मान को संदर्भ बिंदु के रूप में उपयोग करता है।</target>
         <note>53943 - Help for adaptive slider scales: gray dots subdivide numeric ranges and adapt to track width. Default or neutral is the unadjusted reference value, which need not be the midpoint; the dots do not add snapping.</note>
       </trans-unit>
-      <trans-unit id="Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
-        <source>Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
-        <target state="translated">OSD को लाइव ऐक्टिविटी के रूप में दिखाता है ताकि macOS, Dynamic Island में पहले से मौजूद दूसरी ऐक्टिविटी के साथ ओवरलैप होने से बचा सके। इससे थोड़ा विलंब होता है, स्लाइडर से समायोजन बंद हो जाता है और दूसरे डिस्प्ले पर ऐक्टिविटी का छोटा रूप दिखता है। यदि लक्ष्य सक्रिय डिस्प्ले (फ़ोकस वाली विंडो या डेस्कटॉप की स्क्रीन) नहीं है, तो चुनी गई OSD शैली का उपयोग किया जाता है।</target>
-        <note>54419 - Help for the system-managed Live Activity option, which lets macOS coordinate space with other activities at the cost of a small delay and loss of slider interaction. Active means window/desktop focus; minimal is the system’s small presentation on other screens, not the Mini bar-length choice.</note>
-      </trans-unit>
       <trans-unit id="Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style." xml:space="preserve">
         <source>Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style.</source>
         <target state="translated">जब लक्ष्य डिस्प्ले में Dynamic Island हो और वह “पूर्ण” आस्पेक्ट रेशियो का उपयोग करे, तो OSD को Dynamic Island क्षेत्र में दिखाता है। अन्यथा चुनी गई OSD शैली का उपयोग किया जाता है।</target>
@@ -15519,6 +15839,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">परिवर्तनीय रिफ़्रेश रेट समर्थित है</target>
         <note>53477 - Display capability field.</note>
       </trans-unit>
+      <trans-unit id="Suppress hardware readings" xml:space="preserve">
+        <source>Suppress hardware readings</source>
+        <target state="translated">हार्डवेयर की रीडिंग अनदेखी करें</target>
+        <note>55077 - Per-display switch to ignore the physical ambient light sensor even for individual readings.</note>
+      </trans-unit>
       <trans-unit id="Surround Decoder: %@" xml:space="preserve">
         <source>Surround Decoder: %@</source>
         <target state="translated">सराउंड डिकोडर: %@</target>
@@ -15699,6 +16024,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">मानों में बदलाव (डेल्टा) स्रोतों से लक्ष्यों पर सिंक्रनाइज़ करें। इससे स्रोत और लक्ष्य के शुरुआती मानों का अंतर बना रहता है (न्यूनतम या अधिकतम तक पहुँचने तक)। बंद होने पर निरपेक्ष मान सिंक्रनाइज़ होते हैं।</target>
         <note>53477 - Delta versus absolute synchronization help.</note>
       </trans-unit>
+      <trans-unit id="System Appearance" xml:space="preserve">
+        <source>System Appearance</source>
+        <target state="translated">सिस्टम का स्वरूप</target>
+        <note>55084 - Tools submenu and matching Menu Contents and Keyboard Shortcuts headings for macOS appearance controls such as Dark Mode, True Tone and Night Shift.</note>
+      </trans-unit>
       <trans-unit id="System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio…." xml:space="preserve">
         <source>System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio….</source>
         <target state="translated">केवल सिस्टम ऑडियो रिकॉर्डिंग की अनुमति चाहिए। सॉफ़्टवेयर ऑडियो कॉन्फ़िगर करें… में ऑडियो ऐक्सेस चालू करें का उपयोग करें।</target>
@@ -15709,15 +16039,15 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">सिस्टम रंग प्रोफ़ाइल</target>
         <note>53477 - System color profile label.</note>
       </trans-unit>
-      <trans-unit id="System Colors" xml:space="preserve">
-        <source>System Colors</source>
-        <target state="translated">सिस्टम रंग</target>
-        <note>53477 - System colors appearance option.</note>
-      </trans-unit>
       <trans-unit id="System Configuration and Flexible Scaling" xml:space="preserve">
         <source>System Configuration and Flexible Scaling</source>
         <target state="translated">सिस्टम कॉन्फ़िगरेशन और फ़्लेक्सिबल स्केलिंग</target>
         <note>53477 - Display configuration settings section.</note>
+      </trans-unit>
+      <trans-unit id="System Default" xml:space="preserve">
+        <source>System Default</source>
+        <target state="translated">सिस्टम डिफ़ॉल्ट</target>
+        <note>55092 - Wallpaper preview name for the default desktop supplied by the installed version of macOS.</note>
       </trans-unit>
       <trans-unit id="System OSD" xml:space="preserve">
         <source>System OSD</source>
@@ -15798,6 +16128,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Target FPS</source>
         <target state="translated">लक्ष्य FPS</target>
         <note>53477 - Target frames per second setting.</note>
+      </trans-unit>
+      <trans-unit id="Target Light Level" xml:space="preserve">
+        <source>Target Light Level</source>
+        <target state="translated">लक्षित प्रकाश स्तर</target>
+        <note>55066 - System Colors slider for the ambient light level in lux midway between the on and off thresholds.</note>
       </trans-unit>
       <trans-unit id="Target default resolution" xml:space="preserve">
         <source>Target default resolution</source>
@@ -15958,6 +16293,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>The app automatically attempts to reconnect all displays when no eligible display remains connected. Virtual displays do not count as an eligible additional display, including some virtual external display solutions. This option is inactive while allowing all displays to be disconnected.</source>
         <target state="translated">कोई उपयुक्त डिस्प्ले कनेक्ट न रहने पर ऐप सभी डिस्प्ले अपने आप दोबारा कनेक्ट करने की कोशिश करता है। वर्चुअल डिस्प्ले उपयुक्त अतिरिक्त डिस्प्ले के रूप में नहीं गिने जाते, जिनमें कुछ वर्चुअल बाहरी डिस्प्ले समाधान भी शामिल हैं। जब तक सभी डिस्प्ले डिस्कनेक्ट करने की अनुमति है, यह विकल्प निष्क्रिय रहता है।</target>
         <note>53575 - Connection management safety help. Virtual displays, including some virtual external display solutions, do not count as an eligible additional display for either disconnect safety or automatic recovery; keep the wording generic.</note>
+      </trans-unit>
+      <trans-unit id="The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP)." xml:space="preserve">
+        <source>The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP).</source>
+        <target state="translated">ऐप शामिल डिस्प्ले की परिवेशी रोशनी की मौजूदा रीडिंग का औसत निकालता है। हर रीडिंग डिस्प्ले के सेंसर से या इंटीग्रेशन (CLI, DNC, HTTP या MCP) के ज़रिए किसी कस्टम सेंसर से आ सकती है।</target>
+        <note>55077 - Introduction to per-display ambient light settings. CLI, DNC, HTTP and MCP are integration methods for supplying sensor data.</note>
       </trans-unit>
       <trans-unit id="The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation." xml:space="preserve">
         <source>The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation.</source>
@@ -16172,6 +16512,21 @@ This operation does not reset the display itself.</source>
         <target state="translated">डिफ़ॉल्ट इनपुट स्रोत सूची आम असाइनमेंट दिखाती है, लेकिन वास्तविक सूची डिस्प्ले के निर्माता/मॉडल के अनुसार बदलती है। कुछ नए LG डिस्प्ले पर इनपुट नियंत्रण काम न करे, तो “LG वैक.” टॉगल आज़माएँ!</target>
         <note>53484 - Help above the DDC input-source table. Preserve the literal LG alt column label when referring to its toggle for alternative LG input codes.</note>
       </trans-unit>
+      <trans-unit id="The default size comes from an associated display and may change when the virtual screen reconnects." xml:space="preserve">
+        <source>The default size comes from an associated display and may change when the virtual screen reconnects.</source>
+        <target state="translated">डिफ़ॉल्ट आकार किसी संबद्ध डिस्प्ले से लिया जाता है और वर्चुअल स्क्रीन के दोबारा कनेक्ट होने पर बदल सकता है।</target>
+        <note>55004 - Info below Reported diagonal size. An associated display supplied the remembered default diagonal, which can change on reconnect.</note>
+      </trans-unit>
+      <trans-unit id="The default size was previously determined from an associated display." xml:space="preserve">
+        <source>The default size was previously determined from an associated display.</source>
+        <target state="translated">डिफ़ॉल्ट आकार पहले किसी संबद्ध डिस्प्ले के आधार पर तय किया गया था।</target>
+        <note>55004 - Info below Reported diagonal size when automatic updates are off. The last diagonal from an associated display is still the default.</note>
+      </trans-unit>
+      <trans-unit id="The default will switch to Remember by Appearance. Displays using this preset will follow that default." xml:space="preserve">
+        <source>The default will switch to Remember by Appearance. Displays using this preset will follow that default.</source>
+        <target state="translated">डिफ़ॉल्ट बदलकर “प्रकटन के अनुसार याद रखें” हो जाएगा। इस प्रीसेट का इस्तेमाल करने वाले डिस्प्ले नया डिफ़ॉल्ट अपनाएँगे।</target>
+        <note>55092 - Deletion warning when removing the preset used as the default. Remember by Appearance is the name of the automatic wallpaper option.</note>
+      </trans-unit>
       <trans-unit id="The destination display where the stream should appear." xml:space="preserve">
         <source>The destination display where the stream should appear.</source>
         <target state="translated">गंतव्य डिस्प्ले जिस पर स्ट्रीम दिखनी चाहिए।</target>
@@ -16371,6 +16726,11 @@ This operation does not reset the display itself.</source>
         <source>The logical CEC address used for remote, volume and power commands. TV is the usual target.</source>
         <target state="translated">रिमोट, वॉल्यूम और पावर कमांड के लिए इस्तेमाल होने वाला लॉजिकल CEC पता। सामान्य लक्ष्य TV है।</target>
         <note>53477 - HDMI-CEC logical address setting help.</note>
+      </trans-unit>
+      <trans-unit id="The macOS wallpaper configuration is unavailable or unsupported." xml:space="preserve">
+        <source>The macOS wallpaper configuration is unavailable or unsupported.</source>
+        <target state="translated">macOS का वॉलपेपर कॉन्फ़िगरेशन उपलब्ध या समर्थित नहीं है।</target>
+        <note>55092 - The app cannot read or recognize the macOS wallpaper configuration.</note>
       </trans-unit>
       <trans-unit id="The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu)." xml:space="preserve">
         <source>The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu).</source>
@@ -16576,6 +16936,16 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <target state="translated">वह भौतिक डिस्प्ले जिसे वर्चुअल स्क्रीन से संबद्ध करना है या जिसकी संबद्धता हटानी है।</target>
         <note>54716 - Describes the “Physical Display” parameter for Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="The preset applies to every Space on the display. Changes in System Settings won’t update the preset." xml:space="preserve">
+        <source>The preset applies to every Space on the display. Changes in System Settings won’t update the preset.</source>
+        <target state="translated">प्रीसेट डिस्प्ले के हर Space पर लागू होता है। सिस्टम सेटिंग्ज़ में बदलाव करने से प्रीसेट अपडेट नहीं होता।</target>
+        <note>55092 - Describes a fixed wallpaper preset. Later edits in System Settings do not update it.</note>
+      </trans-unit>
+      <trans-unit id="The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces." xml:space="preserve">
+        <source>The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces.</source>
+        <target state="translated">प्रीसेट हर प्रभावित डिस्प्ले के सभी Spaces का वॉलपेपर बदल देगा। हर Space का वॉलपेपर अलग रखने के लिए “प्रकटन के अनुसार याद रखें” चुनें।</target>
+        <note>55092 - Confirmation before applying a wallpaper preset to every Space. Remember by Appearance preserves per-Space differences.</note>
+      </trans-unit>
       <trans-unit id="The privileged helper did not reply in time." xml:space="preserve">
         <source>The privileged helper did not reply in time.</source>
         <target state="translated">विशेषाधिकार प्राप्त सहायक सेवा ने समय पर जवाब नहीं दिया।</target>
@@ -16680,6 +17050,11 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <source>The server is stopped. Check the port in %@.</source>
         <target state="translated">सर्वर बंद है। “%@” में पोर्ट जाँचें।</target>
         <note>54696 - Shown when an enabled HTTP listener is not running. %@ is the localized Integration &amp; Security Settings title.</note>
+      </trans-unit>
+      <trans-unit id="The settings were saved, but WallpaperAgent could not be restarted." xml:space="preserve">
+        <source>The settings were saved, but WallpaperAgent could not be restarted.</source>
+        <target state="translated">सेटिंग्ज़ सहेजी गईं, लेकिन WallpaperAgent रीस्टार्ट नहीं हो सका।</target>
+        <note>55092 - Reports a partial failure after saving wallpaper settings. Keep the macOS process name WallpaperAgent unchanged.</note>
       </trans-unit>
       <trans-unit id="The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically." xml:space="preserve">
         <source>The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically.</source>
@@ -16966,6 +17341,11 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <target state="translated">यह कस्टम नियंत्रण चुने गए डिस्प्ले पर उपलब्ध नहीं है।</target>
         <note>54703 - Prompt or feedback shown by Shortcuts or spoken by Siri when configuring or running a BetterDisplay action.</note>
       </trans-unit>
+      <trans-unit id="This display follows the default in Overview &gt; Wallpaper and Screen Saver." xml:space="preserve">
+        <source>This display follows the default in Overview &gt; Wallpaper and Screen Saver.</source>
+        <target state="translated">यह डिस्प्ले अवलोकन &gt; वॉलपेपर और स्क्रीन सेवर की डिफ़ॉल्ट सेटिंग का उपयोग करता है।</target>
+        <note>55095 - Help for Follow Default Configuration in a display’s settings. The path points to the app’s wallpaper settings in Overview.</note>
+      </trans-unit>
       <trans-unit id="This display group has no member displays." xml:space="preserve">
         <source>This display group has no member displays.</source>
         <target state="translated">इस डिस्प्ले समूह में कोई सदस्य डिस्प्ले नहीं है।</target>
@@ -17121,6 +17501,11 @@ Are you sure you want to continue?</source>
         <target state="translated">स्लाइडर सक्रिय उपयोग में न हों, तो इससे रूप अधिक साफ़-सुथरा रहता है।</target>
         <note>53477 - Hide inactive slider labels setting help.</note>
       </trans-unit>
+      <trans-unit id="This requires a third-party HDR display. None is currently connected." xml:space="preserve">
+        <source>This requires a third-party HDR display. None is currently connected.</source>
+        <target state="translated">इसके लिए किसी दूसरे निर्माता का HDR डिस्प्ले चाहिए। फ़िलहाल ऐसा कोई डिस्प्ले कनेक्ट नहीं है।</target>
+        <note>55066 - Warning below Disable Both in HDR Mode. This setting turns off True Tone and Night Shift when switching an external non-Apple display to HDR.</note>
+      </trans-unit>
       <trans-unit id="This requires enabled Auto Brightness." xml:space="preserve">
         <source>This requires enabled Auto Brightness.</source>
         <target state="translated">इसके लिए ऑटो ब्राइटनेस चालू होना ज़रूरी है।</target>
@@ -17249,6 +17634,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">पूरे ऐप में नियंत्रण का यही नाम दिखेगा। भ्रम से बचने के लिए अद्वितीय होना चाहिए।</target>
         <note>53477 - Custom control name field help.</note>
       </trans-unit>
+      <trans-unit id="Threshold Spread" xml:space="preserve">
+        <source>Threshold Spread</source>
+        <target state="translated">सीमाओं का अंतर</target>
+        <note>55066 - System Colors slider for the full difference in lux between the on and off thresholds, centered on the target light level.</note>
+      </trans-unit>
       <trans-unit id="Timeout" xml:space="preserve">
         <source>Timeout</source>
         <target state="translated">समय सीमा</target>
@@ -17268,6 +17658,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Title Bar &amp; Window Controls</source>
         <target state="translated">शीर्षक बार और विंडो नियंत्रण</target>
         <note>53477 - Toggle for showing the title bar and window controls in PIP, selected-content stream, and filter windows. Keep this menu label compact.</note>
+      </trans-unit>
+      <trans-unit id="To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">हर डिस्प्ले का वॉलपेपर अलग से सेट करने के लिए सिस्टम सेटिंग्ज़ &gt; वॉलपेपर में “सभी Spaces पर दिखाएँ” बंद करें।</target>
+        <note>55095 - Warning below a display’s wallpaper setting while macOS shares the wallpaper. Show on all Spaces is the switch in System Settings &gt; Wallpaper.</note>
       </trans-unit>
       <trans-unit id="To control features that have an on/off state. Can be used for group-level synchronization." xml:space="preserve">
         <source>To control features that have an on/off state. Can be used for group-level synchronization.</source>
@@ -17604,6 +17999,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">HDR टॉगल ने True Tone बंद कर दिया</target>
         <note>53477 - True Tone disabled notification.</note>
       </trans-unit>
+      <trans-unit id="Try Again" xml:space="preserve">
+        <source>Try Again</source>
+        <target state="translated">फिर कोशिश करें</target>
+        <note>55092 - Retries applying the wallpaper configuration after an error.</note>
+      </trans-unit>
       <trans-unit id="Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled." xml:space="preserve">
         <source>Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled.</source>
         <target state="translated">प्री-रिलीज़ परीक्षक बनकर नवीनतम सुविधाएँ आज़माएँ। पहले से प्री-रिलीज़ संस्करण चला रहे हों, तो यह विकल्प बंद होने पर भी अगले स्थिर रिलीज़ तक प्री-रिलीज़ अपडेट मिलते रहेंगे।</target>
@@ -17733,6 +18133,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Turn off screen when combined brightness is set to zero</source>
         <target state="translated">संयुक्त ब्राइटनेस शून्य पर सेट होने पर स्क्रीन बंद करें</target>
         <note>53477 - Zero combined brightness screen-off setting.</note>
+      </trans-unit>
+      <trans-unit id="Turn off to exclude this display from the app-wide reading. You can still check its reading separately." xml:space="preserve">
+        <source>Turn off to exclude this display from the app-wide reading. You can still check its reading separately.</source>
+        <target state="translated">इस डिस्प्ले को ऐप की कुल रीडिंग से बाहर रखने के लिए बंद करें। आप इसकी रीडिंग अब भी अलग से देख सकते हैं।</target>
+        <note>55077 - Disabling participation in ambient light aggregation leaves the individual reading accessible.</note>
       </trans-unit>
       <trans-unit id="Turn screen off" xml:space="preserve">
         <source>Turn screen off</source>
@@ -18154,11 +18559,6 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">हल्के स्वरूप का उपयोग करें</target>
         <note>53983 - OSD appearance picker option that forces a light OSD independently of the system appearance, when adaptive background is disabled.</note>
       </trans-unit>
-      <trans-unit id="Use Live Activity for Dynamic Island OSD" xml:space="preserve">
-        <source>Use Live Activity for Dynamic Island OSD</source>
-        <target state="translated">Dynamic Island OSD के लिए लाइव ऐक्टिविटी उपयोग करें</target>
-        <note>54419 - Default-off child of Prefer Dynamic Island OSD, selecting a read-only macOS Live Activity instead of the interactive app-drawn capsule. This variant also requires the destination to be the window/desktop focus display.</note>
-      </trans-unit>
       <trans-unit id="Use Metal for image adjustments" xml:space="preserve">
         <source>Use Metal for image adjustments</source>
         <target state="translated">तस्वीर समायोजन के लिए Metal इस्तेमाल करें</target>
@@ -18188,6 +18588,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use an alternate icon when the app is configured to prevent display sleep.</source>
         <target state="translated">ऐप डिस्प्ले स्लीप रोकने के लिए कॉन्फ़िगर हो, तो वैकल्पिक आइकॉन इस्तेमाल करें।</target>
         <note>53477 - Alternate menu icon setting help.</note>
+      </trans-unit>
+      <trans-unit id="Use animated glass OSD backdrop when live activity is present" xml:space="preserve">
+        <source>Use animated glass OSD backdrop when live activity is present</source>
+        <target state="translated">लाइव ऐक्टिविटी दिखने पर OSD के लिए ऐनिमेटेड ग्लास पृष्ठभूमि का उपयोग करें</target>
+        <note>55044 - Toggle for the optional glass background and glow on the custom on-screen display (OSD) when a native Live Activity is visible.</note>
       </trans-unit>
       <trans-unit id="Use app menu icon above to open/close." xml:space="preserve">
         <source>Use app menu icon above to open/close.</source>
@@ -18224,6 +18629,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">म्यूट/अनम्यूट तरीके इस्तेमाल करें</target>
         <note>53477 - Device mute command method setting.</note>
       </trans-unit>
+      <trans-unit id="Use native Live Activity for Dynamic Island OSD" xml:space="preserve">
+        <source>Use native Live Activity for Dynamic Island OSD</source>
+        <target state="translated">Dynamic Island OSD के लिए नेटिव लाइव ऐक्टिविटी उपयोग करें</target>
+        <note>55043 - Optional native macOS Live Activity for the Dynamic Island on-screen display (OSD). This setting selects the system-managed, read-only presentation.</note>
+      </trans-unit>
       <trans-unit id="Use native volume and mute control for the associated audio device" xml:space="preserve">
         <source>Use native volume and mute control for the associated audio device</source>
         <target state="translated">संबद्ध ऑडियो डिवाइस के लिए सिस्टम द्वारा उपलब्ध वॉल्यूम और म्यूट नियंत्रण इस्तेमाल करें</target>
@@ -18243,6 +18653,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use segmented OSD value bar</source>
         <target state="translated">खंडों में विभाजित OSD मान बार का उपयोग करें</target>
         <note>54320 - Toggle for segmented value meters in app-drawn OSD styles and Live Activity feedback, including its minimal ring. Mini-length unexpanded Live Activity bars remain continuous; value bar does not imply an interactive slider.</note>
+      </trans-unit>
+      <trans-unit id="Use separate Light and Dark Mode wallpapers" xml:space="preserve">
+        <source>Use separate Light and Dark Mode wallpapers</source>
+        <target state="translated">लाइट और डार्क मोड के लिए अलग-अलग वॉलपेपर इस्तेमाल करें</target>
+        <note>55092 - Toggle to capture a separate wallpaper for each of the two macOS appearances.</note>
       </trans-unit>
       <trans-unit id="Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon." xml:space="preserve">
         <source>Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon.</source>
@@ -18273,6 +18688,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use the units of the chosen audio control, such as 0 to 1 for volume or decibels for gain.</source>
         <target state="translated">चुने गए ऑडियो नियंत्रण की इकाई इस्तेमाल करें, जैसे वॉल्यूम के लिए 0 से 1 या गेन के लिए डेसिबल।</target>
         <note>54716 - Describes the “Value” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Use this display and other low-priority displays only when no higher-priority reading is available." xml:space="preserve">
+        <source>Use this display and other low-priority displays only when no higher-priority reading is available.</source>
+        <target state="translated">इस और दूसरे कम प्राथमिकता वाले डिस्प्ले का इस्तेमाल तभी करें जब अधिक प्राथमिकता वाली कोई रीडिंग उपलब्ध न हो।</target>
+        <note>55077 - All low-priority displays with valid readings contribute together only if normal sources are unavailable.</note>
       </trans-unit>
       <trans-unit id="Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device." xml:space="preserve">
         <source>Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device.</source>
@@ -18549,6 +18969,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">वर्चुअल स्क्रीन डिस्प्ले के ओरिएंटेशन का अनुसरण करती है</target>
         <note>53477 - Virtual screen association orientation setting.</note>
       </trans-unit>
+      <trans-unit id="Virtual screen follows display size" xml:space="preserve">
+        <source>Virtual screen follows display size</source>
+        <target state="translated">वर्चुअल स्क्रीन का आकार डिस्प्ले के अनुसार बदलता है</target>
+        <note>55004 - Association Settings switch for using an associated display’s physical diagonal as the virtual screen’s default size in inches.</note>
+      </trans-unit>
       <trans-unit id="Virtual screen group members can be sync sources." xml:space="preserve">
         <source>Virtual screen group members can be sync sources.</source>
         <target state="translated">समूह की वर्चुअल स्क्रीन सदस्य सिंक्रनाइज़ेशन स्रोत बन सकती हैं।</target>
@@ -18724,6 +19149,21 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">पता चलने पर जगाएँ</target>
         <note>53477 - Device wake on detection setting.</note>
       </trans-unit>
+      <trans-unit id="Wallpaper Presets" xml:space="preserve">
+        <source>Wallpaper Presets</source>
+        <target state="translated">वॉलपेपर प्रीसेट</target>
+        <note>55092 - Heading for reusable wallpaper and screen saver presets.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper and Screen Saver" xml:space="preserve">
+        <source>Wallpaper and Screen Saver</source>
+        <target state="translated">वॉलपेपर और स्क्रीन सेवर</target>
+        <note>55092 - Heading and navigation destination for wallpaper and screen saver settings.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper configuration" xml:space="preserve">
+        <source>Wallpaper configuration</source>
+        <target state="translated">वॉलपेपर कॉन्फ़िगरेशन</target>
+        <note>55092 - Per-display picker for inheriting, remembering, assigning or opting out of wallpaper settings.</note>
+      </trans-unit>
       <trans-unit id="Warm/Cool Balance" xml:space="preserve">
         <source>Warm/Cool Balance</source>
         <target state="translated">गर्म/ठंडा संतुलन</target>
@@ -18794,6 +19234,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">वॉल्यूम 0⁠% पर पहुँचने पर…</target>
         <note>53627 - Audio settings section for choosing what happens when the volume reaches zero percent, including whether to use the configured mute and unmute methods.</note>
       </trans-unit>
+      <trans-unit id="When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop." xml:space="preserve">
+        <source>When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop.</source>
+        <target state="translated">जब Dynamic Island में कोई लाइव ऐक्टिविटी दिखाई देती है, तो कस्टम OSD की पृष्ठभूमि धीरे-धीरे काँच जैसा दिखने लगती है और सिस्टम के ऐनिमेशन के चारों ओर हल्की चमक दिखाई देती है। ज़्यादा सादी और गहरे रंग की पृष्ठभूमि के लिए यह विकल्प बंद करें।</target>
+        <note>55050 - Animated glass is on by default for the custom Dynamic Island OSD. Turning it off uses a simpler dark backdrop around the native Live Activity.</note>
+      </trans-unit>
       <trans-unit id="When a Window is Open" xml:space="preserve">
         <source>When a Window is Open</source>
         <target state="translated">विंडो खुली होने पर</target>
@@ -18858,6 +19303,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>When the display is set as main, the lower limit is 30⁠% for combined or software brightness, 10⁠% for Apple hardware brightness, 0⁠% for DDC hardware brightness.</source>
         <target state="translated">डिस्प्ले मुख्य के रूप में सेट होने पर संयुक्त या सॉफ़्टवेयर ब्राइटनेस की निचली सीमा 30⁠%, Apple हार्डवेयर ब्राइटनेस की 10⁠% और DDC हार्डवेयर ब्राइटनेस की 0⁠% है।</target>
         <note>53477 - Main display safe minimum brightness help.</note>
+      </trans-unit>
+      <trans-unit id="When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence." xml:space="preserve">
+        <source>When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence.</source>
+        <target state="translated">वर्चुअल स्क्रीन के कनेक्ट होने पर संबद्ध डिस्प्ले के विकर्ण की लंबाई को उसका डिफ़ॉल्ट आकार माना जाता है। अगर कई संबद्ध डिस्प्ले कनेक्ट हैं, तो उन सभी का आकार एक जैसा होना चाहिए। संबद्धता हटाने या इस विकल्प को बंद करने पर भी पिछली बार मेल खाने वाला आकार सहेजा रहता है। मैनुअली दर्ज किए गए आकार को प्राथमिकता मिलती है।</target>
+        <note>55004 - Help for Virtual screen follows display size. The diagonal is a physical length, and the association is a saved link between a virtual screen and a display.</note>
       </trans-unit>
       <trans-unit id="When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset." xml:space="preserve">
         <source>When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset.</source>

@@ -722,6 +722,12 @@
     "A popup notification will appear when the app detects interference from other apps that adjust the color table. Useful for troubleshooting." : {
       "comment" : "53477 - Color-table interference notification setting help."
     },
+    "A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display." : {
+      "comment" : "55092 - Explains how a named wallpaper preset can cover all macOS Spaces on a display. Appearances are Light Mode and Dark Mode."
+    },
+    "A preset with this name already exists." : {
+      "comment" : "55092 - Validation error in the wallpaper preset name field. Preset names must be unique."
+    },
     "A signed percentage change. For example, use -10 to decrease the value by ten percentage points." : {
       "comment" : "54716 - Shortcuts help for a relative adjustment in percentage points. A negative value decreases the level."
     },
@@ -928,6 +934,9 @@
     },
     "Add the app under System Settings > Privacy & Security > Screen Recording!" : {
       "comment" : "53477 - Screen Recording permission setup instruction."
+    },
+    "Add Wallpaper Preset…" : {
+      "comment" : "55092 - Opens the editor for a new wallpaper preset."
     },
     "Adding a control feature" : {
       "comment" : "53477 - Control feature creation heading."
@@ -1284,8 +1293,8 @@
     "Allows access to app functionality via HTTP requests." : {
       "comment" : "53477 - HTTP integration server setting help."
     },
-    "Allows AI clients to discover and use BetterDisplay tools at the server URL." : {
-      "comment" : "54689 - Help below the experimental MCP HTTP server switch. AI clients use the server URL to discover and invoke BetterDisplay tools."
+    "Allows AI clients to discover and use the app’s tools at the server URL." : {
+      "comment" : "55104 - Help below the local MCP HTTP server switch in Integration & AI. AI clients use the server URL to discover and call the app’s tools."
     },
     "Allows only one device to show more options via the more options chevron. This helps with menu bloating when several displays are present." : {
       "comment" : "53477 - App menu option limiting expanded device sections to one at a time."
@@ -1335,19 +1344,20 @@
     "Ambient Light" : {
       "comment" : "54716 - Option in the “Display Sensor” picker for BetterDisplay actions in Shortcuts and Siri."
     },
-    "Ambient light level: %@ %@" : {
-      "comment" : "53477 - Ambient light reading; placeholders are the numeric value and unit, kept together.",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Ambient light level: %1$@ %2$@"
-          }
-        }
-      }
+    "Ambient Light Configuration" : {
+      "comment" : "55077 - Title of the per-display sheet and button for choosing how ambient light readings are used."
+    },
+    "Ambient light reading unavailable" : {
+      "comment" : "55085 - Short warning in System Appearance replacing the lux value when no current ambient light reading is available. The app supplies the warning icon separately."
     },
     "Ambient Light Sensor" : {
       "comment" : "53477 - Ambient light sensor information or control label."
+    },
+    "Ambient light: %@ %@" : {
+      "comment" : "55067 - System Colors or Manage Display shows a reading from one display. The placeholders are the ambient light value and its unit (lux), kept together."
+    },
+    "Ambient light: %@ %@ (aggregated)" : {
+      "comment" : "55077 - System Colors combines readings from multiple displays. The placeholders are the ambient light value and its unit (lux), kept together."
     },
     "Ambient Mode" : {
       "comment" : "54703 - Label on a remote control button in the Shortcuts picker."
@@ -1526,6 +1536,15 @@
     "Applied" : {
       "comment" : "53477 - Status indicating that settings or configuration were applied."
     },
+    "Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens." : {
+      "comment" : "55092 - The initial wallpaper setting applies once to each newly detected non-built-in display. Keep the product names AirPlay and DisplayLink unchanged."
+    },
+    "Applies to all displays while Show on all Spaces is on." : {
+      "comment" : "55092 - Explains the scope of the default wallpaper when macOS shares it across displays."
+    },
+    "Applies unless overridden in a display’s General Settings > Wallpaper configuration." : {
+      "comment" : "55092 - Points to the per-display override for the default wallpaper configuration. Preserve the settings path."
+    },
     "Apply" : {
       "comment" : "53477 - Action applying pending settings or configuration."
     },
@@ -1650,6 +1669,9 @@
     },
     "Apply the saved display favorite ${favorite} to the display it belongs to." : {
       "comment" : "54727 - Shortcuts summary for “Apply Display Favorite”. A saved favorite belongs to a particular display and is applied to that same display."
+    },
+    "Apply wallpaper preset?" : {
+      "comment" : "55092 - Confirmation title before replacing wallpapers on all Spaces for the affected displays."
     },
     "Appropriate displays are available for a configured synchronization, UI scale matching or layout protection." : {
       "comment" : "53477 - Group activation status indicating required displays are present."
@@ -1850,9 +1872,15 @@
     "Auto Brightness" : {
       "comment" : "54796 - Automatic brightness control label. Reused in macOS Control Center (feature picker)."
     },
+    "Auto Dark Mode on Low Light" : {
+      "comment" : "55071 - Single-line System Colors toggle that turns Dark Mode on in dim light and off in brighter light. Keep the label short so it fits the menu."
+    },
     "Auto Light" : {
       "comment" : "54809 - Compact Control Center title for Auto Brightness. Keep the translation short enough for the first line above the display name.",
       "extractionState" : "manual"
+    },
+    "Auto Night Shift on Low Light" : {
+      "comment" : "55071 - Single-line System Colors toggle that turns Night Shift on in dim light and off in brighter light. Keep the label short so it fits the menu."
     },
     "Auto-Configuration Done" : {
       "comment" : "53477 - DDC automatic configuration completion status."
@@ -1981,6 +2009,9 @@
     },
     "Back to DDC Controls…" : {
       "comment" : "53477 - Navigation back to DDC controls."
+    },
+    "Back to Display Settings…" : {
+      "comment" : "55095 - Button returning from the wallpaper sheet to the settings of the display that opened it."
     },
     "Backlight" : {
       "comment" : "54703 - Input label in “Set Display Backlight” in the Shortcuts editor."
@@ -2206,6 +2237,9 @@
     "Brightness Keys, Video Adjustment Shortcuts Affect:" : {
       "comment" : "53477 - Selector determining which displays keyboard brightness/video controls affect."
     },
+    "Brightness Nits Ranges" : {
+      "comment" : "55077 - Title of the per-display sheet and button for setting brightness ranges in nits, a unit of luminance."
+    },
     "Brightness Upscaling" : {
       "comment" : "54796 - Brightness upscaling beyond the normal maximum. Reused in macOS Control Center (feature picker)."
     },
@@ -2317,6 +2351,15 @@
     "capable but not enabled by macOS" : {
       "comment" : "53477 - Capability status when supported by hardware but disabled by macOS."
     },
+    "Capture" : {
+      "comment" : "55092 - Saves the current macOS wallpaper selection in a preset. This is not a screenshot action."
+    },
+    "Capture Dark Mode wallpaper" : {
+      "comment" : "55092 - VoiceOver label distinguishing the Dark Mode Capture button or display menu in a two-appearance preset."
+    },
+    "Capture Light Mode wallpaper" : {
+      "comment" : "55092 - VoiceOver label distinguishing the Light Mode Capture button or display menu in a two-appearance preset."
+    },
     "CEC supports remote-style volume up/down and mute commands. It does not support setting a specific volume level." : {
       "comment" : "53477 - CEC volume control limitations help."
     },
@@ -2383,6 +2426,9 @@
     },
     "Changing this setting does not affect existing known displays. The display identification method can be changed on a per display basis under each display's additional settings." : {
       "comment" : "53477 - Default display identification method help; existing devices retain their per-display method."
+    },
+    "Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes." : {
+      "comment" : "55092 - Experimental feature notice about a brief desktop refresh and compatibility with future macOS versions."
     },
     "Channel Down" : {
       "comment" : "54703 - Label on a remote control button in the Shortcuts picker."
@@ -2514,6 +2560,15 @@
     },
     "Choose a value from 0 to 1." : {
       "comment" : "54716 - Shortcuts input prompt for a normalized brightness or volume. Zero is the minimum and one is the maximum."
+    },
+    "Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver." : {
+      "comment" : "55092 - Preset capture instructions for a shared wallpaper when the main display’s screen saver is included."
+    },
+    "Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper." : {
+      "comment" : "55092 - Preset capture instructions when all displays share one wallpaper and the screen saver is excluded."
+    },
+    "Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space." : {
+      "comment" : "55092 - Explains how to capture the wallpaper from the selected display’s active macOS Space."
     },
     "Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard." : {
       "comment" : "54716 - Help for the “Display Sensor” parameter of “Read a Display Sensor” in the Shortcuts editor."
@@ -3053,9 +3108,6 @@
     "Configure Activation Rules" : {
       "comment" : "53477 - Display group activation rule configuration action."
     },
-    "Configure Brightness Nits Ranges" : {
-      "comment" : "53477 - Brightness luminance range calibration action."
-    },
     "Configure Controls…" : {
       "comment" : "53477 - Action opening device control configuration."
     },
@@ -3162,6 +3214,9 @@
     "Configure virtual screen/stream rotation - useful for portrait Sidecar or for displays that do not support changing orientation. With Sidecar you can decide whether the USB-C port (lightning connector) should face up or down." : {
       "comment" : "53477 - Virtual screen/stream rotation help including physical Sidecar connector orientation."
     },
+    "Configure Wallpapers…" : {
+      "comment" : "55092 - Opens the wallpaper and screen saver configuration sheet."
+    },
     "Configure Yamaha AVR…" : {
       "comment" : "53477 - Yamaha audio/video receiver controller setup action."
     },
@@ -3174,6 +3229,15 @@
     },
     "Configuring System…" : {
       "comment" : "53477 - Generic title of a temporary, buttonless progress alert while the app changes system configuration, currently used for color-profile removal. System refers to macOS, and the ellipsis indicates an operation in progress."
+    },
+    "Confirmation Delay" : {
+      "comment" : "55066 - System Colors slider for how long ambient light must stay beyond the threshold before Dark Mode or Night Shift switches. Match the wording of the nearby countdown confirming low or bright light."
+    },
+    "Confirming bright light… %@ left" : {
+      "comment" : "55066 - System Colors countdown while ambient light stays above the upper threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit."
+    },
+    "Confirming low light… %@ left" : {
+      "comment" : "55066 - System Colors countdown while ambient light stays below the lower threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit."
     },
     "Connect" : {
       "comment" : "54796 - Display/device connection action. Reused in macOS Control Center (compact tile title)."
@@ -3431,6 +3495,12 @@
     },
     "Could not transfer the administrator authorization to the privileged helper." : {
       "comment" : "53477 - Error shown when administrator authorization cannot be converted and passed to the privileged helper. ‘Privileged helper’ is the app’s background system service for administrator-level operations."
+    },
+    "Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again." : {
+      "comment" : "55092 - Error after the app cannot apply the selected wallpaper settings. Wallpaper is a pane in System Settings."
+    },
+    "Couldn’t capture the current wallpaper." : {
+      "comment" : "55092 - Alert title when the app cannot read the wallpaper for a preset."
     },
     "Crash reporting" : {
       "comment" : "53477 - Crash reporting setting."
@@ -3726,8 +3796,8 @@
     "Customize the contents of the app menu - set which items are visible always, which only when the menu is expanded and which ones should be hidden." : {
       "comment" : "53477 - App menu item visibility customization help."
     },
-    "Customized actions for display connection events, HDR mode changes and system sleep or wake events." : {
-      "comment" : "54650 - Introduction in the display’s Event Integration settings. HDR mode changes mean entering or leaving HDR output mode."
+    "Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events." : {
+      "comment" : "55006 - Introduction in the display’s Event Integration settings. System appearance changes mean switching between Dark Mode and Light Mode in macOS."
     },
     "Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism." : {
       "comment" : "53477 - Control integration transport overview; notifications refer to IPC events."
@@ -3737,6 +3807,9 @@
     },
     "Dark Mode" : {
       "comment" : "54703 - An option in the “Appearance Setting” picker in Shortcuts."
+    },
+    "Dark Mode enabled" : {
+      "comment" : "55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Dark Mode, automatically or manually."
     },
     "Data link" : {
       "comment" : "53477 - Data transport link information label."
@@ -3889,6 +3962,9 @@
     "Default Apple Display Preset" : {
       "comment" : "54703 - An option in the “Display Color Default” picker in Shortcuts."
     },
+    "Default configuration" : {
+      "comment" : "55092 - Picker for the wallpaper behavior inherited by displays without an override."
+    },
     "Default display identification method" : {
       "comment" : "53477 - Default display identification policy setting."
     },
@@ -3981,17 +4057,30 @@
     "Delete Data" : {
       "comment" : "53477 - Data deletion action."
     },
+    "Delete Filter…" : {
+      "comment" : "55093 - Opens confirmation to delete a custom LUT filter."
+    },
     "Delete Pairing Data" : {
       "comment" : "53477 - Device pairing credential/data deletion action."
+    },
+    "Delete Preset…" : {
+      "comment" : "55092 - Opens a confirmation alert for deleting a wallpaper preset."
     },
     "Delete the virtual screen ${screen}." : {
       "comment" : "54703 - Editable sentence for “Delete a Virtual Screen” in Shortcuts. Preserve the parameter tokens ${screen} and rearrange them as needed."
     },
+    "Delete wallpaper preset?" : {
+      "comment" : "55092 - Confirmation title before permanently deleting a wallpaper preset."
+    },
     "Delete…" : {
-      "comment" : "53477 - Delete action opening confirmation or further options."
+      "comment" : "53477 - Delete action opening confirmation or further options.",
+      "extractionState" : "stale"
     },
     "Delta syncing" : {
       "comment" : "53477 - Delta synchronization preserving relative offsets rather than matching absolute values."
+    },
+    "Deprioritize this display" : {
+      "comment" : "55077 - Per-display switch to use this ambient light source as a fallback."
     },
     "Describe what you want to do or set up." : {
       "comment" : "54696 - Editable request placeholder at the start of the AI Setup Prompt. Square brackets are added by the app."
@@ -4543,6 +4632,9 @@
     "Displays that were added to the list previously are shown even when not detected." : {
       "comment" : "53477 - Previously known display visibility setting help."
     },
+    "Displays using this preset will follow the default configuration." : {
+      "comment" : "55092 - Explains the effect of deleting a non-default preset on displays assigned to it."
+    },
     "Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.\n\nThe process does not work for the built-in display (reboot needed). The operation might cause some Macs to enter sleep mode." : {
       "comment" : "53477 - Display configuration activation warning describing a temporary blank screen and built-in display limitation."
     },
@@ -4710,11 +4802,17 @@
     "Edit" : {
       "comment" : "53477 - Edit action."
     },
+    "Edit Control…" : {
+      "comment" : "55093 - Opens the inline editor for an existing custom control."
+    },
     "Edit default resolution" : {
       "comment" : "53477 - System display override default resolution editing."
     },
     "Edit display role" : {
       "comment" : "53477 - System display role editing, such as monitor versus television."
+    },
+    "Edit Filter…" : {
+      "comment" : "55093 - Opens the inline editor for an existing custom LUT filter."
     },
     "Edit full-screen luminance" : {
       "comment" : "54559 - Toggle that enables a custom sustained luminance value for this display model when the entire screen is white."
@@ -4728,8 +4826,12 @@
     "Edit peak luminance" : {
       "comment" : "54559 - Toggle that enables a custom peak luminance value for this display model."
     },
+    "Edit Preset…" : {
+      "comment" : "55092 - Opens the editor for a saved wallpaper preset."
+    },
     "Edit Settings…" : {
-      "comment" : "53477 - Action opening settings editing."
+      "comment" : "53477 - Action opening settings editing.",
+      "extractionState" : "stale"
     },
     "Edit system display name" : {
       "comment" : "53477 - System-reported display name override editing."
@@ -5290,6 +5392,12 @@
     },
     "Flip" : {
       "comment" : "53477 - Streaming image horizontal or vertical flip control."
+    },
+    "Follow Default Configuration" : {
+      "comment" : "55092 - Wallpaper picker option that inherits the current default configuration and future changes."
+    },
+    "Follow Default Configuration keeps the display in sync with the default above." : {
+      "comment" : "55092 - Help for the Follow Default Configuration option for new external displays."
     },
     "Follow System Appearance" : {
       "comment" : "53983 - Default OSD appearance picker option, visible when Adaptive OSD background is disabled. Follows the current macOS light or dark appearance.",
@@ -6046,6 +6154,9 @@
     "Ignore for built-in display auto-disconnect" : {
       "comment" : "53477 - Exclude this display from the built-in display auto-disconnect condition."
     },
+    "Ignore this display’s sensor. Without a current external reading, the display reports no value." : {
+      "comment" : "55077 - With the hardware sensor suppressed, the display only reports a value while an external sensor feed is valid."
+    },
     "Image Adjustment" : {
       "comment" : "53496 - Image adjustment feature label. Image adjustment means changing properties such as brightness, contrast, or color."
     },
@@ -6104,6 +6215,12 @@
     },
     "Include brightness above the normal range when mapping the slider from 0 to 1." : {
       "comment" : "54716 - Describes the “Range includes software brightness upscaling” parameter for Shortcuts and Siri."
+    },
+    "Include in ambient light aggregation" : {
+      "comment" : "55077 - Per-display switch for including the current ambient light reading in the app-wide calculation."
+    },
+    "Include screen saver" : {
+      "comment" : "55092 - Toggle to save and apply the screen saver along with a wallpaper preset."
     },
     "Increase Apple Keyboard brightness" : {
       "comment" : "53477 - Keyboard backlight brightness action."
@@ -6440,6 +6557,10 @@
         }
       }
     },
+    "Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." : {
+      "comment" : "55043 - Explains the native Live Activity tradeoffs. Active refers to window or desktop focus, and minimal is the small presentation on other displays.",
+      "extractionState" : "manual"
+    },
     "Let the app control screen brightness using Apple's display control service." : {
       "comment" : "53477 - Native Apple brightness service setting help."
     },
@@ -6491,6 +6612,12 @@
     },
     "Lid Angle" : {
       "comment" : "54703 - An option in the “MacBook Angle” picker in Shortcuts."
+    },
+    "Light Mode" : {
+      "comment" : "55092 - Label above the wallpaper used when the system has a light appearance."
+    },
+    "Light Mode enabled" : {
+      "comment" : "55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Light Mode, automatically or manually."
     },
     "Lighting Setting" : {
       "comment" : "54716 - Parameter label in the Shortcuts editor for “Set Night Shift Warmth or Apple Logo Brightness”. Choose Night Shift warmth or Apple logo brightness."
@@ -6759,6 +6886,9 @@
     "Manage Virtual Screen" : {
       "comment" : "53477 - Expandable management menu for the virtual screen named in the enclosing device block, also named in menu visibility settings. Keep the label compact."
     },
+    "Manage wallpapers and screen savers" : {
+      "comment" : "55092 - Main switch and heading for the experimental wallpaper and screen saver feature."
+    },
     "Manage…" : {
       "comment" : "53477 - Open management settings action."
     },
@@ -6767,6 +6897,9 @@
     },
     "Manual nits range configuration" : {
       "comment" : "53477 - Manual luminance range setting."
+    },
+    "Manual or scheduled override." : {
+      "comment" : "55069 - Brief status below a Dark Mode or Night Shift auto-toggle in System Colors. A manual change or a system schedule currently takes precedence over the ambient light setting."
     },
     "Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable." : {
       "comment" : "53477 - Manual luminance range help."
@@ -7255,6 +7388,12 @@
     "New Display Group" : {
       "comment" : "53477 - Create display group action."
     },
+    "New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings > Wallpaper." : {
+      "comment" : "55092 - Explains why new displays cannot have separate wallpapers while Show on all Spaces is enabled in macOS."
+    },
+    "New external displays" : {
+      "comment" : "55092 - Initial wallpaper configuration for newly detected external displays."
+    },
     "New Name" : {
       "comment" : "54703 - Input label in “Rename a Virtual Screen” in the Shortcuts editor."
     },
@@ -7331,6 +7470,9 @@
     "No Mirror Targets Available" : {
       "comment" : "53477 - Empty mirror target list."
     },
+    "No presets defined" : {
+      "comment" : "55092 - Disabled item in wallpaper configuration menus when no presets have been saved."
+    },
     "No retouched color profiles." : {
       "comment" : "54069 - Empty state for the retouched color profiles section. Add New remains available.",
       "extractionState" : "manual",
@@ -7360,6 +7502,9 @@
     },
     "No token required." : {
       "comment" : "54696 - Authentication instruction when a generated access method can be used without the Security token."
+    },
+    "No wallpaper captured" : {
+      "comment" : "55092 - Placeholder for a wallpaper preset slot that has not been captured yet."
     },
     "Noise Gate" : {
       "comment" : "54727 - Shortcuts audio option for the noise gate, which attenuates audio below a signal threshold."
@@ -7522,6 +7667,9 @@
       "comment" : "54301 - Live Activity auto-expansion choice: request silent expansion regardless of the screen containing the focused window, including screens without Dynamic Island. It does not place a separate activity on each screen; macOS controls placement.",
       "extractionState" : "manual"
     },
+    "On below %@, off above %@." : {
+      "comment" : "55066 - Summary of the shared ambient light thresholds for Dark Mode and Night Shift. The first value is the lower threshold and the second is the upper threshold, both including the lux unit."
+    },
     "On Dynamic Island only" : {
       "comment" : "54301 - Live Activity auto-expansion choice: request silent expansion only while the focused window is on the built-in Dynamic Island display. Other focused displays keep normal activity updates without automatic expansion.",
       "extractionState" : "manual"
@@ -7589,8 +7737,17 @@
     "Open Terminal and run this command for help." : {
       "comment" : "54658 - Closing instruction in the CLI installation success alert. Terminal is the macOS app; the exact command is shown on the next line and displays usage when run without arguments."
     },
+    "Open Wallpaper Settings…" : {
+      "comment" : "55092 - Opens the Wallpaper pane of macOS System Settings."
+    },
     "Operation failed: %@" : {
       "comment" : "53477 - Operation error message; placeholder is error detail."
+    },
+    "Opt Out" : {
+      "comment" : "55092 - Wallpaper picker choice that leaves wallpaper and screen saver management to macOS."
+    },
+    "Opt Out leaves the wallpaper and screen saver under macOS control." : {
+      "comment" : "55092 - Help for the Opt Out wallpaper configuration choice."
     },
     "Opted-out" : {
       "comment" : "53477 - Display information list of adaptations the user opted out of."
@@ -8033,11 +8190,17 @@
     "Preserve soft-disconnected state on startup" : {
       "comment" : "53477 - Preserve software-disconnected displays across app startup."
     },
+    "Preset" : {
+      "comment" : "55092 - Base name for a new wallpaper preset. A number may be appended to avoid duplicates."
+    },
     "Preset %@" : {
       "comment" : "53477 - Numbered or named display preset label."
     },
     "Preset Index" : {
       "comment" : "53477 - Display preset index label."
+    },
+    "Preset name" : {
+      "comment" : "55092 - Editable name of a wallpaper preset. An empty field uses the suggested name."
     },
     "Press ⇧ Shift alone to bypass group synchronization and \"All suitable screens\". Holding ⇧ Shift without ⌥ Option also reverses the volume feedback sound preference." : {
       "comment" : "53983 - Help for additional native audio modifiers affecting volume and mute keys. Shift alone bypasses synchronization/all-screen targeting; Shift without Option inverts the saved feedback-sound preference when feedback is emitted.",
@@ -8093,6 +8256,9 @@
       "comment" : "54123 - Button that temporarily applies a generated LUT color profile to the selected display.",
       "extractionState" : "manual"
     },
+    "Preview unavailable" : {
+      "comment" : "55092 - Shown when a captured wallpaper has no available name or thumbnail."
+    },
     "Previous" : {
       "comment" : "54703 - Label on a remote control button in the Shortcuts picker."
     },
@@ -8127,8 +8293,8 @@
     "Proceed With EDID Write" : {
       "comment" : "53477 - Confirm hardware EDID write action."
     },
-    "Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." : {
-      "comment" : "53927 - Controller-chooser description of Software Audio and its specific macOS system-audio permission requirement.",
+    "Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." : {
+      "comment" : "55076 - Software Audio controller description for stereo and multichannel outputs. System Audio Recording Only is the macOS permission name.",
       "extractionState" : "manual"
     },
     "Product name" : {
@@ -8604,8 +8770,17 @@
     "Relative Position" : {
       "comment" : "53477 - Display arrangement relative position parameter."
     },
+    "Remember by Appearance" : {
+      "comment" : "55092 - Wallpaper option that remembers settings separately for Light Mode and Dark Mode."
+    },
+    "Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return." : {
+      "comment" : "55092 - Explains when the app saves and restores wallpapers for individual macOS Spaces as the system appearance changes."
+    },
     "Remember displays for at least" : {
       "comment" : "53477 - Remembered display retention duration setting."
+    },
+    "Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display." : {
+      "comment" : "55092 - Overview of automatic per-Space appearance tracking and fixed per-display wallpaper presets."
     },
     "Remember unknown displays for at least" : {
       "comment" : "53477 - Unknown display retention duration setting."
@@ -9149,8 +9324,17 @@
     "Save Calibration" : {
       "comment" : "53477 - Save display calibration action."
     },
+    "Save Control" : {
+      "comment" : "55093 - Saves changes to an existing custom control."
+    },
     "Save Display Favorite" : {
       "comment" : "54703 - Name of a BetterDisplay action in the Displays section of the macOS Shortcuts library."
+    },
+    "Save Filter" : {
+      "comment" : "55093 - Saves changes to an existing custom LUT filter."
+    },
+    "Save Preset" : {
+      "comment" : "55092 - Saves a new or edited wallpaper preset."
     },
     "Save the current ${setting} of the display ${display} in the favorite slot ${slot}." : {
       "comment" : "54727 - Shortcuts summary for “Save Display Favorite”. The slot identifies where to save the selected display setting as a favorite."
@@ -9190,6 +9374,12 @@
     },
     "Screen Rotation%@" : {
       "comment" : "53477 - Display rotation heading with a dynamic suffix."
+    },
+    "Screen saver: %@" : {
+      "comment" : "55092 - Wallpaper preview caption. %@ is the name of the separately captured screen saver."
+    },
+    "Screen saver: none" : {
+      "comment" : "55092 - Wallpaper preview caption when no screen saver has been captured."
     },
     "Screen Shape" : {
       "comment" : "54703 - Input label in “Create a Virtual Screen” in the Shortcuts editor."
@@ -9960,10 +10150,6 @@
     "Show the on-screen indicator ${indicator} on the display ${display}." : {
       "comment" : "54727 - Shortcuts summary for “Show a Display Indicator”. The indicator is the selected on-screen display (OSD)."
     },
-    "Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." : {
-      "comment" : "54419 - Help for the system-managed Live Activity option, which lets macOS coordinate space with other activities at the cost of a small delay and loss of slider interaction. Active means window/desktop focus; minimal is the system’s small presentation on other screens, not the Mini bar-length choice.",
-      "extractionState" : "manual"
-    },
     "Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style." : {
       "comment" : "54419 - Help for drawing OSD in the destination display’s camera-cutout area; fallback retains the selected OSD style. Full is the exact uncropped aspect-ratio label, including scaled Full resolutions, not a full-screen app or a requirement to use native pixel resolution.",
       "extractionState" : "manual"
@@ -10446,6 +10632,9 @@
     "Supports variable refresh rate" : {
       "comment" : "53477 - Display capability field."
     },
+    "Suppress hardware readings" : {
+      "comment" : "55077 - Per-display switch to ignore the physical ambient light sensor even for individual readings."
+    },
     "Surround Decoder: %@" : {
       "comment" : "54123 - Inline Yamaha surround decoder selector showing the current decoder name. The placeholder is the receiver decoder name.",
       "extractionState" : "manual"
@@ -10568,6 +10757,9 @@
     "Synchronize value changes (delta) from sources to targets. This helps keep initial value differences between source and target (until minimum or maximum is reached). When this is disabled, absolute values are synced." : {
       "comment" : "53477 - Delta versus absolute synchronization help."
     },
+    "System Appearance" : {
+      "comment" : "55084 - Tools submenu and matching Menu Contents and Keyboard Shortcuts headings for macOS appearance controls such as Dark Mode, True Tone and Night Shift."
+    },
     "System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio…." : {
       "comment" : "53927 - Permission-required software audio status, pointing to the action that requests access and starts processing.",
       "extractionState" : "manual"
@@ -10575,11 +10767,11 @@
     "System Color Profile" : {
       "comment" : "53477 - System color profile label."
     },
-    "System Colors" : {
-      "comment" : "53477 - System colors appearance option."
-    },
     "System Configuration and Flexible Scaling" : {
       "comment" : "53477 - Display configuration settings section."
+    },
+    "System Default" : {
+      "comment" : "55092 - Wallpaper preview name for the default desktop supplied by the installed version of macOS."
     },
     "System display settings were reset, but NVRAM could not be cleared. Restart your Mac now?" : {
       "comment" : "54469 - Partial reset alert shown after system display settings were removed but the requested NVRAM clear failed. The user can restart the Mac now or cancel."
@@ -10632,6 +10824,9 @@
     "Target FPS" : {
       "comment" : "53477 - Target frames per second setting."
     },
+    "Target Light Level" : {
+      "comment" : "55066 - System Colors slider for the ambient light level in lux midway between the on and off thresholds."
+    },
     "Teletext" : {
       "comment" : "54703 - Label on a remote control button in the Shortcuts picker."
     },
@@ -10669,6 +10864,9 @@
           }
         }
       }
+    },
+    "The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP)." : {
+      "comment" : "55077 - Introduction to per-display ambient light settings. CLI, DNC, HTTP and MCP are integration methods for supplying sensor data."
     },
     "The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation." : {
       "comment" : "53477 - Virtual screen display association help."
@@ -10836,6 +11034,15 @@
     },
     "The default input source list reflects commonly occurring assignments, but the actual list varies by display vendor/model. Try using the \"LG alt\" toggle for some newer LG displays if input control does not work!" : {
       "comment" : "53484 - Help above the DDC input-source table. Preserve the literal LG alt column label when referring to its toggle for alternative LG input codes."
+    },
+    "The default size comes from an associated display and may change when the virtual screen reconnects." : {
+      "comment" : "55004 - Info below Reported diagonal size. An associated display supplied the remembered default diagonal, which can change on reconnect."
+    },
+    "The default size was previously determined from an associated display." : {
+      "comment" : "55004 - Info below Reported diagonal size when automatic updates are off. The last diagonal from an associated display is still the default."
+    },
+    "The default will switch to Remember by Appearance. Displays using this preset will follow that default." : {
+      "comment" : "55092 - Deletion warning when removing the preset used as the default. Remember by Appearance is the name of the automatic wallpaper option."
     },
     "The destination display where the stream should appear." : {
       "comment" : "54716 - Describes the “Display” parameter for Shortcuts and Siri."
@@ -11010,6 +11217,9 @@
     "The Mac appearance feature, such as Dark Mode, Night Shift, or True Tone." : {
       "comment" : "54716 - Describes the “Appearance Setting” parameter for Shortcuts and Siri."
     },
+    "The macOS wallpaper configuration is unavailable or unsupported." : {
+      "comment" : "55092 - The app cannot read or recognize the macOS wallpaper configuration."
+    },
     "The Main Display" : {
       "comment" : "54703 - Status tested by a Shortcuts action: whether the selected display is the macOS main display."
     },
@@ -11124,6 +11334,12 @@
     "The Picture in Picture, Screen Stream, or Video Filter Window to add a configuration for." : {
       "comment" : "54716 - Help for the “Window or Screen Stream” parameter of “Add a Window or Screen Stream Configuration” in the Shortcuts editor."
     },
+    "The preset applies to every Space on the display. Changes in System Settings won’t update the preset." : {
+      "comment" : "55092 - Describes a fixed wallpaper preset. Later edits in System Settings do not update it."
+    },
+    "The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces." : {
+      "comment" : "55092 - Confirmation before applying a wallpaper preset to every Space. Remember by Appearance preserves per-Space differences."
+    },
     "The privileged helper did not reply in time." : {
       "comment" : "53477 - Error shown when the privileged helper does not respond to the app within the allowed time. ‘Privileged helper’ is the app’s background system service for administrator-level operations."
     },
@@ -11193,6 +11409,9 @@
     },
     "The server is stopped. Check the port in %@." : {
       "comment" : "54696 - Shown when an enabled HTTP listener is not running. %@ is the localized Integration & Security Settings title."
+    },
+    "The settings were saved, but WallpaperAgent could not be restarted." : {
+      "comment" : "55092 - Reports a partial failure after saving wallpaper settings. Keep the macOS process name WallpaperAgent unchanged."
     },
     "The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically." : {
       "comment" : "54727 - Shortcuts help for the “Relative Position” parameter in “Move Screen”. Right → Center is the picker entry that aligns the screens’ vertical centers with the moving screen on the right."
@@ -11387,6 +11606,9 @@
     "This custom control is unavailable on the selected display." : {
       "comment" : "54703 - Prompt or feedback shown by Shortcuts or spoken by Siri when configuring or running a BetterDisplay action."
     },
+    "This display follows the default in Overview > Wallpaper and Screen Saver." : {
+      "comment" : "55095 - Help for Follow Default Configuration in a display’s settings. The path points to the app’s wallpaper settings in Overview."
+    },
     "This display group has no member displays." : {
       "comment" : "53477 - Empty display group status."
     },
@@ -11540,6 +11762,9 @@
     "This provides a cleaner look when sliders are not in active use." : {
       "comment" : "53477 - Hide inactive slider labels setting help."
     },
+    "This requires a third-party HDR display. None is currently connected." : {
+      "comment" : "55066 - Warning below Disable Both in HDR Mode. This setting turns off True Tone and Night Shift when switching an external non-Apple display to HDR."
+    },
     "This requires enabled Auto Brightness." : {
       "comment" : "54630 - Warning below Content Based Ambience when the built-in display’s Auto Brightness toggle is off. Auto Brightness is the menu label for macOS automatic display brightness."
     },
@@ -11601,6 +11826,9 @@
     "This will appear as the control's name throughout the app. Should be unique to avoid confusion." : {
       "comment" : "53477 - Custom control name field help."
     },
+    "Threshold Spread" : {
+      "comment" : "55066 - System Colors slider for the full difference in lux between the on and off thresholds, centered on the target light level."
+    },
     "Timeout" : {
       "comment" : "53477 - Operation timeout setting."
     },
@@ -11627,6 +11855,9 @@
     },
     "Title Bar & Window Controls" : {
       "comment" : "53477 - Toggle for showing the title bar and window controls in PIP, selected-content stream, and filter windows. Keep this menu label compact."
+    },
+    "To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings > Wallpaper." : {
+      "comment" : "55095 - Warning below a display’s wallpaper setting while macOS shares the wallpaper. Show on all Spaces is the switch in System Settings > Wallpaper."
     },
     "To control features that have an on/off state. Can be used for group-level synchronization." : {
       "comment" : "53477 - Boolean integration control help."
@@ -11895,6 +12126,9 @@
     "True Tone turned off by HDR toggle" : {
       "comment" : "53477 - True Tone disabled notification."
     },
+    "Try Again" : {
+      "comment" : "55092 - Retries applying the wallpaper configuration after an error."
+    },
     "Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled." : {
       "comment" : "53477 - Prerelease update channel setting help."
     },
@@ -11948,6 +12182,9 @@
     },
     "Turn off screen when combined brightness is set to zero" : {
       "comment" : "53477 - Zero combined brightness screen-off setting."
+    },
+    "Turn off to exclude this display from the app-wide reading. You can still check its reading separately." : {
+      "comment" : "55077 - Disabling participation in ambient light aggregation leaves the individual reading accessible."
     },
     "Turn On" : {
       "comment" : "54716 - Option in the “Switch Action” picker for BetterDisplay actions in Shortcuts and Siri."
@@ -12285,6 +12522,9 @@
     "Use an alternate icon when the app is configured to prevent display sleep." : {
       "comment" : "53477 - Alternate menu icon setting help."
     },
+    "Use animated glass OSD backdrop when live activity is present" : {
+      "comment" : "55044 - Toggle for the optional glass background and glow on the custom on-screen display (OSD) when a native Live Activity is visible."
+    },
     "Use app menu icon above to open/close." : {
       "comment" : "53477 - App menu first launch hint."
     },
@@ -12313,10 +12553,6 @@
       "comment" : "53983 - OSD appearance picker option that forces a light OSD independently of the system appearance, when adaptive background is disabled.",
       "extractionState" : "manual"
     },
-    "Use Live Activity for Dynamic Island OSD" : {
-      "comment" : "54419 - Default-off child of Prefer Dynamic Island OSD, selecting a read-only macOS Live Activity instead of the interactive app-drawn capsule. This variant also requires the destination to be the window/desktop focus display.",
-      "extractionState" : "manual"
-    },
     "Use magnification slider instead of resolution slider" : {
       "comment" : "53477 - Scalable display slider presentation setting."
     },
@@ -12328,6 +12564,10 @@
     },
     "Use mute/unmute methods" : {
       "comment" : "53477 - Device mute command method setting."
+    },
+    "Use native Live Activity for Dynamic Island OSD" : {
+      "comment" : "55043 - Optional native macOS Live Activity for the Dynamic Island on-screen display (OSD). This setting selects the system-managed, read-only presentation.",
+      "extractionState" : "manual"
     },
     "Use native volume and mute control for the associated audio device" : {
       "comment" : "53927 - Per-display preference above the Associated audio device field. Selects native macOS controls as the hardware volume/mute component; Software Audio or Combined Audio can still supply the main controls.",
@@ -12341,6 +12581,9 @@
     },
     "Use segmented OSD value bar" : {
       "comment" : "54320 - Toggle for segmented value meters in app-drawn OSD styles and Live Activity feedback, including its minimal ring. Mini-length unexpanded Live Activity bars remain continuous; value bar does not imply an interactive slider."
+    },
+    "Use separate Light and Dark Mode wallpapers" : {
+      "comment" : "55092 - Toggle to capture a separate wallpaper for each of the two macOS appearances."
     },
     "Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon." : {
       "comment" : "53849 - Help for the hierarchical menu bar icon rendering toggle. A single shade means monochrome SF Symbol rendering; the preference also applies when main-display matching supplies a display or linked virtual-screen symbol.",
@@ -12369,6 +12612,9 @@
     },
     "Use the units of the chosen audio control, such as 0 to 1 for volume or decibels for gain." : {
       "comment" : "54716 - Describes the “Value” parameter for Shortcuts and Siri."
+    },
+    "Use this display and other low-priority displays only when no higher-priority reading is available." : {
+      "comment" : "55077 - All low-priority displays with valid readings contribute together only if normal sources are unavailable."
     },
     "Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device." : {
       "comment" : "53477 - Integration control value multiplier help."
@@ -12545,6 +12791,9 @@
     "Virtual screen follows display orientation" : {
       "comment" : "53477 - Virtual screen association orientation setting."
     },
+    "Virtual screen follows display size" : {
+      "comment" : "55004 - Association Settings switch for using an associated display’s physical diagonal as the virtual screen’s default size in inches."
+    },
     "Virtual screen group members can be sync sources." : {
       "comment" : "53477 - Virtual display synchronization source eligibility help."
     },
@@ -12676,6 +12925,15 @@
     "Wake on detection" : {
       "comment" : "53477 - Device wake on detection setting."
     },
+    "Wallpaper and Screen Saver" : {
+      "comment" : "55092 - Heading and navigation destination for wallpaper and screen saver settings."
+    },
+    "Wallpaper configuration" : {
+      "comment" : "55092 - Per-display picker for inheriting, remembering, assigning or opting out of wallpaper settings."
+    },
+    "Wallpaper Presets" : {
+      "comment" : "55092 - Heading for reusable wallpaper and screen saver presets."
+    },
     "Warm/Cool Balance" : {
       "comment" : "54069 - Relative color balance in the retouch editor: negative values are warmer, positive values cooler, and zero preserves the original. This does not specify a physical white-point temperature.",
       "extractionState" : "manual",
@@ -12714,6 +12972,9 @@
     },
     "What to do with the custom command, switch, or slider." : {
       "comment" : "54716 - Help for the “Action” parameter of “Use a Custom Display Control” in the Shortcuts editor."
+    },
+    "When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop." : {
+      "comment" : "55050 - Animated glass is on by default for the custom Dynamic Island OSD. Turning it off uses a simpler dark backdrop around the native Live Activity."
     },
     "When a watched display's resolution changes, the resolutions of all suitable group members are updated as a consequence to match the UI scaling of the watched display." : {
       "comment" : "53477 - UI scale matching operation help."
@@ -12772,6 +13033,9 @@
     },
     "When the display is set as main, the lower limit is 30⁠% for combined or software brightness, 10⁠% for Apple hardware brightness, 0⁠% for DDC hardware brightness." : {
       "comment" : "53477 - Main display safe minimum brightness help."
+    },
+    "When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence." : {
+      "comment" : "55004 - Help for Virtual screen follows display size. The diagonal is a physical length, and the association is a saved link between a virtual screen and a display."
     },
     "When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset." : {
       "comment" : "53477 - Skip HDR/reference XDR synchronization setting help."

@@ -1506,6 +1506,16 @@ Check your network connection and firewall settings.</source>
         <target state="translated">Спливаюче сповіщення з'явиться, коли програма виявить перешкоди від інших програм, які налаштовують таблицю кольорів. Корисно для усунення несправностей.</target>
         <note>53477 - Color-table interference notification setting help.</note>
       </trans-unit>
+      <trans-unit id="A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display." xml:space="preserve">
+        <source>A preset saves a wallpaper and an optional screen saver for one or both appearances. Choose it above or in a display’s Wallpaper configuration to apply it to all Spaces on that display.</source>
+        <target state="translated">Пресет зберігає шпалеру й за бажанням екранну заставку для одного або обох режимів вигляду. Виберіть його вище або в розділі «Загальні налаштування &gt; Конфігурація шпалери» дисплея, щоб застосувати до всіх його просторів Spaces.</target>
+        <note>55092 - Explains how a named wallpaper preset can cover all macOS Spaces on a display. Appearances are Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="A preset with this name already exists." xml:space="preserve">
+        <source>A preset with this name already exists.</source>
+        <target state="translated">Пресет із такою назвою вже існує.</target>
+        <note>55092 - Validation error in the wallpaper preset name field. Preset names must be unique.</note>
+      </trans-unit>
       <trans-unit id="A signed percentage change. For example, use -10 to decrease the value by ten percentage points." xml:space="preserve">
         <source>A signed percentage change. For example, use -10 to decrease the value by ten percentage points.</source>
         <target state="translated">Відсоткова зміна зі знаком. Наприклад, введіть -10, щоб зменшити значення на десять відсоткових пунктів.</target>
@@ -1760,6 +1770,11 @@ Check your network connection and firewall settings.</source>
         <source>Add Stream Configuration</source>
         <target state="translated">Додати конфігурацію потоку</target>
         <note>53484 - Adds another configuration in the screen streaming menu; keep this action label compact.</note>
+      </trans-unit>
+      <trans-unit id="Add Wallpaper Preset…" xml:space="preserve">
+        <source>Add Wallpaper Preset…</source>
+        <target state="translated">Додати пресет шпалер…</target>
+        <note>55092 - Opens the editor for a new wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Add a Window or Screen Stream Configuration" xml:space="preserve">
         <source>Add a Window or Screen Stream Configuration</source>
@@ -2269,10 +2284,10 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">Дозвіл на коригування таблиці кольорів, коли підключений дисплей використовує власний профіль кольорів, може призвести до чорного екрана. Вимкніть цю опцію, щоб вимикати коригування таблиці кольорів для всіх дисплеїв, коли будь-який підключений дисплей використовує власний профіль кольорів користувача або спільний власний профіль.</target>
         <note>53695 - Help for the global custom-profile compatibility option. Color table control modifies display gamma tables; the restriction affects every display, not just the one using a custom profile.</note>
       </trans-unit>
-      <trans-unit id="Allows AI clients to discover and use BetterDisplay tools at the server URL." xml:space="preserve">
-        <source>Allows AI clients to discover and use BetterDisplay tools at the server URL.</source>
-        <target state="translated">Дає змогу клієнтам ШІ знаходити й використовувати інструменти BetterDisplay за URL-адресою сервера.</target>
-        <note>54689 - Help below the experimental MCP HTTP server switch. AI clients use the server URL to discover and invoke BetterDisplay tools.</note>
+      <trans-unit id="Allows AI clients to discover and use the app’s tools at the server URL." xml:space="preserve">
+        <source>Allows AI clients to discover and use the app’s tools at the server URL.</source>
+        <target state="translated">Дає змогу клієнтам ШІ знаходити й використовувати інструменти програми за URL-адресою сервера.</target>
+        <note>55104 - Help below the local MCP HTTP server switch in Integration &amp; AI. AI clients use the server URL to discover and call the app’s tools.</note>
       </trans-unit>
       <trans-unit id="Allows access to app functionality via HTTP requests." xml:space="preserve">
         <source>Allows access to app functionality via HTTP requests.</source>
@@ -2359,6 +2374,11 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">Навколишнє освітлення</target>
         <note>54716 - Option in the “Display Sensor” picker for BetterDisplay actions in Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="Ambient Light Configuration" xml:space="preserve">
+        <source>Ambient Light Configuration</source>
+        <target state="translated">Налаштування навколишнього освітлення</target>
+        <note>55077 - Title of the per-display sheet and button for choosing how ambient light readings are used.</note>
+      </trans-unit>
       <trans-unit id="Ambient Light Sensor" xml:space="preserve">
         <source>Ambient Light Sensor</source>
         <target state="translated">Датчик навколишнього освітлення</target>
@@ -2369,10 +2389,20 @@ This change cannot be undone. Are you sure you want to do this?</source>
         <target state="translated">Фоновий режим</target>
         <note>54703 - Label on a remote control button in the Shortcuts picker.</note>
       </trans-unit>
-      <trans-unit id="Ambient light level: %@ %@" xml:space="preserve">
-        <source>Ambient light level: %1$@ %2$@</source>
-        <target state="translated">Рівень навколишнього освітлення: %1$@ %2$@</target>
-        <note>53477 - Ambient light reading; placeholders are the numeric value and unit, kept together.</note>
+      <trans-unit id="Ambient light reading unavailable" xml:space="preserve">
+        <source>Ambient light reading unavailable</source>
+        <target state="translated">Немає даних про освітленість</target>
+        <note>55085 - Short warning in System Appearance replacing the lux value when no current ambient light reading is available. The app supplies the warning icon separately.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@" xml:space="preserve">
+        <source>Ambient light: %@ %@</source>
+        <target state="translated">Навколишнє освітлення: %1$@ %2$@</target>
+        <note>55067 - System Colors or Manage Display shows a reading from one display. The placeholders are the ambient light value and its unit (lux), kept together.</note>
+      </trans-unit>
+      <trans-unit id="Ambient light: %@ %@ (aggregated)" xml:space="preserve">
+        <source>Ambient light: %@ %@ (aggregated)</source>
+        <target state="translated">Навколишнє освітлення: %1$@ %2$@ (зведене значення)</target>
+        <note>55077 - System Colors combines readings from multiple displays. The placeholders are the ambient light value and its unit (lux), kept together.</note>
       </trans-unit>
       <trans-unit id="Amount" xml:space="preserve">
         <source>Amount</source>
@@ -2635,6 +2665,21 @@ AliPay доступний у Китаї.</target>
         <target state="translated">Застосовано</target>
         <note>53477 - Status indicating that settings or configuration were applied.</note>
       </trans-unit>
+      <trans-unit id="Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens." xml:space="preserve">
+        <source>Applies only when the app first detects an external display, including AirPlay, DisplayLink and virtual screens.</source>
+        <target state="translated">Застосовується лише тоді, коли програма вперше виявляє зовнішній дисплей, зокрема AirPlay, DisplayLink і віртуальні екрани.</target>
+        <note>55092 - The initial wallpaper setting applies once to each newly detected non-built-in display. Keep the product names AirPlay and DisplayLink unchanged.</note>
+      </trans-unit>
+      <trans-unit id="Applies to all displays while Show on all Spaces is on." xml:space="preserve">
+        <source>Applies to all displays while Show on all Spaces is on.</source>
+        <target state="translated">Діє для всіх дисплеїв, поки ввімкнено «Показувати всюди».</target>
+        <note>55092 - Explains the scope of the default wallpaper when macOS shares it across displays.</note>
+      </trans-unit>
+      <trans-unit id="Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration." xml:space="preserve">
+        <source>Applies unless overridden in a display’s General Settings &gt; Wallpaper configuration.</source>
+        <target state="translated">Діє, якщо в розділі «Загальні налаштування &gt; Конфігурація шпалери» дисплея не вибрано інше значення.</target>
+        <note>55092 - Points to the per-display override for the default wallpaper configuration. Preserve the settings path.</note>
+      </trans-unit>
       <trans-unit id="Apply" xml:space="preserve">
         <source>Apply</source>
         <target state="translated">Застосувати</target>
@@ -2774,6 +2819,11 @@ AliPay доступний у Китаї.</target>
         <source>Apply the saved display favorite ${favorite} to the display it belongs to.</source>
         <target state="translated">Застосувати збережений улюблений параметр ${favorite} до відповідного дисплея.</target>
         <note>54727 - Shortcuts summary for “Apply Display Favorite”. A saved favorite belongs to a particular display and is applied to that same display.</note>
+      </trans-unit>
+      <trans-unit id="Apply wallpaper preset?" xml:space="preserve">
+        <source>Apply wallpaper preset?</source>
+        <target state="translated">Застосувати пресет шпалер?</target>
+        <note>55092 - Confirmation title before replacing wallpapers on all Spaces for the affected displays.</note>
       </trans-unit>
       <trans-unit id="Appropriate displays are available for a configured synchronization, UI scale matching or layout protection." xml:space="preserve">
         <source>Appropriate displays are available for a configured synchronization, UI scale matching or layout protection.</source>
@@ -3053,10 +3103,20 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Автоматична яскравість</target>
         <note>54796 - Automatic brightness control label. Reused in macOS Control Center (feature picker).</note>
       </trans-unit>
+      <trans-unit id="Auto Dark Mode on Low Light" xml:space="preserve">
+        <source>Auto Dark Mode on Low Light</source>
+        <target state="translated">Темний режим у напівтемряві</target>
+        <note>55071 - Single-line System Colors toggle that turns Dark Mode on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
+      </trans-unit>
       <trans-unit id="Auto Light" xml:space="preserve">
         <source>Auto Light</source>
         <target state="translated">Автояскравість</target>
         <note>54809 - Compact Control Center title for Auto Brightness. Keep the translation short enough for the first line above the display name.</note>
+      </trans-unit>
+      <trans-unit id="Auto Night Shift on Low Light" xml:space="preserve">
+        <source>Auto Night Shift on Low Light</source>
+        <target state="translated">Night Shift у напівтемряві</target>
+        <note>55071 - Single-line System Colors toggle that turns Night Shift on in dim light and off in brighter light. Keep the label short so it fits the menu.</note>
       </trans-unit>
       <trans-unit id="Auto-Configuration Done" xml:space="preserve">
         <source>Auto-Configuration Done</source>
@@ -3247,6 +3307,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Back to DDC Controls…</source>
         <target state="translated">Повернутися до керування DDC…</target>
         <note>53477 - Navigation back to DDC controls.</note>
+      </trans-unit>
+      <trans-unit id="Back to Display Settings…" xml:space="preserve">
+        <source>Back to Display Settings…</source>
+        <target state="translated">Назад до параметрів дисплея…</target>
+        <note>55095 - Button returning from the wallpaper sheet to the settings of the display that opened it.</note>
       </trans-unit>
       <trans-unit id="Backlight" xml:space="preserve">
         <source>Backlight</source>
@@ -3593,6 +3658,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Клавіші яскравості та скорочення для коригування відео впливають на:</target>
         <note>53477 - Selector determining which displays keyboard brightness/video controls affect.</note>
       </trans-unit>
+      <trans-unit id="Brightness Nits Ranges" xml:space="preserve">
+        <source>Brightness Nits Ranges</source>
+        <target state="translated">Діапазони яскравості в нітах</target>
+        <note>55077 - Title of the per-display sheet and button for setting brightness ranges in nits, a unit of luminance.</note>
+      </trans-unit>
       <trans-unit id="Brightness Upscaling" xml:space="preserve">
         <source>Brightness Upscaling</source>
         <target state="translated">Підвищення яскравості</target>
@@ -3808,6 +3878,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Можливості</target>
         <note>53477 - Device capability information label.</note>
       </trans-unit>
+      <trans-unit id="Capture" xml:space="preserve">
+        <source>Capture</source>
+        <target state="translated">Зчитати</target>
+        <note>55092 - Saves the current macOS wallpaper selection in a preset. This is not a screenshot action.</note>
+      </trans-unit>
+      <trans-unit id="Capture Dark Mode wallpaper" xml:space="preserve">
+        <source>Capture Dark Mode wallpaper</source>
+        <target state="translated">Зчитати шпалеру темного режиму</target>
+        <note>55092 - VoiceOver label distinguishing the Dark Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
+      <trans-unit id="Capture Light Mode wallpaper" xml:space="preserve">
+        <source>Capture Light Mode wallpaper</source>
+        <target state="translated">Зчитати шпалеру світлого режиму</target>
+        <note>55092 - VoiceOver label distinguishing the Light Mode Capture button or display menu in a two-appearance preset.</note>
+      </trans-unit>
       <trans-unit id="Center" xml:space="preserve">
         <source>Center</source>
         <target state="translated">По центру</target>
@@ -3902,6 +3987,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Changing this setting does not affect existing known displays. The display identification method can be changed on a per display basis under each display's additional settings.</source>
         <target state="translated">Зміна цього параметра не впливає на існуючі відомі дисплеї. Метод ідентифікації дисплея можна змінити для кожного окремого дисплея в додаткових налаштуваннях кожного дисплея.</target>
         <note>53477 - Default display identification method help; existing devices retain their per-display method.</note>
+      </trans-unit>
+      <trans-unit id="Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes." xml:space="preserve">
+        <source>Changing wallpapers may briefly refresh the desktop. This feature uses the macOS wallpaper store and may require updates when macOS changes.</source>
+        <target state="translated">Зміна шпалери може ненадовго оновити робочий стіл. Функція використовує сховище шпалер macOS і може потребувати оновлення в разі змін у macOS.</target>
+        <note>55092 - Experimental feature notice about a brief desktop refresh and compatibility with future macOS versions.</note>
       </trans-unit>
       <trans-unit id="Channel Down" xml:space="preserve">
         <source>Channel Down</source>
@@ -4142,6 +4232,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Choose a value from 0 to 1.</source>
         <target state="translated">Виберіть значення від 0 до 1.</target>
         <note>54716 - Shortcuts input prompt for a normalized brightness or volume. Zero is the minimum and one is the maximum.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper and the main display’s screen saver.</source>
+        <target state="translated">Виберіть шпалеру в Системних параметрах і натисніть «Зчитати», щоб зберегти спільну шпалеру й заставку основного дисплея.</target>
+        <note>55092 - Preset capture instructions for a shared wallpaper when the main display’s screen saver is included.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then click Capture to save the shared wallpaper.</source>
+        <target state="translated">Виберіть шпалеру в Системних параметрах і натисніть «Зчитати», щоб зберегти спільну шпалеру.</target>
+        <note>55092 - Preset capture instructions when all displays share one wallpaper and the screen saver is excluded.</note>
+      </trans-unit>
+      <trans-unit id="Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space." xml:space="preserve">
+        <source>Choose a wallpaper in System Settings, then use Capture to select a display. The app saves the settings from that display’s current Space.</source>
+        <target state="translated">Виберіть шпалеру в Системних параметрах, а тоді виберіть дисплей за допомогою «Зчитати». Програма збереже параметри поточного простору Spaces цього дисплея.</target>
+        <note>55092 - Explains how to capture the wallpaper from the selected display’s active macOS Space.</note>
       </trans-unit>
       <trans-unit id="Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard." xml:space="preserve">
         <source>Choose ambient light, the tilt of the MacBook screen relative to gravity, or the lid angle relative to the keyboard.</source>
@@ -4748,11 +4853,6 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Налаштувати правила активації</target>
         <note>53477 - Display group activation rule configuration action.</note>
       </trans-unit>
-      <trans-unit id="Configure Brightness Nits Ranges" xml:space="preserve">
-        <source>Configure Brightness Nits Ranges</source>
-        <target state="translated">Налаштувати діапазони яскравості в нітах</target>
-        <note>53477 - Brightness luminance range calibration action.</note>
-      </trans-unit>
       <trans-unit id="Configure Controls…" xml:space="preserve">
         <source>Configure Controls…</source>
         <target state="translated">Налаштувати елементи керування…</target>
@@ -4843,6 +4943,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Налаштувати віртуальний екран…</target>
         <note>53477 - Virtual screen configuration action.</note>
       </trans-unit>
+      <trans-unit id="Configure Wallpapers…" xml:space="preserve">
+        <source>Configure Wallpapers…</source>
+        <target state="translated">Налаштувати шпалери…</target>
+        <note>55092 - Opens the wallpaper and screen saver configuration sheet.</note>
+      </trans-unit>
       <trans-unit id="Configure Yamaha AVR…" xml:space="preserve">
         <source>Configure Yamaha AVR…</source>
         <target state="translated">Налаштувати Yamaha AVR…</target>
@@ -4917,6 +5022,21 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Configuring System…</source>
         <target state="translated">Налаштування системи…</target>
         <note>53477 - Generic title of a temporary, buttonless progress alert while the app changes system configuration, currently used for color-profile removal. System refers to macOS, and the ellipsis indicates an operation in progress.</note>
+      </trans-unit>
+      <trans-unit id="Confirmation Delay" xml:space="preserve">
+        <source>Confirmation Delay</source>
+        <target state="translated">Час підтвердження</target>
+        <note>55066 - System Colors slider for how long ambient light must stay beyond the threshold before Dark Mode or Night Shift switches. Match the wording of the nearby countdown confirming low or bright light.</note>
+      </trans-unit>
+      <trans-unit id="Confirming bright light… %@ left" xml:space="preserve">
+        <source>Confirming bright light… %@ left</source>
+        <target state="translated">Підтвердження яскравого освітлення… залишилося %@</target>
+        <note>55066 - System Colors countdown while ambient light stays above the upper threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
+      </trans-unit>
+      <trans-unit id="Confirming low light… %@ left" xml:space="preserve">
+        <source>Confirming low light… %@ left</source>
+        <target state="translated">Підтвердження слабкого освітлення… залишилося %@</target>
+        <note>55066 - System Colors countdown while ambient light stays below the lower threshold for automatic Dark Mode or Night Shift switching. The placeholder includes the remaining time and its unit.</note>
       </trans-unit>
       <trans-unit id="Connect" xml:space="preserve">
         <source>Connect</source>
@@ -5247,6 +5367,16 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Could not transfer the administrator authorization to the privileged helper.</source>
         <target state="translated">Не вдалося передати авторизацію адміністратора привілейованій допоміжній програмі.</target>
         <note>53477 - Error shown when administrator authorization cannot be converted and passed to the privileged helper. ‘Privileged helper’ is the app’s background system service for administrator-level operations.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again." xml:space="preserve">
+        <source>Couldn’t apply the wallpaper configuration. Check Wallpaper in System Settings and try again.</source>
+        <target state="translated">Не вдалося застосувати конфігурацію шпалери. Перевірте «Шпалера» у Системних параметрах і повторіть спробу.</target>
+        <note>55092 - Error after the app cannot apply the selected wallpaper settings. Wallpaper is a pane in System Settings.</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t capture the current wallpaper." xml:space="preserve">
+        <source>Couldn’t capture the current wallpaper.</source>
+        <target state="translated">Не вдалося зчитати поточну шпалеру.</target>
+        <note>55092 - Alert title when the app cannot read the wallpaper for a preset.</note>
       </trans-unit>
       <trans-unit id="Crash reporting" xml:space="preserve">
         <source>Crash reporting</source>
@@ -5668,10 +5798,10 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Налаштуйте вміст меню програми: які пункти показувати завжди, які — лише після розгортання, а які приховувати.</target>
         <note>53477 - App menu item visibility customization help.</note>
       </trans-unit>
-      <trans-unit id="Customized actions for display connection events, HDR mode changes and system sleep or wake events." xml:space="preserve">
-        <source>Customized actions for display connection events, HDR mode changes and system sleep or wake events.</source>
-        <target state="translated">Налаштовані дії для подій підключення дисплея, зміни режиму HDR і переходу системи в режим сну або пробудження.</target>
-        <note>54650 - Introduction in the display’s Event Integration settings. HDR mode changes mean entering or leaving HDR output mode.</note>
+      <trans-unit id="Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events." xml:space="preserve">
+        <source>Customized actions for display connection events, HDR mode changes, system appearance changes and system sleep or wake events.</source>
+        <target state="translated">Налаштовані дії для подій підключення дисплея, зміни режиму HDR, зміни вигляду системи і переходу системи в режим сну або пробудження.</target>
+        <note>55006 - Introduction in the display’s Event Integration settings. System appearance changes mean switching between Dark Mode and Light Mode in macOS.</note>
       </trans-unit>
       <trans-unit id="Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism." xml:space="preserve">
         <source>Customized control via CLI and scripted commands, network or macOS notification dispatch mechanism.</source>
@@ -5888,6 +6018,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Темний режим</target>
         <note>54703 - An option in the “Appearance Setting” picker in Shortcuts.</note>
       </trans-unit>
+      <trans-unit id="Dark Mode enabled" xml:space="preserve">
+        <source>Dark Mode enabled</source>
+        <target state="translated">Темний режим увімкнено</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Dark Mode, automatically or manually.</note>
+      </trans-unit>
       <trans-unit id="Data link" xml:space="preserve">
         <source>Data link</source>
         <target state="translated">Канал передачі даних</target>
@@ -5997,6 +6132,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Default and native modes:</source>
         <target state="translated">Типовий і фізичний режими:</target>
         <note>53477 - Display mode information list for default and native modes.</note>
+      </trans-unit>
+      <trans-unit id="Default configuration" xml:space="preserve">
+        <source>Default configuration</source>
+        <target state="translated">Типова конфігурація</target>
+        <note>55092 - Picker for the wallpaper behavior inherited by displays without an override.</note>
       </trans-unit>
       <trans-unit id="Default display identification method" xml:space="preserve">
         <source>Default display identification method</source>
@@ -6108,10 +6248,20 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Видалити дані</target>
         <note>53477 - Data deletion action.</note>
       </trans-unit>
+      <trans-unit id="Delete Filter…" xml:space="preserve">
+        <source>Delete Filter…</source>
+        <target state="translated">Видалити фільтр…</target>
+        <note>55093 - Opens confirmation to delete a custom LUT filter.</note>
+      </trans-unit>
       <trans-unit id="Delete Pairing Data" xml:space="preserve">
         <source>Delete Pairing Data</source>
         <target state="translated">Видалити дані спарювання</target>
         <note>53477 - Device pairing credential/data deletion action.</note>
+      </trans-unit>
+      <trans-unit id="Delete Preset…" xml:space="preserve">
+        <source>Delete Preset…</source>
+        <target state="translated">Видалити пресет…</target>
+        <note>55092 - Opens a confirmation alert for deleting a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Delete a Virtual Screen" xml:space="preserve">
         <source>Delete a Virtual Screen</source>
@@ -6123,6 +6273,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Видалити віртуальний екран ${screen}.</target>
         <note>54703 - Editable sentence for “Delete a Virtual Screen” in Shortcuts. Preserve the parameter tokens ${screen} and rearrange them as needed.</note>
       </trans-unit>
+      <trans-unit id="Delete wallpaper preset?" xml:space="preserve">
+        <source>Delete wallpaper preset?</source>
+        <target state="translated">Видалити пресет шпалер?</target>
+        <note>55092 - Confirmation title before permanently deleting a wallpaper preset.</note>
+      </trans-unit>
       <trans-unit id="Delete…" xml:space="preserve">
         <source>Delete…</source>
         <target state="translated">Видалити…</target>
@@ -6132,6 +6287,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <source>Delta syncing</source>
         <target state="translated">Дельта-синхронізація</target>
         <note>53477 - Delta synchronization preserving relative offsets rather than matching absolute values.</note>
+      </trans-unit>
+      <trans-unit id="Deprioritize this display" xml:space="preserve">
+        <source>Deprioritize this display</source>
+        <target state="translated">Знизити пріоритет цього дисплея</target>
+        <note>55077 - Per-display switch to use this ambient light source as a fallback.</note>
       </trans-unit>
       <trans-unit id="Describe what you want to do or set up." xml:space="preserve">
         <source>Describe what you want to do or set up.</source>
@@ -6978,6 +7138,11 @@ Specifying read length is optional - leave the field empty for autodetect.</sour
         <target state="translated">Дисплеї, які були додані до списку раніше, відображаються навіть якщо не виявлені.</target>
         <note>53477 - Previously known display visibility setting help.</note>
       </trans-unit>
+      <trans-unit id="Displays using this preset will follow the default configuration." xml:space="preserve">
+        <source>Displays using this preset will follow the default configuration.</source>
+        <target state="translated">Дисплеї з цим пресетом перейдуть на типову конфігурацію.</target>
+        <note>55092 - Explains the effect of deleting a non-default preset on displays assigned to it.</note>
+      </trans-unit>
       <trans-unit id="Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.&#10;&#10;The process does not work for the built-in display (reboot needed). The operation might cause some Macs to enter sleep mode." xml:space="preserve">
         <source>Displays will turn blank for a while and you will not be able to interact with your Mac. The process should take about 2-4 seconds.
 
@@ -7181,6 +7346,21 @@ The process does not work for the built-in display (reboot needed). The operatio
         <source>Edit</source>
         <target state="translated">Редагувати</target>
         <note>53477 - Edit action.</note>
+      </trans-unit>
+      <trans-unit id="Edit Control…" xml:space="preserve">
+        <source>Edit Control…</source>
+        <target state="translated">Редагувати елемент керування…</target>
+        <note>55093 - Opens the inline editor for an existing custom control.</note>
+      </trans-unit>
+      <trans-unit id="Edit Filter…" xml:space="preserve">
+        <source>Edit Filter…</source>
+        <target state="translated">Редагувати фільтр…</target>
+        <note>55093 - Opens the inline editor for an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Edit Preset…" xml:space="preserve">
+        <source>Edit Preset…</source>
+        <target state="translated">Редагувати пресет…</target>
+        <note>55092 - Opens the editor for a saved wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Edit Settings…" xml:space="preserve">
         <source>Edit Settings…</source>
@@ -8040,6 +8220,16 @@ Removing them is safe—macOS will recreate any necessary profiles the next time
         <source>Flip</source>
         <target state="translated">Перевернути</target>
         <note>53477 - Streaming image horizontal or vertical flip control.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration" xml:space="preserve">
+        <source>Follow Default Configuration</source>
+        <target state="translated">Використовувати типову конфігурацію</target>
+        <note>55092 - Wallpaper picker option that inherits the current default configuration and future changes.</note>
+      </trans-unit>
+      <trans-unit id="Follow Default Configuration keeps the display in sync with the default above." xml:space="preserve">
+        <source>Follow Default Configuration keeps the display in sync with the default above.</source>
+        <target state="translated">Опція «Використовувати типову конфігурацію» синхронізує дисплей із наведеним вище типовим значенням.</target>
+        <note>55092 - Help for the Follow Default Configuration option for new external displays.</note>
       </trans-unit>
       <trans-unit id="Follow System Appearance" xml:space="preserve">
         <source>Follow System Appearance</source>
@@ -9185,6 +9375,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Ігнорувати для автоматичного відключення вбудованого дисплея</target>
         <note>53477 - Exclude this display from the built-in display auto-disconnect condition.</note>
       </trans-unit>
+      <trans-unit id="Ignore this display’s sensor. Without a current external reading, the display reports no value." xml:space="preserve">
+        <source>Ignore this display’s sensor. Without a current external reading, the display reports no value.</source>
+        <target state="translated">Датчик дисплея ігнорується. Без актуальних зовнішніх даних дисплей не надає показів.</target>
+        <note>55077 - With the hardware sensor suppressed, the display only reports a value while an external sensor feed is valid.</note>
+      </trans-unit>
       <trans-unit id="Image Adjustment" xml:space="preserve">
         <source>Image Adjustment</source>
         <target state="translated">Налаштування зображення</target>
@@ -9259,6 +9454,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Include brightness above the normal range when mapping the slider from 0 to 1.</source>
         <target state="translated">Включіть яскравість понад звичайний діапазон до шкали повзунка від 0 до 1.</target>
         <note>54716 - Describes the “Range includes software brightness upscaling” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Include in ambient light aggregation" xml:space="preserve">
+        <source>Include in ambient light aggregation</source>
+        <target state="translated">Враховувати в загальному показнику освітлення</target>
+        <note>55077 - Per-display switch for including the current ambient light reading in the app-wide calculation.</note>
+      </trans-unit>
+      <trans-unit id="Include screen saver" xml:space="preserve">
+        <source>Include screen saver</source>
+        <target state="translated">Включити екранну заставку</target>
+        <note>55092 - Toggle to save and apply the screen saver along with a wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Increase Apple Keyboard brightness" xml:space="preserve">
         <source>Increase Apple Keyboard brightness</source>
@@ -9754,6 +9959,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Дозвольте macOS обробляти стандартні клавіші яскравості та їхні модифікатори, якщо це єдиний підключений дисплей або керування клавіатурою спрямоване на екран із вікном у фокусі. Під час вибору вказівником миші вказівник також має бути на цьому екрані. Модифікатори клавіатури та OSD яскравості BetterDisplay не застосовуються під час передавання.</target>
         <note>54301 - Explains forwarding original Apple keyboard brightness events, including modifier keys such as Control, Option, Shift and Command, to macOS. It requires one connected display or eligible focused-screen targeting (mouse targeting must agree with focus), and bypasses BetterDisplay’s modifier behavior and brightness OSD (on-screen feedback).</note>
       </trans-unit>
+      <trans-unit id="Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
+        <source>Let macOS show the OSD alongside other activities in the Dynamic Island for a more streamlined look. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
+        <target state="translated">Для лаконічнішого вигляду macOS показує OSD поряд з іншими діями в Dynamic Island. Це додає невелику затримку, вимикає регулювання повзунками та показує мінімальне подання дії на інших дисплеях. Якщо ціль не є активним дисплеєм (екраном із вікном або робочим столом у фокусі), використовується вибраний стиль OSD.</target>
+        <note>55043 - Explains the native Live Activity tradeoffs. Active refers to window or desktop focus, and minimal is the small presentation on other displays.</note>
+      </trans-unit>
       <trans-unit id="Let the app control screen brightness using Apple's display control service." xml:space="preserve">
         <source>Let the app control screen brightness using Apple's display control service.</source>
         <target state="translated">Дозвольте програмі керувати яскравістю екрана за допомогою служби керування дисплеєм Apple.</target>
@@ -9818,6 +10028,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Lid Angle</source>
         <target state="translated">Кут відкриття кришки</target>
         <note>54703 - An option in the “MacBook Angle” picker in Shortcuts.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode" xml:space="preserve">
+        <source>Light Mode</source>
+        <target state="translated">Світлий режим</target>
+        <note>55092 - Label above the wallpaper used when the system has a light appearance.</note>
+      </trans-unit>
+      <trans-unit id="Light Mode enabled" xml:space="preserve">
+        <source>Light Mode enabled</source>
+        <target state="translated">Світлий режим увімкнено</target>
+        <note>55006 - Event in Control Integration that runs the action configured for this display when macOS switches to Light Mode, automatically or manually.</note>
       </trans-unit>
       <trans-unit id="Lighting Setting" xml:space="preserve">
         <source>Lighting Setting</source>
@@ -10184,6 +10404,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Керувати власними елементами керування</target>
         <note>53477 - Custom control management setting.</note>
       </trans-unit>
+      <trans-unit id="Manage wallpapers and screen savers" xml:space="preserve">
+        <source>Manage wallpapers and screen savers</source>
+        <target state="translated">Керувати шпалерами й екранними заставками</target>
+        <note>55092 - Main switch and heading for the experimental wallpaper and screen saver feature.</note>
+      </trans-unit>
       <trans-unit id="Manage…" xml:space="preserve">
         <source>Manage…</source>
         <target state="translated">Керувати…</target>
@@ -10198,6 +10423,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Manual nits range configuration</source>
         <target state="translated">Ручне налаштування діапазону ніт</target>
         <note>53477 - Manual luminance range setting.</note>
+      </trans-unit>
+      <trans-unit id="Manual or scheduled override." xml:space="preserve">
+        <source>Manual or scheduled override.</source>
+        <target state="translated">Змінено вручну або за розкладом.</target>
+        <note>55069 - Brief status below a Dark Mode or Night Shift auto-toggle in System Colors. A manual change or a system schedule currently takes precedence over the ambient light setting.</note>
       </trans-unit>
       <trans-unit id="Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable." xml:space="preserve">
         <source>Manual ranges may be used by the app when the brightness controller does not support nits reporting or reported values are considered unreliable.</source>
@@ -10924,6 +11154,16 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Новий власний LUT-фільтр</target>
         <note>53477 - Create custom lookup table filter action.</note>
       </trans-unit>
+      <trans-unit id="New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>New displays share the same wallpaper. To set a separate configuration, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">Нові дисплеї мають спільну шпалеру. Для окремого налаштування вимкніть «Показувати всюди» у розділі «Системні параметри &gt; Шпалера».</target>
+        <note>55092 - Explains why new displays cannot have separate wallpapers while Show on all Spaces is enabled in macOS.</note>
+      </trans-unit>
+      <trans-unit id="New external displays" xml:space="preserve">
+        <source>New external displays</source>
+        <target state="translated">Нові зовнішні дисплеї</target>
+        <note>55092 - Initial wallpaper configuration for newly detected external displays.</note>
+      </trans-unit>
       <trans-unit id="Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well." xml:space="preserve">
         <source>Newly connected displays are normally treated as possibly affected displays only. With this enabled, newly connected displays will be checked against the watched display list as well.</source>
         <target state="translated">Зазвичай новопідключені дисплеї розглядаються лише як потенційно задіяні. Якщо ввімкнено, новопідключені дисплеї також перевірятимуться у списку відстежуваних дисплеїв.</target>
@@ -11029,6 +11269,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Вибране не додано.</target>
         <note>53477 - Empty favorite mode list.</note>
       </trans-unit>
+      <trans-unit id="No presets defined" xml:space="preserve">
+        <source>No presets defined</source>
+        <target state="translated">Пресетів не визначено</target>
+        <note>55092 - Disabled item in wallpaper configuration menus when no presets have been saved.</note>
+      </trans-unit>
       <trans-unit id="No retouched color profiles." xml:space="preserve">
         <source>No retouched color profiles.</source>
         <target state="translated">Немає ретушованих колірних профілів.</target>
@@ -11058,6 +11303,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>No token required.</source>
         <target state="translated">Маркер не потрібен.</target>
         <note>54696 - Authentication instruction when a generated access method can be used without the Security token.</note>
+      </trans-unit>
+      <trans-unit id="No wallpaper captured" xml:space="preserve">
+        <source>No wallpaper captured</source>
+        <target state="translated">Шпалеру ще не зчитано</target>
+        <note>55092 - Placeholder for a wallpaper preset slot that has not been captured yet.</note>
       </trans-unit>
       <trans-unit id="Noise Gate" xml:space="preserve">
         <source>Noise Gate</source>
@@ -11304,6 +11554,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">На всіх екранах</target>
         <note>54301 - Live Activity auto-expansion choice: request silent expansion regardless of the screen containing the focused window, including screens without Dynamic Island. It does not place a separate activity on each screen; macOS controls placement.</note>
       </trans-unit>
+      <trans-unit id="On below %@, off above %@." xml:space="preserve">
+        <source>On below %@, off above %@.</source>
+        <target state="translated">Вмикати нижче %1$@, вимикати вище %2$@.</target>
+        <note>55066 - Summary of the shared ambient light thresholds for Dark Mode and Night Shift. The first value is the lower threshold and the second is the upper threshold, both including the lux unit.</note>
+      </trans-unit>
       <trans-unit id="On sleep or disconnect" xml:space="preserve">
         <source>On sleep or disconnect</source>
         <target state="translated">Під час сну або відключення</target>
@@ -11389,6 +11644,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Відкрийте Термінал і виконайте цю команду, щоб переглянути довідку.</target>
         <note>54658 - Closing instruction in the CLI installation success alert. Terminal is the macOS app; the exact command is shown on the next line and displays usage when run without arguments.</note>
       </trans-unit>
+      <trans-unit id="Open Wallpaper Settings…" xml:space="preserve">
+        <source>Open Wallpaper Settings…</source>
+        <target state="translated">Відкрити параметри шпалери…</target>
+        <note>55092 - Opens the Wallpaper pane of macOS System Settings.</note>
+      </trans-unit>
       <trans-unit id="Open in ColorSync Utility" xml:space="preserve">
         <source>Open in ColorSync Utility</source>
         <target state="translated">Відкрити в ColorSync Utility</target>
@@ -11408,6 +11668,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Operation failed: %@</source>
         <target state="translated">Операція не вдалася: %@</target>
         <note>53477 - Operation error message; placeholder is error detail.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out" xml:space="preserve">
+        <source>Opt Out</source>
+        <target state="translated">Не керувати</target>
+        <note>55092 - Wallpaper picker choice that leaves wallpaper and screen saver management to macOS.</note>
+      </trans-unit>
+      <trans-unit id="Opt Out leaves the wallpaper and screen saver under macOS control." xml:space="preserve">
+        <source>Opt Out leaves the wallpaper and screen saver under macOS control.</source>
+        <target state="translated">Якщо вибрати «Не керувати», шпалерою й заставкою керуватиме macOS.</target>
+        <note>55092 - Help for the Opt Out wallpaper configuration choice.</note>
       </trans-unit>
       <trans-unit id="Opted-out" xml:space="preserve">
         <source>Opted-out</source>
@@ -11994,6 +12264,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Зберігати стан програмного від’єднання під час запуску</target>
         <note>53477 - Preserve software-disconnected displays across app startup.</note>
       </trans-unit>
+      <trans-unit id="Preset" xml:space="preserve">
+        <source>Preset</source>
+        <target state="translated">Пресет</target>
+        <note>55092 - Base name for a new wallpaper preset. A number may be appended to avoid duplicates.</note>
+      </trans-unit>
       <trans-unit id="Preset %@" xml:space="preserve">
         <source>Preset %@</source>
         <target state="translated">Пресет %@</target>
@@ -12003,6 +12278,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Preset Index</source>
         <target state="translated">Індекс пресету</target>
         <note>53477 - Display preset index label.</note>
+      </trans-unit>
+      <trans-unit id="Preset name" xml:space="preserve">
+        <source>Preset name</source>
+        <target state="translated">Назва пресету</target>
+        <note>55092 - Editable name of a wallpaper preset. An empty field uses the suggested name.</note>
       </trans-unit>
       <trans-unit id="Press Shortcut" xml:space="preserve">
         <source>Press Shortcut</source>
@@ -12074,6 +12354,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Попередній перегляд</target>
         <note>54123 - Button that temporarily applies a generated LUT color profile to the selected display.</note>
       </trans-unit>
+      <trans-unit id="Preview unavailable" xml:space="preserve">
+        <source>Preview unavailable</source>
+        <target state="translated">Передогляд недоступний</target>
+        <note>55092 - Shown when a captured wallpaper has no available name or thumbnail.</note>
+      </trans-unit>
       <trans-unit id="Previous" xml:space="preserve">
         <source>Previous</source>
         <target state="translated">Назад</target>
@@ -12124,10 +12409,10 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Продовжити запис EDID</target>
         <note>53477 - Confirm hardware EDID write action.</note>
       </trans-unit>
-      <trans-unit id="Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
-        <source>Process an associated stereo audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
-        <target state="translated">Обробка пов’язаного стереофонічного аудіовиходу з програмною гучністю, вимкненням звуку та налаштуванням звучання. Потрібен дозвіл «Тільки записування системного звуку».</target>
-        <note>53927 - Controller-chooser description of Software Audio and its specific macOS system-audio permission requirement.</note>
+      <trans-unit id="Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission." xml:space="preserve">
+        <source>Process an associated audio output with software volume, mute and audio tuning. Requires System Audio Recording Only permission.</source>
+        <target state="translated">Обробка пов’язаного аудіовиходу з програмною гучністю, вимкненням звуку та налаштуванням звучання. Потрібен дозвіл «Тільки записування системного звуку».</target>
+        <note>55076 - Software Audio controller description for stereo and multichannel outputs. System Audio Recording Only is the macOS permission name.</note>
       </trans-unit>
       <trans-unit id="Product Name" xml:space="preserve">
         <source>Product Name</source>
@@ -12784,10 +13069,25 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Відносна позиція</target>
         <note>53477 - Display arrangement relative position parameter.</note>
       </trans-unit>
+      <trans-unit id="Remember by Appearance" xml:space="preserve">
+        <source>Remember by Appearance</source>
+        <target state="translated">Запам’ятовувати за виглядом</target>
+        <note>55092 - Wallpaper option that remembers settings separately for Light Mode and Dark Mode.</note>
+      </trans-unit>
+      <trans-unit id="Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return." xml:space="preserve">
+        <source>Remember by Appearance saves each Space’s wallpaper and screen saver when you leave Light or Dark Mode and restores them when you return.</source>
+        <target state="translated">Функція «Запам’ятовувати за виглядом» зберігає шпалеру й заставку кожного простору Spaces під час виходу зі світлого чи темного режиму й відновлює їх після повернення.</target>
+        <note>55092 - Explains when the app saves and restores wallpapers for individual macOS Spaces as the system appearance changes.</note>
+      </trans-unit>
       <trans-unit id="Remember displays for at least" xml:space="preserve">
         <source>Remember displays for at least</source>
         <target state="translated">Зберігати дисплеї щонайменше</target>
         <note>53477 - Remembered display retention duration setting.</note>
+      </trans-unit>
+      <trans-unit id="Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display." xml:space="preserve">
+        <source>Remember the last wallpaper and screen saver used in Light and Dark Mode for each Space, or assign a wallpaper preset to a display.</source>
+        <target state="translated">Запам’ятовувати останню шпалеру й заставку кожного простору Spaces у світлому й темному режимах або призначити дисплею пресет шпалер.</target>
+        <note>55092 - Overview of automatic per-Space appearance tracking and fixed per-display wallpaper presets.</note>
       </trans-unit>
       <trans-unit id="Remember unknown displays for at least" xml:space="preserve">
         <source>Remember unknown displays for at least</source>
@@ -13619,10 +13919,25 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Зберегти калібрування</target>
         <note>53477 - Save display calibration action.</note>
       </trans-unit>
+      <trans-unit id="Save Control" xml:space="preserve">
+        <source>Save Control</source>
+        <target state="translated">Зберегти елемент керування</target>
+        <note>55093 - Saves changes to an existing custom control.</note>
+      </trans-unit>
       <trans-unit id="Save Display Favorite" xml:space="preserve">
         <source>Save Display Favorite</source>
         <target state="translated">Зберегти улюблений параметр дисплея</target>
         <note>54703 - Name of a BetterDisplay action in the Displays section of the macOS Shortcuts library.</note>
+      </trans-unit>
+      <trans-unit id="Save Filter" xml:space="preserve">
+        <source>Save Filter</source>
+        <target state="translated">Зберегти фільтр</target>
+        <note>55093 - Saves changes to an existing custom LUT filter.</note>
+      </trans-unit>
+      <trans-unit id="Save Preset" xml:space="preserve">
+        <source>Save Preset</source>
+        <target state="translated">Зберегти пресет</target>
+        <note>55092 - Saves a new or edited wallpaper preset.</note>
       </trans-unit>
       <trans-unit id="Save a server with the same settings and reload the client's tools." xml:space="preserve">
         <source>Save a server with the same settings and reload the client's tools.</source>
@@ -13703,6 +14018,16 @@ Not all displays support screen control operations. These operations can cause i
         <source>Screen brightness is changed to a desired level (when originally higher) upon screen saver start or lock.</source>
         <target state="translated">Зменшувати яскравість екрана до бажаного рівня (якщо вона вища) після запуску заставки або блокування екрана.</target>
         <note>53477 - Screen saver and lock dimming help.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: %@" xml:space="preserve">
+        <source>Screen saver: %@</source>
+        <target state="translated">Екранна заставка: %@</target>
+        <note>55092 - Wallpaper preview caption. %@ is the name of the separately captured screen saver.</note>
+      </trans-unit>
+      <trans-unit id="Screen saver: none" xml:space="preserve">
+        <source>Screen saver: none</source>
+        <target state="translated">Екранна заставка: немає</target>
+        <note>55092 - Wallpaper preview caption when no screen saver has been captured.</note>
       </trans-unit>
       <trans-unit id="Screen with the mouse pointer" xml:space="preserve">
         <source>Screen with the mouse pointer</source>
@@ -14814,11 +15139,6 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Показує ненав’язливі сірі крапки через зручні інтервали на числових повзунках. Шкала адаптується до діапазону та доступного місця, використовуючи типове або нейтральне значення як точку відліку.</target>
         <note>53943 - Help for adaptive slider scales: gray dots subdivide numeric ranges and adapt to track width. Default or neutral is the unadjusted reference value, which need not be the midpoint; the dots do not add snapping.</note>
       </trans-unit>
-      <trans-unit id="Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used." xml:space="preserve">
-        <source>Show the OSD as a Live Activity so macOS can avoid overlap with other activities already in the Dynamic Island. This adds a small delay, disables slider adjustments, and shows a minimal activity on other displays. If the destination is not the active display (the screen with the window or desktop in focus), the selected OSD style is used.</source>
-        <target state="translated">Показує OSD як Дію наживо, дозволяючи macOS уникати перекриття з іншими діями, уже присутніми в Dynamic Island. Це додає невелику затримку, вимикає регулювання повзунками та показує мінімальне подання дії на інших дисплеях. Якщо ціль не є активним дисплеєм (екраном із вікном або робочим столом у фокусі), використовується вибраний стиль OSD.</target>
-        <note>54419 - Help for the system-managed Live Activity option, which lets macOS coordinate space with other activities at the cost of a small delay and loss of slider interaction. Active means window/desktop focus; minimal is the system’s small presentation on other screens, not the Mini bar-length choice.</note>
-      </trans-unit>
       <trans-unit id="Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style." xml:space="preserve">
         <source>Show the OSD in the Dynamic Island area when the destination display has a Dynamic Island and uses the Full aspect ratio. Otherwise, use the selected OSD style.</source>
         <target state="translated">Показує OSD в області Dynamic Island, якщо цільовий дисплей має Dynamic Island і використовує пропорції «Повний». В інших випадках використовується вибраний стиль OSD.</target>
@@ -15519,6 +15839,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Підтримує змінну частоту оновлення</target>
         <note>53477 - Display capability field.</note>
       </trans-unit>
+      <trans-unit id="Suppress hardware readings" xml:space="preserve">
+        <source>Suppress hardware readings</source>
+        <target state="translated">Ігнорувати апаратні покази</target>
+        <note>55077 - Per-display switch to ignore the physical ambient light sensor even for individual readings.</note>
+      </trans-unit>
       <trans-unit id="Surround Decoder: %@" xml:space="preserve">
         <source>Surround Decoder: %@</source>
         <target state="translated">Декодер об’ємного звуку: %@</target>
@@ -15699,6 +16024,11 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Синхронізувати зміни значення (дельта) від джерел до цілей. Це допомагає зберігати початкові відмінності між джерелом і ціллю (доки не буде досягнуто мінімуму чи максимуму). Якщо вимкнено, синхронізуються абсолютні значення.</target>
         <note>53477 - Delta versus absolute synchronization help.</note>
       </trans-unit>
+      <trans-unit id="System Appearance" xml:space="preserve">
+        <source>System Appearance</source>
+        <target state="translated">Вигляд системи</target>
+        <note>55084 - Tools submenu and matching Menu Contents and Keyboard Shortcuts headings for macOS appearance controls such as Dark Mode, True Tone and Night Shift.</note>
+      </trans-unit>
       <trans-unit id="System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio…." xml:space="preserve">
         <source>System Audio Recording Only permission is required. Use Enable Audio Access in Configure Software Audio….</source>
         <target state="translated">Потрібен дозвіл «Тільки записування системного звуку». Натисніть «Дозволити доступ до аудіо» в розділі «Налаштувати програмне аудіо…».</target>
@@ -15709,15 +16039,15 @@ Not all displays support screen control operations. These operations can cause i
         <target state="translated">Системний профіль кольорів</target>
         <note>53477 - System color profile label.</note>
       </trans-unit>
-      <trans-unit id="System Colors" xml:space="preserve">
-        <source>System Colors</source>
-        <target state="translated">Системні кольори</target>
-        <note>53477 - System colors appearance option.</note>
-      </trans-unit>
       <trans-unit id="System Configuration and Flexible Scaling" xml:space="preserve">
         <source>System Configuration and Flexible Scaling</source>
         <target state="translated">Системна конфігурація та гнучке масштабування</target>
         <note>53477 - Display configuration settings section.</note>
+      </trans-unit>
+      <trans-unit id="System Default" xml:space="preserve">
+        <source>System Default</source>
+        <target state="translated">Типове для системи</target>
+        <note>55092 - Wallpaper preview name for the default desktop supplied by the installed version of macOS.</note>
       </trans-unit>
       <trans-unit id="System OSD" xml:space="preserve">
         <source>System OSD</source>
@@ -15798,6 +16128,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>Target FPS</source>
         <target state="translated">Цільова частота кадрів</target>
         <note>53477 - Target frames per second setting.</note>
+      </trans-unit>
+      <trans-unit id="Target Light Level" xml:space="preserve">
+        <source>Target Light Level</source>
+        <target state="translated">Цільовий рівень освітлення</target>
+        <note>55066 - System Colors slider for the ambient light level in lux midway between the on and off thresholds.</note>
       </trans-unit>
       <trans-unit id="Target default resolution" xml:space="preserve">
         <source>Target default resolution</source>
@@ -15958,6 +16293,11 @@ Not all displays support screen control operations. These operations can cause i
         <source>The app automatically attempts to reconnect all displays when no eligible display remains connected. Virtual displays do not count as an eligible additional display, including some virtual external display solutions. This option is inactive while allowing all displays to be disconnected.</source>
         <target state="translated">Програма автоматично намагається повторно підключити всі дисплеї, якщо не залишається жодного підключеного придатного дисплея. Віртуальні дисплеї не враховуються як придатний додатковий дисплей, зокрема деякі рішення для віртуальних зовнішніх дисплеїв. Ця опція неактивна, доки дозволено відключати всі дисплеї.</target>
         <note>53575 - Connection management safety help. Virtual displays, including some virtual external display solutions, do not count as an eligible additional display for either disconnect safety or automatic recovery; keep the wording generic.</note>
+      </trans-unit>
+      <trans-unit id="The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP)." xml:space="preserve">
+        <source>The app averages current ambient light readings from participating displays. Each reading can come from the display’s sensor or a custom sensor via an integration (CLI, DNC, HTTP or MCP).</source>
+        <target state="translated">Програма обчислює середнє значення поточних показів навколишнього освітлення залучених дисплеїв. Покази можуть надходити від датчика дисплея або від власного датчика через інтеграцію (CLI, DNC, HTTP або MCP).</target>
+        <note>55077 - Introduction to per-display ambient light settings. CLI, DNC, HTTP and MCP are integration methods for supplying sensor data.</note>
       </trans-unit>
       <trans-unit id="The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation." xml:space="preserve">
         <source>The app can automatically connect and disconnect a virtual screen based on the availability of the display(s) it is associated with. It can also auto-start mirroring or streaming or follow the associated display's orientation.</source>
@@ -16172,6 +16512,21 @@ This operation does not reset the display itself.</source>
         <target state="translated">Типовий список вхідних джерел відображає поширені призначення, але реальний список залежить від виробника/моделі дисплея. Спробуйте використати перемикач "LG alt" для деяких нових дисплеїв LG, якщо керування входом не працює!</target>
         <note>53484 - Help above the DDC input-source table. Preserve the literal LG alt column label when referring to its toggle for alternative LG input codes.</note>
       </trans-unit>
+      <trans-unit id="The default size comes from an associated display and may change when the virtual screen reconnects." xml:space="preserve">
+        <source>The default size comes from an associated display and may change when the virtual screen reconnects.</source>
+        <target state="translated">Типовий розмір визначається за розміром пов’язаного дисплея й може змінитися під час повторного підключення віртуального екрана.</target>
+        <note>55004 - Info below Reported diagonal size. An associated display supplied the remembered default diagonal, which can change on reconnect.</note>
+      </trans-unit>
+      <trans-unit id="The default size was previously determined from an associated display." xml:space="preserve">
+        <source>The default size was previously determined from an associated display.</source>
+        <target state="translated">Типовий розмір було визначено раніше за розміром пов’язаного дисплея.</target>
+        <note>55004 - Info below Reported diagonal size when automatic updates are off. The last diagonal from an associated display is still the default.</note>
+      </trans-unit>
+      <trans-unit id="The default will switch to Remember by Appearance. Displays using this preset will follow that default." xml:space="preserve">
+        <source>The default will switch to Remember by Appearance. Displays using this preset will follow that default.</source>
+        <target state="translated">Типовою стане опція «Запам’ятовувати за виглядом». Дисплеї з цим пресетом використовуватимуть її.</target>
+        <note>55092 - Deletion warning when removing the preset used as the default. Remember by Appearance is the name of the automatic wallpaper option.</note>
+      </trans-unit>
       <trans-unit id="The destination display where the stream should appear." xml:space="preserve">
         <source>The destination display where the stream should appear.</source>
         <target state="translated">Цільовий дисплей, на якому має з’явитися трансляція.</target>
@@ -16371,6 +16726,11 @@ This operation does not reset the display itself.</source>
         <source>The logical CEC address used for remote, volume and power commands. TV is the usual target.</source>
         <target state="translated">Логічна адреса CEC, яка використовується для команд пульта, гучності та живлення. Зазвичай цільовим пристроєм є телевізор.</target>
         <note>53477 - HDMI-CEC logical address setting help.</note>
+      </trans-unit>
+      <trans-unit id="The macOS wallpaper configuration is unavailable or unsupported." xml:space="preserve">
+        <source>The macOS wallpaper configuration is unavailable or unsupported.</source>
+        <target state="translated">Конфігурація шпалери macOS недоступна або не підтримується.</target>
+        <note>55092 - The app cannot read or recognize the macOS wallpaper configuration.</note>
       </trans-unit>
       <trans-unit id="The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu)." xml:space="preserve">
         <source>The menu bar icon is aligned to the center relative to the app menu. Disable this for a more traditional look (align the menu bar icon to the leading side of the app menu).</source>
@@ -16576,6 +16936,16 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <target state="translated">Фізичний дисплей, який потрібно прив’язати до віртуального екрана або відв’язати від нього.</target>
         <note>54716 - Describes the “Physical Display” parameter for Shortcuts and Siri.</note>
       </trans-unit>
+      <trans-unit id="The preset applies to every Space on the display. Changes in System Settings won’t update the preset." xml:space="preserve">
+        <source>The preset applies to every Space on the display. Changes in System Settings won’t update the preset.</source>
+        <target state="translated">Пресет діє в усіх просторах Spaces дисплея. Зміни в Системних параметрах не оновлюють пресет.</target>
+        <note>55092 - Describes a fixed wallpaper preset. Later edits in System Settings do not update it.</note>
+      </trans-unit>
+      <trans-unit id="The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces." xml:space="preserve">
+        <source>The preset will replace the wallpaper on all Spaces of each affected display. Choose Remember by Appearance to keep separate wallpapers for individual Spaces.</source>
+        <target state="translated">Пресет замінить шпалеру в усіх просторах Spaces кожного відповідного дисплея. Щоб зберегти окремі шпалери для різних просторів, виберіть «Запам’ятовувати за виглядом».</target>
+        <note>55092 - Confirmation before applying a wallpaper preset to every Space. Remember by Appearance preserves per-Space differences.</note>
+      </trans-unit>
       <trans-unit id="The privileged helper did not reply in time." xml:space="preserve">
         <source>The privileged helper did not reply in time.</source>
         <target state="translated">Привілейована допоміжна програма не відповіла вчасно.</target>
@@ -16680,6 +17050,11 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <source>The server is stopped. Check the port in %@.</source>
         <target state="translated">Сервер зупинено. Перевірте порт у розділі «%@».</target>
         <note>54696 - Shown when an enabled HTTP listener is not running. %@ is the localized Integration &amp; Security Settings title.</note>
+      </trans-unit>
+      <trans-unit id="The settings were saved, but WallpaperAgent could not be restarted." xml:space="preserve">
+        <source>The settings were saved, but WallpaperAgent could not be restarted.</source>
+        <target state="translated">Параметри збережено, але не вдалося перезапустити WallpaperAgent.</target>
+        <note>55092 - Reports a partial failure after saving wallpaper settings. Keep the macOS process name WallpaperAgent unchanged.</note>
       </trans-unit>
       <trans-unit id="The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically." xml:space="preserve">
         <source>The side of the reference screen and the alignment along that edge. For example, Right → Center places the moving screen to its right, centered vertically.</source>
@@ -16966,6 +17341,11 @@ In case of a failure, disconnect and reconnect the display physically.</source>
         <target state="translated">Цей власний елемент керування недоступний на вибраному дисплеї.</target>
         <note>54703 - Prompt or feedback shown by Shortcuts or spoken by Siri when configuring or running a BetterDisplay action.</note>
       </trans-unit>
+      <trans-unit id="This display follows the default in Overview &gt; Wallpaper and Screen Saver." xml:space="preserve">
+        <source>This display follows the default in Overview &gt; Wallpaper and Screen Saver.</source>
+        <target state="translated">Цей дисплей використовує стандартне налаштування з розділу «Огляд &gt; Шпалера й екранна заставка».</target>
+        <note>55095 - Help for Follow Default Configuration in a display’s settings. The path points to the app’s wallpaper settings in Overview.</note>
+      </trans-unit>
       <trans-unit id="This display group has no member displays." xml:space="preserve">
         <source>This display group has no member displays.</source>
         <target state="translated">Ця група дисплеїв не має учасників.</target>
@@ -17121,6 +17501,11 @@ Are you sure you want to continue?</source>
         <target state="translated">Це забезпечує чистіший вигляд, коли слайдер не використовується активно.</target>
         <note>53477 - Hide inactive slider labels setting help.</note>
       </trans-unit>
+      <trans-unit id="This requires a third-party HDR display. None is currently connected." xml:space="preserve">
+        <source>This requires a third-party HDR display. None is currently connected.</source>
+        <target state="translated">Потрібен HDR-дисплей стороннього виробника. Зараз такий дисплей не під’єднано.</target>
+        <note>55066 - Warning below Disable Both in HDR Mode. This setting turns off True Tone and Night Shift when switching an external non-Apple display to HDR.</note>
+      </trans-unit>
       <trans-unit id="This requires enabled Auto Brightness." xml:space="preserve">
         <source>This requires enabled Auto Brightness.</source>
         <target state="translated">Для цього потрібно ввімкнути «Автоматична яскравість».</target>
@@ -17249,6 +17634,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">Ця назва елемента керування відображатиметься в усій програмі. Вона має бути унікальною, щоб уникнути плутанини.</target>
         <note>53477 - Custom control name field help.</note>
       </trans-unit>
+      <trans-unit id="Threshold Spread" xml:space="preserve">
+        <source>Threshold Spread</source>
+        <target state="translated">Різниця між порогами</target>
+        <note>55066 - System Colors slider for the full difference in lux between the on and off thresholds, centered on the target light level.</note>
+      </trans-unit>
       <trans-unit id="Timeout" xml:space="preserve">
         <source>Timeout</source>
         <target state="translated">Тайм-аут</target>
@@ -17268,6 +17658,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Title Bar &amp; Window Controls</source>
         <target state="translated">Рядок заголовка й кнопки вікна</target>
         <note>53477 - Toggle for showing the title bar and window controls in PIP, selected-content stream, and filter windows. Keep this menu label compact.</note>
+      </trans-unit>
+      <trans-unit id="To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper." xml:space="preserve">
+        <source>To configure wallpapers separately for each display, turn off Show on all Spaces in System Settings &gt; Wallpaper.</source>
+        <target state="translated">Щоб налаштувати шпалеру для кожного дисплея окремо, вимкніть «Показувати всюди» у розділі «Системні параметри &gt; Шпалера».</target>
+        <note>55095 - Warning below a display’s wallpaper setting while macOS shares the wallpaper. Show on all Spaces is the switch in System Settings &gt; Wallpaper.</note>
       </trans-unit>
       <trans-unit id="To control features that have an on/off state. Can be used for group-level synchronization." xml:space="preserve">
         <source>To control features that have an on/off state. Can be used for group-level synchronization.</source>
@@ -17604,6 +17999,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">True Tone вимкнено перемикачем HDR</target>
         <note>53477 - True Tone disabled notification.</note>
       </trans-unit>
+      <trans-unit id="Try Again" xml:space="preserve">
+        <source>Try Again</source>
+        <target state="translated">Повторити спробу</target>
+        <note>55092 - Retries applying the wallpaper configuration after an error.</note>
+      </trans-unit>
       <trans-unit id="Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled." xml:space="preserve">
         <source>Try the latest features by enrolling as a pre-release tester. If you are already running a pre-release version, you'll receive pre-release updates until the next stable release even if this option is disabled.</source>
         <target state="translated">Спробуйте найновіші функції, зареєструвавшись як тестувальник попередньої версії. Якщо ви вже використовуєте попередню версію, ви отримуватимете попередні оновлення до наступного стабільного випуску, навіть якщо цей параметр вимкнено.</target>
@@ -17733,6 +18133,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Turn off screen when combined brightness is set to zero</source>
         <target state="translated">Вимикати екран, коли комбінована яскравість дорівнює нулю</target>
         <note>53477 - Zero combined brightness screen-off setting.</note>
+      </trans-unit>
+      <trans-unit id="Turn off to exclude this display from the app-wide reading. You can still check its reading separately." xml:space="preserve">
+        <source>Turn off to exclude this display from the app-wide reading. You can still check its reading separately.</source>
+        <target state="translated">Вимкніть, щоб виключити цей дисплей із загального розрахунку програми. Його покази й надалі можна переглядати окремо.</target>
+        <note>55077 - Disabling participation in ambient light aggregation leaves the individual reading accessible.</note>
       </trans-unit>
       <trans-unit id="Turn screen off" xml:space="preserve">
         <source>Turn screen off</source>
@@ -18154,11 +18559,6 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">Використовувати світлий вигляд</target>
         <note>53983 - OSD appearance picker option that forces a light OSD independently of the system appearance, when adaptive background is disabled.</note>
       </trans-unit>
-      <trans-unit id="Use Live Activity for Dynamic Island OSD" xml:space="preserve">
-        <source>Use Live Activity for Dynamic Island OSD</source>
-        <target state="translated">Використовувати Дію наживо для OSD в Dynamic Island</target>
-        <note>54419 - Default-off child of Prefer Dynamic Island OSD, selecting a read-only macOS Live Activity instead of the interactive app-drawn capsule. This variant also requires the destination to be the window/desktop focus display.</note>
-      </trans-unit>
       <trans-unit id="Use Metal for image adjustments" xml:space="preserve">
         <source>Use Metal for image adjustments</source>
         <target state="translated">Використовувати Metal для коригування зображення</target>
@@ -18188,6 +18588,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use an alternate icon when the app is configured to prevent display sleep.</source>
         <target state="translated">Використовуйте альтернативну іконку, коли програму налаштовано на запобігання сну дисплея.</target>
         <note>53477 - Alternate menu icon setting help.</note>
+      </trans-unit>
+      <trans-unit id="Use animated glass OSD backdrop when live activity is present" xml:space="preserve">
+        <source>Use animated glass OSD backdrop when live activity is present</source>
+        <target state="translated">Використовувати анімований скляний фон OSD під час показу Дії наживо</target>
+        <note>55044 - Toggle for the optional glass background and glow on the custom on-screen display (OSD) when a native Live Activity is visible.</note>
       </trans-unit>
       <trans-unit id="Use app menu icon above to open/close." xml:space="preserve">
         <source>Use app menu icon above to open/close.</source>
@@ -18224,6 +18629,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">Використовувати методи вимкнення/увімкнення звуку</target>
         <note>53477 - Device mute command method setting.</note>
       </trans-unit>
+      <trans-unit id="Use native Live Activity for Dynamic Island OSD" xml:space="preserve">
+        <source>Use native Live Activity for Dynamic Island OSD</source>
+        <target state="translated">Використовувати вбудовану Дію наживо для OSD в Dynamic Island</target>
+        <note>55043 - Optional native macOS Live Activity for the Dynamic Island on-screen display (OSD). This setting selects the system-managed, read-only presentation.</note>
+      </trans-unit>
       <trans-unit id="Use native volume and mute control for the associated audio device" xml:space="preserve">
         <source>Use native volume and mute control for the associated audio device</source>
         <target state="translated">Використовувати системне керування гучністю та вимкненням звуку пов’язаного аудіопристрою</target>
@@ -18243,6 +18653,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use segmented OSD value bar</source>
         <target state="translated">Використовувати сегментовану смугу значень OSD</target>
         <note>54320 - Toggle for segmented value meters in app-drawn OSD styles and Live Activity feedback, including its minimal ring. Mini-length unexpanded Live Activity bars remain continuous; value bar does not imply an interactive slider.</note>
+      </trans-unit>
+      <trans-unit id="Use separate Light and Dark Mode wallpapers" xml:space="preserve">
+        <source>Use separate Light and Dark Mode wallpapers</source>
+        <target state="translated">Використовувати окремі шпалери для світлого й темного режимів</target>
+        <note>55092 - Toggle to capture a separate wallpaper for each of the two macOS appearances.</note>
       </trans-unit>
       <trans-unit id="Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon." xml:space="preserve">
         <source>Use shaded layers for SF Symbol menu bar icons. Disable for a single shade, including the main display’s icon when used as the menu bar icon.</source>
@@ -18273,6 +18688,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>Use the units of the chosen audio control, such as 0 to 1 for volume or decibels for gain.</source>
         <target state="translated">Використовуйте одиниці вибраного регулятора звуку, наприклад діапазон від 0 до 1 для гучності або децибели для підсилення.</target>
         <note>54716 - Describes the “Value” parameter for Shortcuts and Siri.</note>
+      </trans-unit>
+      <trans-unit id="Use this display and other low-priority displays only when no higher-priority reading is available." xml:space="preserve">
+        <source>Use this display and other low-priority displays only when no higher-priority reading is available.</source>
+        <target state="translated">Цей та інші дисплеї з низьким пріоритетом використовуються лише за відсутності показів із вищим пріоритетом.</target>
+        <note>55077 - All low-priority displays with valid readings contribute together only if normal sources are unavailable.</note>
       </trans-unit>
       <trans-unit id="Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device." xml:space="preserve">
         <source>Use this multiplier to convert the control's internal value to the value expected (or provided) by the integrated device.</source>
@@ -18549,6 +18969,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">Віртуальний екран відповідає орієнтації дисплея</target>
         <note>53477 - Virtual screen association orientation setting.</note>
       </trans-unit>
+      <trans-unit id="Virtual screen follows display size" xml:space="preserve">
+        <source>Virtual screen follows display size</source>
+        <target state="translated">Віртуальний екран підлаштовується під розмір дисплея</target>
+        <note>55004 - Association Settings switch for using an associated display’s physical diagonal as the virtual screen’s default size in inches.</note>
+      </trans-unit>
       <trans-unit id="Virtual screen group members can be sync sources." xml:space="preserve">
         <source>Virtual screen group members can be sync sources.</source>
         <target state="translated">Члени групи віртуальних екранів можуть бути джерелами синхронізації.</target>
@@ -18724,6 +19149,21 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">Пробудження при виявленні</target>
         <note>53477 - Device wake on detection setting.</note>
       </trans-unit>
+      <trans-unit id="Wallpaper Presets" xml:space="preserve">
+        <source>Wallpaper Presets</source>
+        <target state="translated">Набори шпалер</target>
+        <note>55092 - Heading for reusable wallpaper and screen saver presets.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper and Screen Saver" xml:space="preserve">
+        <source>Wallpaper and Screen Saver</source>
+        <target state="translated">Шпалера й екранна заставка</target>
+        <note>55092 - Heading and navigation destination for wallpaper and screen saver settings.</note>
+      </trans-unit>
+      <trans-unit id="Wallpaper configuration" xml:space="preserve">
+        <source>Wallpaper configuration</source>
+        <target state="translated">Конфігурація шпалери</target>
+        <note>55092 - Per-display picker for inheriting, remembering, assigning or opting out of wallpaper settings.</note>
+      </trans-unit>
       <trans-unit id="Warm/Cool Balance" xml:space="preserve">
         <source>Warm/Cool Balance</source>
         <target state="translated">Баланс теплого/холодного</target>
@@ -18794,6 +19234,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <target state="translated">Коли гучність досягає 0%…</target>
         <note>53627 - Audio settings section for choosing what happens when the volume reaches zero percent, including whether to use the configured mute and unmute methods.</note>
       </trans-unit>
+      <trans-unit id="When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop." xml:space="preserve">
+        <source>When a Live Activity is visible in the Dynamic Island, the custom OSD fades to glass and adds a subtle glow around the native animation. Turn this off for a simpler dark backdrop.</source>
+        <target state="translated">Коли в Dynamic Island відображається Дія наживо, фон власного OSD поступово набуває вигляду скла, а навколо системної анімації з’являється легке сяйво. Якщо бажаєте простіший темний фон, вимкніть цю опцію.</target>
+        <note>55050 - Animated glass is on by default for the custom Dynamic Island OSD. Turning it off uses a simpler dark backdrop around the native Live Activity.</note>
+      </trans-unit>
       <trans-unit id="When a Window is Open" xml:space="preserve">
         <source>When a Window is Open</source>
         <target state="translated">Коли відкрите вікно</target>
@@ -18858,6 +19303,11 @@ You can dismiss this notification - in this case the changes will be applied whe
         <source>When the display is set as main, the lower limit is 30⁠% for combined or software brightness, 10⁠% for Apple hardware brightness, 0⁠% for DDC hardware brightness.</source>
         <target state="translated">Коли дисплей задано як основний, нижня межа становить 30% для комбінованої або програмної яскравості, 10% для яскравості обладнання Apple, 0% для апаратної яскравості DDC.</target>
         <note>53477 - Main display safe minimum brightness help.</note>
+      </trans-unit>
+      <trans-unit id="When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence." xml:space="preserve">
+        <source>When the virtual screen connects, use the associated display's diagonal size as its default. If several associated displays are connected, their sizes must agree. The last matching size is kept even if you remove the association or turn this off. A manually entered size takes precedence.</source>
+        <target state="translated">Під час підключення віртуального екрана його типовим розміром стає діагональ пов’язаного дисплея. Якщо підключено кілька пов’язаних дисплеїв, їхні розміри мають збігатися. Останній розмір, що збігся, зберігається навіть після видалення прив’язки або вимкнення цієї опції. Розмір, введений вручну, має пріоритет.</target>
+        <note>55004 - Help for Virtual screen follows display size. The diagonal is a physical length, and the association is a saved link between a virtual screen and a display.</note>
       </trans-unit>
       <trans-unit id="When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset." xml:space="preserve">
         <source>When this is enabled, syncing won't affect displays in HDR mode or XDR displays set to a reference Apple Display Preset.</source>
