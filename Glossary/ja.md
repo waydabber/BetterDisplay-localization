@@ -12,6 +12,7 @@ This glossary records the maintained Japanese localization's existing terminolog
 | associate | 関連付け | Disassociation is distinct from disconnection. |
 | attenuation | 減衰 | Gain reduction. |
 | attenuation | 減衰量 | Amout of the gain reduction. |
+| Auto Brightness | 輝度の自動調節 |  |
 | brightness | 輝度 | Valid existing alternatives are not automatically replaced. |
 | bypass | スキップ | Verbs. |
 | chiclet | 目盛り | |
@@ -52,7 +53,9 @@ This glossary records the maintained Japanese localization's existing terminolog
 | licensing disabled | ライセンス管理は無効 | Describes disabled license management, not an action to deactivate a license. |
 | list | リスト | |
 | Live Activity | ライブアクティビティ | |
+| Make Main | 主に設定|  compact title for Set as Main Display |
 | main display | 主ディスプレイ | メインディスプレイ is also retained. Main status means the main-display assignment, not 主な状況. |
+| Match Scale |  サイズマッチ|  compact title for UI Scale Mtching  |
 | matrix | 行列 | (e.g. matrix mode マトリックスモード) |
 | matrix mode | マトリックスモード | |
 | modifier | 修飾キー | |
@@ -74,6 +77,7 @@ This glossary records the maintained Japanese localization's existing terminolog
 | reference preset | リファレンス用のプリセット | Do not confuse with a standard/default preset. |
 | reference XDR mode | リファレンスXDRモード | Do not use 参考XDR or confuse with a standard/default preset. |
 | refresh rate | リフレッシュレート | |
+| Remotes | 全リモコン |  compact title for "all on-screen display remotes"|
 | resolution | 解像度 | |
 | restore | 復元 | |
 | revert | 元に戻す | |
@@ -105,7 +109,7 @@ This glossary records the maintained Japanese localization's existing terminolog
 | Wake-on-LAN | Wake-on-LAN | Network wake protocol, not waking upon LAN connection. |
 | white saturation | 白飛び | |
 | -based | に基づく | |
-| "" | "" | Do not use 「」 parentheses. |
+| "" |“” | Do not use 「」 parentheses. |
 | … | … | Do not use ... (three consecutive periods). |
 | ! ? | ! ? | Do not use fullwidth ！(U+FF01) ？(U+FF1F) but ASCII. |
 | () | （） | Use fullwidth characters for parentheses. Exclude the variables. |
